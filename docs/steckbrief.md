@@ -157,7 +157,7 @@ Links zwischen den Anwendungen.
   - Hintergrund: `#F3F6FA`, Flächen: `#FFFFFF`, Text: `#1A1F26`, gedämpft: `#4A5562`
   - Modulfarben der Seitenleiste: doku `#0D3D30` (Akzent `#3FD6A8`), erp `#0A4047`
     (Akzent `#5EE6E0`), sys `#0C2C52` (Akzent `#66B2FF`); Website zusätzlich recruiting `#124249`
-    (Akzent `#5EE5DF`) und hr `#103A5C` (Akzent `#3FD0BF`)
+    (Akzent `#5EE5DF`) und hr `#3B2455` (Akzent `#F0C2FF`)
 - **Schrift**: Systemschrift (`system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`) –
   keine Webfonts von fremden Servern
 - **Tonalität**: klar, freundlich, auf Augenhöhe; Fachbegriffe der Eingliederungshilfe ja,

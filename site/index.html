@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VAMIREO – Software für die Eingliederungshilfe</title>
-  <meta name="description" content="VAMIREO ist eine selbst gehostete Software für die Eingliederungshilfe: Betreuungsdokumentation, Verwaltung, Warenwirtschaft und Projekte in einer Anwendung im Browser. Open Source unter GPL v3.">
+  <title>VAMIREO – Softwarefamilie für die Eingliederungshilfe</title>
+  <meta name="description" content="VAMIREO ist eine Familie eigenständiger, selbst gehosteter Anwendungen für die Eingliederungshilfe: Betreuungsdokumentation, Warenwirtschaft, Bewerbermanagement und arbeitsmedizinische Vorsorge. Open Source unter GPL v3.">
   <meta name="theme-color" content="#0069b4">
   <link rel="canonical" href="https://www.vamireo.de/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/style.css?v=3">
-  <meta property="og:title" content="VAMIREO – Software für die Eingliederungshilfe">
-  <meta property="og:description" content="Betreuungsdokumentation, Verwaltung und Warenwirtschaft in einer selbst gehosteten Anwendung.">
+  <link rel="stylesheet" href="/css/style.css?v=4">
+  <meta property="og:title" content="VAMIREO – Softwarefamilie für die Eingliederungshilfe">
+  <meta property="og:description" content="Eigenständige, selbst gehostete Anwendungen im gleichen Stil: doku, erp, recruiting und hr. Quellcode öffentlich unter GPL v3.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.vamireo.de/">
-  <meta property="og:image" content="https://www.vamireo.de/img/screens/1600/doku-uebersicht.webp">
+  <meta property="og:image" content="https://www.vamireo.de/img/screens/1600/doku-uebersicht.webp?v=2">
   <meta property="og:locale" content="de_DE">
 </head>
 <body>
@@ -27,8 +27,8 @@
       </a>
       <nav class="navigation" aria-label="Hauptnavigation">
         <ul>
-          <li><a href="#module">Module</a></li>
-          <li><a href="#werte">Werte</a></li>
+          <li><a href="#anwendungen">Anwendungen</a></li>
+          <li><a href="#rahmen">Gemeinsamer Rahmen</a></li>
           <li><a href="#technik">Technik &amp; Datenschutz</a></li>
           <li><a href="#stand">Stand</a></li>
           <li><a href="#kontakt">Kontakt</a></li>
@@ -44,28 +44,29 @@
       <div class="inhalt">
         <div class="start-raster">
           <div>
-            <p class="reifegrad">In Entwicklung · Version 0.37.5 · Pilotbetrieb mit Testdaten</p>
-            <h1 id="titel">Begleitung, Verwaltung und Werkstatt in einer Anwendung</h1>
+            <p class="reifegrad">In Entwicklung · noch keine Anwendung im Echtbetrieb</p>
+            <h1 id="titel">Eine Softwarefamilie für die Eingliederungshilfe</h1>
             <p class="claim-text">
-              VAMIREO ist eine ganzheitliche Software für die <strong>Eingliederungshilfe</strong>, für
-              Einrichtungen, die Menschen mit Behinderung begleiten, und für ihre Werkstätten. Sie
-              verbindet Betreuungsdokumentation, Verwaltung, Warenwirtschaft und Projektarbeit und läuft im Browser,
-              auf dem <strong>eigenen Server</strong> der Einrichtung.
+              VAMIREO ist eine Familie <strong>eigenständiger Anwendungen</strong> für Einrichtungen, die
+              Menschen mit Behinderung begleiten, und für ihre Werkstätten: Betreuungsdokumentation,
+              Warenwirtschaft, Bewerbermanagement und arbeitsmedizinische Vorsorge. Jede Anwendung läuft
+              für sich im Browser, auf dem <strong>eigenen Server</strong> der Einrichtung, und alle sehen
+              gleich aus und werden gleich bedient.
             </p>
             <div class="knoepfe">
-              <a class="knopf knopf-primaer" href="#module">Module ansehen</a>
+              <a class="knopf knopf-primaer" href="#anwendungen">Anwendungen ansehen</a>
               <a class="knopf knopf-zweit" href="#stand">Stand der Entwicklung</a>
             </div>
           </div>
           <figure class="bildschirm">
-            <a href="/img/screens/1600/doku-uebersicht.webp">
-              <img src="/img/screens/800/doku-uebersicht.webp"
-                   srcset="/img/screens/800/doku-uebersicht.webp 800w, /img/screens/1600/doku-uebersicht.webp 1600w"
+            <a href="/img/screens/1600/doku-uebersicht.webp?v=2">
+              <img src="/img/screens/800/doku-uebersicht.webp?v=2"
+                   srcset="/img/screens/800/doku-uebersicht.webp?v=2 800w, /img/screens/1600/doku-uebersicht.webp?v=2 1600w"
                    sizes="(min-width: 60rem) 40rem, 100vw"
                    width="1600" height="1000"
-                   alt="Übersicht mit Terminen, Entwürfen und Schnellzugriff">
+                   alt="Übersicht von VAMIREO.doku mit Begrüßung, Kennzahlen und Schnellzugriff auf neue Dokumentationen">
             </a>
-            <figcaption>Die Startseite von VAMIREO.doku (Demodaten)</figcaption>
+            <figcaption>Die Übersicht von VAMIREO.doku (Demodaten)</figcaption>
           </figure>
         </div>
 
@@ -73,83 +74,55 @@
           <li><strong>Selbst gehostet</strong> Die Daten bleiben auf dem Server der Einrichtung.</li>
           <li><strong>Keine Telemetrie</strong> Externe Dienste nur, wenn Sie sie ausdrücklich einschalten.</li>
           <li><strong>Barrierefrei als Ziel</strong> Oberfläche auf Deutsch, ausgerichtet an WCAG 2.2 AA.</li>
-          <li><strong>Open Source</strong> Lizenziert unter der GNU GPL v3 oder später.</li>
+          <li><strong>Offener Quellcode</strong> Öffentlich auf GitHub, lizenziert unter der GNU GPL v3 oder später.</li>
         </ul>
       </div>
     </section>
 
-    <!-- ========== Clip ========== -->
-    <section id="clip" class="hell" aria-labelledby="clip-titel">
+    <!-- ========== Anwendungen (Überblick) ========== -->
+    <section id="anwendungen" aria-labelledby="anwendungen-titel">
       <div class="inhalt">
-        <div class="clip-raster">
-        <div>
-          <h2 id="clip-titel">VAMIREO in einer Minute</h2>
-          <p class="einleitung">
-            Ein kurzer Rundgang durch die Module, ohne Ton. Alle Inhalte des Clips finden Sie auch als
-            Text auf dieser Seite.
-          </p>
-        </div>
-        <figure class="clip">
-          <video controls preload="none" playsinline width="1920" height="1080"
-                 poster="/video/vamireo-werbeclip.webp"
-                 aria-describedby="clip-beschreibung">
-            <source src="/video/vamireo-werbeclip.mp4" type="video/mp4">
-            <a href="/video/vamireo-werbeclip.mp4">Clip herunterladen (MP4)</a>
-          </video>
-          <figcaption id="clip-beschreibung">
-            Inhalt: die Module doku, erp, project und sys mit Bildschirmfotos (Demodaten), die Werte
-            hinter dem Namen, Betrieb auf dem eigenen Server und der aktuelle Entwicklungsstand
-            (Version 0.37.5, Pilotbetrieb mit Testdaten).
-          </figcaption>
-        </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== Module (Überblick) ========== -->
-    <section id="module" aria-labelledby="module-titel">
-      <div class="inhalt">
-        <h2 id="module-titel">Vier Module, eine Anwendung</h2>
+        <h2 id="anwendungen-titel">Vier Anwendungen, eine Familie</h2>
         <p class="einleitung">
-          Man wechselt über Reiter zwischen den Bereichen. Jede Person sieht nur die Bereiche, für die sie
-          Rechte hat: Wer nur im Lager arbeitet, sieht die Betreuungsdokumentation nicht.
+          Jede Anwendung hat ihre eigene Installation, Datenbank, Anmeldung, Rechteverwaltung und
+          Versionsnummer. Eine Einrichtung setzt nur ein, was sie braucht. Mehrere Anwendungen können
+          nebeneinander auf demselben Server laufen und lassen sich in der Navigation gegenseitig verlinken.
         </p>
         <ul class="kacheln">
           <li class="kachel kachel-doku">
-            <h3>VAMIREO<span>.doku</span></h3>
-            <p>Betreuung und Dokumentation: Klientenakte, Verlauf, Unterschriften und Diktieren.</p>
+            <h3>VAMIREO<wbr><span>.doku</span></h3>
+            <p class="version">Version 0.5.5</p>
+            <p>Betreuung und Dokumentation: Klientenakte, Dokumentation, Unterschriften und Diktieren.</p>
             <a href="#doku">Mehr zu doku</a>
           </li>
           <li class="kachel kachel-erp">
-            <h3>VAMIREO<span>.erp</span></h3>
+            <h3>VAMIREO<wbr><span>.erp</span></h3>
+            <p class="version">Version 0.2.0</p>
             <p>Warenwirtschaft und Produktion: Lager, Einkauf, Aufträge, Lieferscheine, Rechnungen, Chargen und Fertigung.</p>
             <a href="#erp">Mehr zu erp</a>
           </li>
-          <li class="kachel kachel-project">
-            <h3>VAMIREO<span>.project</span></h3>
-            <p>Projekte und Aufgaben: Zuständigkeiten, Fälligkeiten und E-Mail-Erinnerungen.</p>
-            <a href="#project">Mehr zu project</a>
-          </li>
-          <li class="kachel kachel-sys">
-            <h3>VAMIREO<span>.sys</span></h3>
-            <p>Zentrale Verwaltung: Klienten, Benutzer, Rollen und Rechte, Organisation.</p>
-            <a href="#sys">Mehr zu sys</a>
-          </li>
-        </ul>
-        <h3 class="familie-titel">Eigenständig dazu</h3>
-        <ul class="kacheln">
           <li class="kachel kachel-recruiting">
-            <h3>VAMIREO<span>.recruiting</span></h3>
-            <p>Bewerbermanagement: Stellen, Karriereportal, Bewerberakte, Vorstellungsgespräche, Bewerberpool und Löschkonzept. Eine
-              eigene Anwendung im gleichen Stil, technisch von den vier Modulen getrennt.</p>
+            <h3>VAMIREO<wbr><span>.recruiting</span></h3>
+            <p class="version">Version 0.5.5</p>
+            <p>Bewerbermanagement: Stellen, Karriereportal, Bewerberakte, Vorstellungsgespräche und Löschkonzept.</p>
             <a href="#recruiting">Mehr zu recruiting</a>
           </li>
+          <li class="kachel kachel-hr">
+            <h3>VAMIREO<wbr><span>.hr</span></h3>
+            <p class="version">Version 0.6.2</p>
+            <p>Personal: arbeitsmedizinische Vorsorge und Gesundheitsangebote mit Fristen, Schreiben und Jahresplanung.</p>
+            <a href="#hr">Mehr zu hr</a>
+          </li>
         </ul>
+        <p class="klein">
+          Verbunden werden die Anwendungen durch einen gemeinsamen Rahmen, <a href="#rahmen">VAMIREO.sys</a>:
+          Er legt fest, wie Oberfläche, Anmeldung, Verwaltung und Handbuch in jeder Anwendung aussehen.
+        </p>
       </div>
     </section>
 
     <!-- ========== doku ========== -->
-    <section id="doku" class="modul modul-doku" aria-labelledby="doku-titel">
+    <section id="doku" class="modul modul-doku hell" aria-labelledby="doku-titel">
       <div class="inhalt">
         <div class="modul-kopf">
           <img class="modul-logo" src="/img/logos/vamireo-doku.webp" width="720" height="155" alt="">
@@ -159,6 +132,13 @@
           Für Fachkräfte im Alltag: alles Wichtige zu den begleiteten Menschen an einem Ort, schnell
           dokumentiert, auch unterwegs.
         </p>
+        <div class="hinweisbox" role="note">
+          <h3>Version 0.5.5, lauffähig, noch nicht im Echtbetrieb</h3>
+          <p>
+            VAMIREO.doku ist <strong>noch nicht für echte Klientendaten freigegeben</strong>. Der Echtbetrieb
+            beginnt mit Version 1.0.0 nach der Umstellung und der Abnahme auf dem Server der Einrichtung.
+          </p>
+        </div>
         <div class="modul-raster">
           <ul class="liste">
             <li><strong>Übersicht</strong> mit anstehenden Terminen, offenen Entwürfen, zugeordneten Klienten und Geburtstagen</li>
@@ -171,42 +151,44 @@
             <li><strong>Datei-Anhänge</strong> mit Virenprüfung</li>
             <li><strong>Mitteilungen</strong>, auf Wunsch auch per WhatsApp über die offizielle Business-Plattform (standardmäßig ausgeschaltet)</li>
             <li><strong>Als App installierbar</strong>; Schnelldokumentation auch <strong>ohne Verbindung</strong>, verschlüsselt auf dem Gerät gespeichert und automatisch übertragen, sobald wieder Netz da ist</li>
+            <li><strong>Verwaltung</strong> im eigenen sys-Bereich: Klienten (auch per CSV-Import), Fachbereiche, Gruppen, Kontaktpersonen und -rollen, Kataloge, Organisation mit Logo</li>
           </ul>
           <div class="stapel">
             <figure class="bildschirm">
-              <a href="/img/screens/1600/meine-klienten.webp">
-                <img src="/img/screens/800/meine-klienten.webp"
-                     srcset="/img/screens/800/meine-klienten.webp 800w, /img/screens/1600/meine-klienten.webp 1600w"
+              <a href="/img/screens/1600/doku-meine-klienten.webp">
+                <img src="/img/screens/800/doku-meine-klienten.webp"
+                     srcset="/img/screens/800/doku-meine-klienten.webp 800w, /img/screens/1600/doku-meine-klienten.webp 1600w"
                      sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
-                     alt="Kartenansicht der zugeordneten Klienten mit Fälligkeiten">
+                     alt="Kartenansicht der zugeordneten Klienten mit Fälligkeiten und Favoriten">
               </a>
               <figcaption>Meine Klienten</figcaption>
             </figure>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/klientenakte.webp">
-                <img src="/img/screens/800/klientenakte.webp"
-                     srcset="/img/screens/800/klientenakte.webp 800w, /img/screens/1600/klientenakte.webp 1600w"
+              <a href="/img/screens/1600/doku-klientenakte.webp">
+                <img src="/img/screens/800/doku-klientenakte.webp"
+                     srcset="/img/screens/800/doku-klientenakte.webp 800w, /img/screens/1600/doku-klientenakte.webp 1600w"
                      sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
-                     alt="Klientenakte mit wichtigem Hinweis und Stammdaten">
+                     alt="Klientenakte mit Reitern und Stammdaten der Demoperson Monika Meyer">
               </a>
               <figcaption>Klientenakte</figcaption>
             </figure>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/dokumentation-neu.webp">
-                <img src="/img/screens/800/dokumentation-neu.webp"
-                     srcset="/img/screens/800/dokumentation-neu.webp 800w, /img/screens/1600/dokumentation-neu.webp 1600w"
+              <a href="/img/screens/1600/doku-dokumentation-neu.webp">
+                <img src="/img/screens/800/doku-dokumentation-neu.webp"
+                     srcset="/img/screens/800/doku-dokumentation-neu.webp 800w, /img/screens/1600/doku-dokumentation-neu.webp 1600w"
                      sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
-                     alt="Dokumentation mit Ziel, Maßnahme und Diktierfunktion">
+                     alt="Neue Dokumentation mit Leistungsdatum, Klient, Betreuungsziel und Maßnahme">
               </a>
-              <figcaption>Neue Dokumentation mit Diktieren</figcaption>
+              <figcaption>Neue Dokumentation</figcaption>
             </figure>
           </div>
         </div>
+        <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.doku">Quellcode von VAMIREO.doku auf GitHub</a></p>
       </div>
     </section>
 
     <!-- ========== erp ========== -->
-    <section id="erp" class="modul modul-erp hell" aria-labelledby="erp-titel">
+    <section id="erp" class="modul modul-erp" aria-labelledby="erp-titel">
       <div class="inhalt">
         <div class="modul-kopf">
           <img class="modul-logo" src="/img/logos/vamireo-erp.webp" width="720" height="177" alt="">
@@ -216,262 +198,151 @@
           Entstanden für eine Werkstatt mit Kaffeerösterei, aber allgemein nutzbar: vom Einkauf über
           Lager und Fertigung bis zu Lieferschein und E-Rechnung, mit lückenlos nachvollziehbaren Chargen.
         </p>
+        <div class="hinweisbox" role="note">
+          <h3>Version 0.2.0, lauffähig, noch nicht im Echtbetrieb</h3>
+          <p>
+            Der Echtbetrieb beginnt mit Version 1.0.0 nach der Abnahme; laut Entwicklungsplan ist er ab
+            dem 01.01.2027 geplant. VAMIREO.erp startet mit einer leeren Datenbank.
+          </p>
+        </div>
         <div class="modul-raster">
           <ul class="liste">
-            <li><strong>Artikel</strong> mit Preistabelle, Kunden und Lieferanten, <strong>Lager</strong> mit Lagerplätzen – die Karten sind übersichtlich in Reiter gegliedert <span class="neu">neu in 0.37.2–0.37.4</span>: Kunden und Lieferanten (Warenwirtschaft, Rechnungsanschrift, Lieferanschriften, Ansprechpartner), Artikel (Stammdaten, Einheit und Verpackung, Einkauf, Preise, Bestand, Bewegungen) und Lager (Lagerübersicht, Freilager, Standort, Lager anlegen, Lagerplätze)</li>
-            <li><strong>Biolager</strong> <span class="neu">neu in 0.37.3</span>: Bio-Artikel nur ins Biolager, ins Biolager nur Bio-Artikel – geprüft beim Einlagern, bei Wareneingang, Korrekturzugang und Umlagerung; Sperr-, Ausschuss- und Produktionslager sind ausgenommen</li>
-            <li><strong>Material- und Lohnanteil</strong> an Verkaufspreisen in % und Euro – ein Wert genügt, VAMIREO rechnet die übrigen; die Rechnung weist daraus den Lohnanteil aus (§&nbsp;223&nbsp;SGB&nbsp;IX)</li>
-            <li><strong>Arbeitsgruppen</strong> mit Kostenstelle: Artikel gehören zu einer Arbeitsgruppe, der Fertigungsauftrag übernimmt sie als Vorschlag</li>
+            <li><strong>Artikel</strong> mit Preistabelle, <strong>Kunden und Lieferanten</strong>, <strong>Lager</strong> mit Lagerplätzen, jeweils übersichtlich in Reiter gegliedert</li>
+            <li><strong>Biolager</strong>: Bio-Artikel nur ins Biolager, ins Biolager nur Bio-Artikel, geprüft bei jeder Einlagerung und Umlagerung</li>
             <li><strong>Buchen</strong>: Ein-, Aus- und Umlagern mit unveränderlichem Bewegungsjournal und Storno; <strong>Bestände</strong> je Lager, Mindestbestand, Bestandsliste als PDF</li>
             <li><strong>Etiketten</strong> mit QR-Code; <strong>Kamera-Scan</strong> von QR-Codes auf Smartphone und Tablet</li>
             <li><strong>Stücklisten</strong> mit Versionen, Freigabe und mehrstufiger Bedarfsrechnung</li>
-            <li><strong>Einkauf</strong>: Lieferantenkonditionen mit Preisstaffeln, automatische Bestellvorschläge, Bestellung als PDF und per E-Mail, Wareneingang mit Teillieferungen und Lieferscheinablage; die Bestellung erscheint als <strong>Geschäftsbrief</strong> wie Angebot und Rechnung, mit Briefkopf aus den Firmendaten oder eigenem Formular <span class="neu">neu in 0.37.5</span></li>
+            <li><strong>Einkauf</strong>: Lieferantenkonditionen mit Preisstaffeln, automatische Bestellvorschläge, Bestellung als Geschäftsbrief (PDF und E-Mail), Wareneingang mit Teillieferungen</li>
+            <li><strong>Material- und Lohnanteil</strong> an Verkaufspreisen in % und Euro; die Rechnung weist daraus den Lohnanteil aus (§&nbsp;223&nbsp;SGB&nbsp;IX)</li>
+            <li><strong>Fachbereiche</strong> für die Standorte und <strong>Arbeitsgruppen</strong> mit Kostenstelle</li>
           </ul>
           <ul class="liste">
-            <li><strong>Auftragsbearbeitung</strong>: Angebote mit Preisfindung, Rabatten, Steuerausweis und Textbausteinen, als Geschäftsbrief nach DIN 5008 (PDF); Kundenaufträge mit nachvollziehbaren Fassungen der Auftragsbestätigung, Versand per E-Mail; Lieferstand je Position (bestellt, geliefert, gestrichen, offen)</li>
-            <li><strong>Lieferscheine und Warenausgang</strong> <span class="neu">neu in 0.35</span>: aus dem Kundenauftrag mit Teillieferungen oder ohne Auftrag; Entnahme je Lagerplatz und Charge mit Vorschlag nach FIFO oder FEFO; Packzettel, Lieferschein als PDF mit Chargennummern und per E-Mail; Storno bucht auf dieselben Chargen zurück</li>
-            <li><strong>Retouren</strong> <span class="neu">neu in 0.36.1</span>: Rücknahme gegen einen gebuchten Lieferschein je Entnahme (Lagerplatz, Charge) mit Grund, wahlweise mit Ersatzlieferung; die Ware liegt im Sperrlager, bis sie geprüft und freigegeben oder verschrottet ist, auch in Teilmengen</li>
-            <li><strong>Rechnungen</strong> <span class="neu">neu in 0.37</span>: aus einem oder mehreren Lieferscheinen (Sammelrechnung) oder ohne Lieferschein; lückenlose Nummern, unveränderlich archiviertes PDF mit Prüfsumme, Versand per E-Mail; Summe des Lohnanteils mit Hinweistext; Gutschriften, auch aus einer Retoure, und Stornorechnungen</li>
-            <li><strong>E-Rechnung</strong> <span class="neu">neu in 0.37.1</span>: ZUGFeRD (EN&nbsp;16931) im PDF/A-3 und als XML, XRechnung für Kunden mit Leitweg-ID, abweichende Rechnungsanschrift, Prüfung der Pflichtangaben vor der Ausgabe; Positionen mit 0&nbsp;% Umsatzsteuer gehen noch nicht als E-Rechnung</li>
-            <li><strong>Eigene Formulare</strong> <span class="neu">neu in 0.37.1</span>: Briefpapier als PDF für alle Verkaufsbelege und seit 0.37.5 für Bestellungen, mit Fassungen „gültig ab“, Rändern und Probedruck, zuordenbar zu Mitarbeitenden und Gruppen; seit 0.37.4 löschbar, solange sie auf keinem Beleg stehen</li>
-            <li><strong>Chargenverwaltung</strong>: Chargen ab dem Wareneingang, Quarantäne und Freigabe, Sperren und Rückruf, Herkunft und Verwendung jeder Charge</li>
-            <li><strong>Fertigungsaufträge</strong>: Materialreservierung je Charge, Rückmeldung, neue Charge mit Verknüpfung zu den verbrauchten Chargen; Fertigungsvorschläge aus Mindestbestand und Kundenaufträgen, mehrstufig über die Stückliste; Fertigungsauftrag als PDF</li>
-            <li><strong>Rösten mit Einbrand</strong>: Röstmeldung je Röstvorgang mit Röster, Röstzeit, Rohkaffee-Einsatz und gewogenem Röstkaffee; Einbrand in kg und % mit Warnung bei Abweichung vom Richtwert; Röstprotokoll mit Summen als PDF und CSV</li>
+            <li><strong>Auftragsbearbeitung</strong>: Angebote und Kundenaufträge als Geschäftsbrief nach DIN 5008, nachvollziehbare Fassungen der Auftragsbestätigung, Lieferstand je Position</li>
+            <li><strong>Lieferscheine und Warenausgang</strong>: Entnahme je Lagerplatz und Charge mit Vorschlag nach FIFO oder FEFO, Packzettel, Lieferschein mit Chargennummern</li>
+            <li><strong>Retouren</strong> gegen einen gebuchten Lieferschein, Prüfung im Sperrlager mit Freigabe oder Verschrottung</li>
+            <li><strong>Rechnungen</strong> aus einem oder mehreren Lieferscheinen, lückenlose Nummern, unveränderlich archiviertes PDF; Gutschriften und Stornorechnungen</li>
+            <li><strong>E-Rechnung</strong>: ZUGFeRD (EN&nbsp;16931) im PDF/A-3 und als XML, XRechnung für Kunden mit Leitweg-ID; Positionen mit 0&nbsp;% Umsatzsteuer gehen noch nicht als E-Rechnung</li>
+            <li><strong>Eigene Formulare</strong>: Briefpapier als PDF für Verkaufsbelege und Bestellungen</li>
+            <li><strong>Chargenverwaltung</strong>: Quarantäne und Freigabe, Sperren und Rückruf, Herkunft und Verwendung jeder Charge; <strong>Fertigungsaufträge</strong> und -vorschläge</li>
+            <li><strong>Rösten mit Einbrand</strong>: Röstmeldung je Röstvorgang, Röstprotokoll mit Summen als PDF und CSV</li>
+            <li>Eigene Rollen: Lager, Lagerleitung, Auftragsbearbeitung, ERP-Administration und ERP-Revision</li>
           </ul>
         </div>
 
         <ul class="galerie" aria-label="Bildschirmfotos aus VAMIREO.erp">
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/erp-uebersicht.webp"><img src="/img/screens/800/erp-uebersicht.webp" width="1600" height="1000" loading="lazy" alt="Übersicht der Warenwirtschaft mit Schnellzugriff"></a>
+              <a href="/img/screens/1600/erp-uebersicht.webp?v=2"><img src="/img/screens/800/erp-uebersicht.webp?v=2" width="1600" height="1000" loading="lazy" alt="Übersicht der Warenwirtschaft mit Schnellzugriff"></a>
               <figcaption>Übersicht</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/bestaende.webp"><img src="/img/screens/800/bestaende.webp" width="1600" height="1000" loading="lazy" alt="Bestandsliste mit Mindestbestand und Lagern"></a>
+              <a href="/img/screens/1600/erp-bestaende.webp"><img src="/img/screens/800/erp-bestaende.webp" width="1600" height="1000" loading="lazy" alt="Bestandsliste mit Mindestbestand und Lagern"></a>
               <figcaption>Bestände</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/kunde-reiter.webp"><img src="/img/screens/800/kunde-reiter.webp" width="1600" height="1000" loading="lazy" alt="Kundenkarte in Reitern: Warenwirtschaft, Rechnungsanschrift, Lieferanschriften, Ansprechpartner"></a>
-              <figcaption>Kundenkarte in Reitern</figcaption>
+              <a href="/img/screens/1600/erp-kunde-warenwirtschaft.webp"><img src="/img/screens/800/erp-kunde-warenwirtschaft.webp" width="1600" height="1000" loading="lazy" alt="Kundenkarte im Reiter Warenwirtschaft"></a>
+              <figcaption>Kundenkarte</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/artikel-reiter.webp"><img src="/img/screens/800/artikel-reiter.webp" width="1600" height="1000" loading="lazy" alt="Artikelkarte in Reitern mit dem Bestand je Lager und Lagerplatz"></a>
-              <figcaption>Artikelkarte mit Bestand</figcaption>
+              <a href="/img/screens/1600/erp-artikel-bestand.webp"><img src="/img/screens/800/erp-artikel-bestand.webp" width="1600" height="1000" loading="lazy" alt="Artikelkarte mit dem Bestand je Lager und Lagerplatz"></a>
+              <figcaption>Artikel mit Bestand</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/lager-uebersicht.webp"><img src="/img/screens/800/lager-uebersicht.webp" width="1600" height="1000" loading="lazy" alt="Lagerübersicht in Reitern mit Lagerart, Biolager-Kennzeichen, Lagerplätzen und Status"></a>
+              <a href="/img/screens/1600/erp-lager-biolager.webp"><img src="/img/screens/800/erp-lager-biolager.webp" width="1600" height="1000" loading="lazy" alt="Lagerübersicht mit Lagerart und Biolager-Kennzeichen"></a>
               <figcaption>Lager mit Biolager</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/stueckliste-bedarf.webp"><img src="/img/screens/800/stueckliste-bedarf.webp" width="1600" height="1000" loading="lazy" alt="Stückliste mit Bedarfsberechnung über alle Stufen"></a>
-              <figcaption>Stückliste und Bedarfsrechnung</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/einkauf-vorschlaege.webp"><img src="/img/screens/800/einkauf-vorschlaege.webp" width="1600" height="1000" loading="lazy" alt="Automatische Bestellvorschläge mit Klärungshinweis"></a>
+              <a href="/img/screens/1600/erp-einkauf-vorschlaege.webp"><img src="/img/screens/800/erp-einkauf-vorschlaege.webp" width="1600" height="1000" loading="lazy" alt="Automatische Bestellvorschläge"></a>
               <figcaption>Bestellvorschläge</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/angebot-bearbeiten.webp"><img src="/img/screens/800/angebot-bearbeiten.webp" width="1600" height="1000" loading="lazy" alt="Angebot mit Positionen, Rabatten und Steuersätzen"></a>
-              <figcaption>Angebot</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/auftrag-bearbeiten.webp"><img src="/img/screens/800/auftrag-bearbeiten.webp" width="1600" height="1000" loading="lazy" alt="Kundenauftrag mit Bestandsanzeige und Lieferterminen"></a>
-              <figcaption>Kundenauftrag</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/auftrag-lieferstand.webp"><img src="/img/screens/800/auftrag-lieferstand.webp" width="1600" height="1000" loading="lazy" alt="Kundenauftrag mit Lieferstand je Position und gebuchtem Lieferschein"></a>
+              <a href="/img/screens/1600/erp-auftrag-lieferstand.webp"><img src="/img/screens/800/erp-auftrag-lieferstand.webp" width="1600" height="1000" loading="lazy" alt="Kundenauftrag mit Lieferstand je Position"></a>
               <figcaption>Lieferstand im Auftrag</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/lieferschein-entnahmen.webp"><img src="/img/screens/800/lieferschein-entnahmen.webp" width="1600" height="1000" loading="lazy" alt="Lieferschein mit Entnahme je Lagerplatz und Charge nach FIFO oder FEFO"></a>
+              <a href="/img/screens/1600/erp-lieferschein-entnahmen.webp"><img src="/img/screens/800/erp-lieferschein-entnahmen.webp" width="1600" height="1000" loading="lazy" alt="Lieferschein mit Entnahme je Lagerplatz und Charge"></a>
               <figcaption>Lieferschein: Entnahmen</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/retoure-pruefen.webp"><img src="/img/screens/800/retoure-pruefen.webp" width="1600" height="1000" loading="lazy" alt="Retoure mit Grund, Sperrlager und Prüfung: Freigabe auf einen Lagerplatz"></a>
-              <figcaption>Retoure prüfen</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/rechnungen.webp"><img src="/img/screens/800/rechnungen.webp" width="1600" height="1000" loading="lazy" alt="Liste der Rechnungen, Gutschriften und Stornorechnungen mit Status"></a>
-              <figcaption>Rechnungen und Gutschriften</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/rechnung-entwurf.webp"><img src="/img/screens/800/rechnung-entwurf.webp" width="1600" height="1000" loading="lazy" alt="Rechnungsentwurf mit Summen und Hinweis auf den Lohnanteil der Werkstatt"></a>
+              <a href="/img/screens/1600/erp-rechnung-entwurf.webp"><img src="/img/screens/800/erp-rechnung-entwurf.webp" width="1600" height="1000" loading="lazy" alt="Rechnungsentwurf mit Summen und Lohnanteil"></a>
               <figcaption>Rechnung mit Lohnanteil</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/rechnung-e-rechnung.webp"><img src="/img/screens/800/rechnung-e-rechnung.webp" width="1600" height="1000" loading="lazy" alt="Ausgegebene Rechnung mit archiviertem PDF, ZUGFeRD- und XRechnung-Datei"></a>
+              <a href="/img/screens/1600/erp-rechnung-e-rechnung.webp"><img src="/img/screens/800/erp-rechnung-e-rechnung.webp" width="1600" height="1000" loading="lazy" alt="Ausgegebene Rechnung mit archiviertem PDF, ZUGFeRD- und XRechnung-Datei"></a>
               <figcaption>E-Rechnung</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/formulare.webp"><img src="/img/screens/800/formulare.webp" width="1600" height="1000" loading="lazy" alt="Formulare für Belege: eigenes Briefpapier je Belegart"></a>
-              <figcaption>Eigene Formulare</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/charge-herkunft.webp"><img src="/img/screens/800/charge-herkunft.webp" width="1600" height="1000" loading="lazy" alt="Charge mit Herkunft aus der Rohkaffee-Charge"></a>
+              <a href="/img/screens/1600/erp-charge-herkunft.webp"><img src="/img/screens/800/erp-charge-herkunft.webp" width="1600" height="1000" loading="lazy" alt="Charge mit Herkunft aus der Rohkaffee-Charge"></a>
               <figcaption>Charge mit Herkunft</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/fertigungsauftrag.webp"><img src="/img/screens/800/fertigungsauftrag.webp" width="1600" height="1000" loading="lazy" alt="Fertigungsauftrag mit Arbeitsgruppe und reserviertem Material"></a>
+              <a href="/img/screens/1600/erp-fertigungsauftrag.webp"><img src="/img/screens/800/erp-fertigungsauftrag.webp" width="1600" height="1000" loading="lazy" alt="Fertigungsauftrag mit reserviertem Material"></a>
               <figcaption>Fertigungsauftrag</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/arbeitsgruppen.webp"><img src="/img/screens/800/arbeitsgruppen.webp" width="1600" height="1000" loading="lazy" alt="Arbeitsgruppen mit Kostenstelle, Zahl der Artikel und Fertigungsaufträge"></a>
-              <figcaption>Arbeitsgruppen</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/preis-anteile.webp"><img src="/img/screens/800/preis-anteile.webp" width="1600" height="1000" loading="lazy" alt="Verkaufspreise mit Material- und Lohnanteil in Prozent und Euro"></a>
+              <a href="/img/screens/1600/erp-preis-anteile.webp"><img src="/img/screens/800/erp-preis-anteile.webp" width="1600" height="1000" loading="lazy" alt="Verkaufspreise mit Material- und Lohnanteil in Prozent und Euro"></a>
               <figcaption>Material- und Lohnanteil</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/roestmeldung.webp"><img src="/img/screens/800/roestmeldung.webp" width="1600" height="1000" loading="lazy" alt="Röstmeldung mit Röster, Röstzeit und Gewichten"></a>
-              <figcaption>Röstmeldung</figcaption>
+              <a href="/img/screens/1600/erp-roestprotokoll.webp"><img src="/img/screens/800/erp-roestprotokoll.webp" width="1600" height="1000" loading="lazy" alt="Röstprotokoll mit Einbrand und Abweichungen"></a>
+              <figcaption>Röstprotokoll</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/roestprotokoll.webp"><img src="/img/screens/800/roestprotokoll.webp" width="1600" height="1000" loading="lazy" alt="Röstprotokoll mit Einbrand und Abweichungen"></a>
-              <figcaption>Röstprotokoll</figcaption>
+              <a href="/img/screens/1600/erp-fachbereiche.webp"><img src="/img/screens/800/erp-fachbereiche.webp" width="1600" height="1000" loading="lazy" alt="Einstellungen mit den Fachbereichen für die Standorte"></a>
+              <figcaption>Fachbereiche</figcaption>
             </figure>
           </li>
         </ul>
-      </div>
-    </section>
 
-    <!-- ========== project ========== -->
-    <section id="project" class="modul modul-project" aria-labelledby="project-titel">
-      <div class="inhalt">
-        <div class="modul-kopf">
-          <img class="modul-logo" src="/img/logos/vamireo-project.webp" width="720" height="150" alt="">
-        </div>
-        <h2 id="project-titel">VAMIREO.project – Projekte und Aufgaben <span class="neu">neu in 0.34</span></h2>
-        <p class="einleitung">
-          Für die interne Organisation, vom Sommerfest bis zum Tag der offenen Tür: Wer macht was bis
-          wann? Projekte und Aufgaben haben bewusst keinen Bezug zu Klienten.
-        </p>
-        <div class="modul-raster">
-          <ul class="liste">
-            <li><strong>Projekte</strong> anlegen, bearbeiten, archivieren und reaktivieren; Mitglieder mit den Projektrollen Projektleitung, Mitglied und Leseberechtigt</li>
-            <li><strong>Aufgaben</strong> mit Titel, Beschreibung, Status, Priorität, Verantwortlichen und Fälligkeit; Schnellerfassung nur mit Titel, Suche, Filter und Sortierung</li>
-            <li><strong>Historie</strong> aller Änderungen an einer Aufgabe</li>
-            <li><strong>Meine Aufgaben</strong>: die eigenen offenen Aufgaben über alle Projekte, Überfälliges und heute Fälliges hervorgehoben</li>
-            <li><strong>E-Mail bei Zuweisung</strong> mit Projekt, Aufgabe, Fälligkeit und Direktlink, <strong>Erinnerung</strong> am Vortag der Fälligkeit; beide E-Mail-Arten lassen sich im eigenen Profil abschalten</li>
-            <li>Wer ein Projekt verlässt, nur noch lesen darf oder gesperrt wird, gibt seine Aufgaben automatisch frei</li>
-            <li>Eigene Rollen <strong>Projektmitarbeit</strong> und <strong>Projektadministration</strong>, vergeben in VAMIREO.sys</li>
-          </ul>
-          <div class="stapel">
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/projekt-aufgaben.webp">
-                <img src="/img/screens/800/projekt-aufgaben.webp"
-                     srcset="/img/screens/800/projekt-aufgaben.webp 800w, /img/screens/1600/projekt-aufgaben.webp 1600w"
-                     sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
-                     alt="Projekt mit Aufgabenliste, Filtern, Prioritäten und Fälligkeiten">
-              </a>
-              <figcaption>Aufgaben eines Projekts</figcaption>
-            </figure>
-            <figure class="bildschirm">
-              <a href="/img/screens/1600/meine-aufgaben.webp">
-                <img src="/img/screens/800/meine-aufgaben.webp"
-                     srcset="/img/screens/800/meine-aufgaben.webp 800w, /img/screens/1600/meine-aufgaben.webp 1600w"
-                     sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
-                     alt="Meine Aufgaben über alle Projekte mit heute fälliger Aufgabe">
-              </a>
-              <figcaption>Meine Aufgaben</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== sys ========== -->
-    <section id="sys" class="modul modul-sys hell" aria-labelledby="sys-titel">
-      <div class="inhalt">
-        <div class="modul-kopf">
-          <img class="modul-logo" src="/img/logos/vamireo-sys.webp" width="720" height="155" alt="">
-        </div>
-        <h2 id="sys-titel">VAMIREO.sys – zentrale Verwaltung</h2>
-        <p class="einleitung">
-          Hier richtet die Einrichtung VAMIREO für sich ein: Stammdaten, Organisation, Benutzer und wer
-          was sehen und tun darf.
-        </p>
-        <div class="modul-raster">
-          <ul class="liste">
-            <li><strong>Klienten</strong> (auch per CSV-Import), Fachbereiche, Gruppen, Kontaktpersonen und -rollen, Kataloge</li>
-            <li><strong>Organisation</strong> mit Logo, Impressum und Datenschutzerklärung</li>
-            <li><strong>Rollen &amp; Rechte</strong> per Häkchen, serverseitig geprüft und protokolliert</li>
-            <li><strong>Benutzer</strong>, auf Wunsch mit <strong>Anmeldung über das Active Directory</strong> (nur verschlüsselt; die Rollen werden in VAMIREO vergeben)</li>
-            <li><strong>Software-Info</strong> mit Versionshistorie; auf Wunsch Hinweis auf neue Versionen per E-Mail</li>
-            <li><strong>Mein Profil</strong>: z. B. E-Mails aus VAMIREO.project einzeln abschalten</li>
-            <li><strong>Mailversand (Projekte)</strong>: Zustand und Fehler des E-Mail-Versands für die Systemadministration, ohne Inhalte</li>
-            <li><strong>Handbuch</strong> für Anwender direkt in der Anwendung, auch als PDF</li>
-          </ul>
-          <figure class="bildschirm">
-            <a href="/img/screens/1600/anmeldung.webp?v=2">
-              <img src="/img/screens/800/anmeldung.webp?v=2"
-                   srcset="/img/screens/800/anmeldung.webp?v=2 800w, /img/screens/1600/anmeldung.webp?v=2 1600w"
-                   sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
-                   alt="Anmeldeseite mit der Bedeutung von VAMIREO und dem Anmeldeformular">
-            </a>
-            <figcaption>Anmeldeseite (neu in 0.33.1)</figcaption>
-          </figure>
-        </div>
+        <h3>Geplant nach Version 1.0.0</h3>
+        <ul class="liste">
+          <li>Fachliche Erweiterungen, zum Beispiel Mischen und Abfüllen, Lohnfertigung und Inventur</li>
+        </ul>
+        <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.erp">Quellcode von VAMIREO.erp auf GitHub</a></p>
       </div>
     </section>
 
     <!-- ========== recruiting ========== -->
-    <section id="recruiting" class="modul modul-recruiting" aria-labelledby="recruiting-titel">
+    <section id="recruiting" class="modul modul-recruiting hell" aria-labelledby="recruiting-titel">
       <div class="inhalt">
         <div class="modul-kopf">
           <img class="modul-logo" src="/img/logos/vamireo-recruiting.webp" width="720" height="137" alt="">
         </div>
-        <h2 id="recruiting-titel">VAMIREO.recruiting – Bewerbermanagement <span class="neu">neu</span></h2>
+        <h2 id="recruiting-titel">VAMIREO.recruiting – Bewerbermanagement</h2>
         <p class="einleitung">
           Von der Stellenausschreibung bis zur Einstellung oder Absage: Personalabteilung und Fachbereiche
-          bearbeiten Bewerbungen gemeinsam, mit klaren Zuständigkeiten und Fristen. VAMIREO.recruiting ist
-          eine <strong>eigenständige Anwendung</strong> im Stil von VAMIREO, mit eigener Installation,
-          Datenbank, Anmeldung und Rechteverwaltung. Mit doku, erp, project und sys ist sie technisch nicht verbunden.
+          bearbeiten Bewerbungen gemeinsam, mit klaren Zuständigkeiten und Fristen.
         </p>
         <div class="hinweisbox" role="note">
-          <h3>Version 0.5.1, noch nicht produktionsbereit</h3>
+          <h3>Version 0.5.5, noch nicht produktionsbereit</h3>
           <p>
             VAMIREO.recruiting ist in Entwicklung und <strong>noch nicht für echte Bewerberdaten freigegeben</strong>.
             Eingesetzt werden darf es erst nach erfolgreicher Abnahme und Freigabe.
@@ -479,20 +350,18 @@
         </div>
         <ul class="liste">
           <li><strong>Stellen</strong> anlegen, mit formatiertem Text beschreiben und veröffentlichen</li>
-          <li><strong>Karriereportal</strong> für Bewerbende: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung der Dateien, Eingangsbestätigung per E-Mail, Impressum und Datenschutzhinweise; Überschrift, Einleitung, Farbe und Logo des Portals lassen sich an die eigene Website anpassen</li>
-          <li><strong>Bewerbung erfassen</strong> für Bewerbungen per Post, E-Mail oder persönlich</li>
+          <li><strong>Karriereportal</strong> für Bewerbende: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung, Eingangsbestätigung per E-Mail; anpassbar an die eigene Website</li>
+          <li><strong>E-Mail-Eingang</strong> <span class="neu">neu in 0.5.2</span>: Bewerbungen aus dem Bewerbungspostfach werden auf Klick übernommen, nie automatisch angelegt; Bewerbungen per Post oder persönlich lassen sich von Hand erfassen</li>
           <li><strong>Bewerberakte</strong> mit Unterlagen, internen Notizen, freiwilligen Bewertungen (ohne Gesamtpunktzahl und ohne automatische Auswertung) und Statusverlauf</li>
-          <li><strong>Ablauf</strong>: Prüfung, Weiterleitung an Fachbereiche, Einladungs- oder Absagevorschlag, Freigabe durch die Personalabteilung; der Status wechselt erst, wenn die E-Mail an den Mailserver übergeben ist</li>
-          <li><strong>Vorstellungsgespräche</strong> mit Ort, Dauer, optionalem Videolink und internen Teilnehmenden; Einladung, Verschiebung und Absage mit <strong>Kalenderdatei</strong>; Gespräch dokumentieren, Zusage versenden, Einstellung erfassen</li>
-          <li><strong>Kommunikationsverlauf</strong> aller E-Mails an Bewerbende, E-Mail-Vorlagen mit Vorschau, Einzelnachrichten wie Zwischenbescheide</li>
-          <li><strong>Übersicht</strong> mit Kennzahlen, <strong>Liste</strong> und <strong>Tafel</strong> nach Status, <strong>Kalender</strong> mit Gesprächen und Wiedervorlagen; Fristen mit Eskalation</li>
-          <li><strong>Anmeldung</strong> mit lokalem Konto oder Active Directory, Zwei-Faktor-Anmeldung; Rollen und Rechte je Organisationseinheit, serverseitig geprüft</li>
-          <li><strong>Bewerberpool</strong> <span class="neu">neu in 0.5</span>: Einwilligung per persönlichem Link (Einwilligen, Ablehnen, Widerruf), Schlagworte, Zuordnung zu Stellen, Suche; Ende bei Widerruf oder nach 12 Monaten</li>
-          <li><strong>Löschkonzept</strong> <span class="neu">neu in 0.5</span>: Löschdatum je Abschlussart, tägliche automatische Löschung von Akte, Unterlagen und Nachrichten, Löschsperren, Löschübersicht und Löschnachweis ohne Personendaten</li>
-          <li><strong>Rechte der Betroffenen</strong> <span class="neu">neu in 0.5</span>: Datenauskunft als ZIP, Einschränkung der Verarbeitung, vorzeitige Löschung</li>
-          <li><strong>Beteiligung und Freigaben</strong> <span class="neu">neu in 0.5</span>: Regeln je Rolle und Organisationseinheit, Beteiligungsanfragen, erforderliche Freigaben vor der Zusage</li>
-          <li><strong>Auswertungen</strong> <span class="neu">neu in 0.5</span>: Kennzahlen, Bearbeitungsdauern, Eingang je Monat und Verteilungen mit Filtern, jede Grafik auch als Tabelle, Export als CSV und Excel; Werte unter 5 werden zum Schutz einzelner Personen nicht ausgewiesen</li>
-          <li><strong>Audit-Protokoll</strong> mit Filter und CSV-Export</li>
+          <li><strong>Ablauf</strong>: Prüfung, Weiterleitung an Fachbereiche, Einladungs- oder Absagevorschlag, Freigabe durch die Personalabteilung</li>
+          <li><strong>Vorstellungsgespräche</strong> mit Einladung, Verschiebung und Absage samt Kalenderdatei; Gespräch dokumentieren, Zusage versenden, Einstellung erfassen</li>
+          <li><strong>Übersicht</strong> mit Kennzahlen, <strong>Liste</strong> und <strong>Tafel</strong> nach Status, <strong>Kalender</strong>; Fristen mit Eskalation</li>
+          <li><strong>Bewerberpool</strong> mit Einwilligung per persönlichem Link; Ende bei Widerruf oder nach 12 Monaten</li>
+          <li><strong>Löschkonzept</strong> mit täglicher automatischer Löschung, Löschsperren und Löschnachweis ohne Personendaten; <strong>Rechte der Betroffenen</strong>: Datenauskunft, Einschränkung, vorzeitige Löschung</li>
+          <li><strong>Beteiligung und Freigaben</strong> je Rolle und Organisationseinheit</li>
+          <li><strong>Auswertungen</strong> mit Export als CSV und Excel; Werte unter 5 werden zum Schutz einzelner Personen nicht ausgewiesen</li>
+          <li><strong>Anmeldung</strong> mit lokalem Konto, Active Directory oder <strong>Windows-Anmeldung</strong> <span class="neu">neu in 0.5.5</span>; Zwei-Faktor-Anmeldung für die Administration immer an</li>
+          <li><strong>Als App installierbar</strong> <span class="neu">neu in 0.5.5</span>, ohne Bewerberdaten auf dem Gerät zu speichern; <strong>Handbuch</strong> durchsuchbar und druckbar</li>
           <li>Keine automatische Bewertung, Auswahl oder Ablehnung und keine externen KI-Dienste: Entscheidungen treffen Menschen</li>
         </ul>
         <ul class="galerie" aria-label="Bildschirmfotos aus VAMIREO.recruiting">
@@ -516,21 +385,126 @@
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/recruiting-auswertungen.webp"><img src="/img/screens/800/recruiting-auswertungen.webp" width="1600" height="1000" loading="lazy" alt="Auswertungen mit Kennzahlen, Eingang je Monat und Verteilungen; kleine Werte als „< 5“"></a>
+              <a href="/img/screens/1600/recruiting-auswertungen.webp?v=2"><img src="/img/screens/800/recruiting-auswertungen.webp?v=2" width="1600" height="1000" loading="lazy" alt="Auswertungen mit Kennzahlen, Eingang je Monat und Verteilungen; kleine Werte als „&lt; 5“"></a>
               <figcaption>Auswertungen</figcaption>
             </figure>
           </li>
           <li>
             <figure class="bildschirm">
-              <a href="/img/screens/1600/recruiting-datenschutz.webp"><img src="/img/screens/800/recruiting-datenschutz.webp" width="1600" height="1000" loading="lazy" alt="Bereich „Datenschutz und Löschung“ in der Bewerberakte mit Löschsperre, Einschränkung, Datenauskunft und vorzeitiger Löschung"></a>
+              <a href="/img/screens/1600/recruiting-datenschutz.webp?v=2"><img src="/img/screens/800/recruiting-datenschutz.webp?v=2" width="1600" height="1000" loading="lazy" alt="Bereich „Datenschutz und Löschung“ in der Bewerberakte mit Löschsperre, Einschränkung, Datenauskunft und vorzeitiger Löschung"></a>
               <figcaption>Datenschutz und Löschung</figcaption>
             </figure>
           </li>
         </ul>
+
         <h3>Geplant</h3>
         <ul class="liste">
           <li>Qualitätssicherung und Abnahme (Phase 6), unter anderem Sicherheitsprüfung, Lasttest, Backup und Wiederherstellung; erst danach Freigabe für echte Bewerberdaten</li>
         </ul>
+        <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.recruiting">Quellcode von VAMIREO.recruiting auf GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- ========== hr ========== -->
+    <section id="hr" class="modul modul-hr" aria-labelledby="hr-titel">
+      <div class="inhalt">
+        <div class="modul-kopf">
+          <img class="modul-logo" src="/img/logos/vamireo-hr.webp" width="720" height="170" alt="">
+        </div>
+        <h2 id="hr-titel">VAMIREO.hr – Arbeitsmedizinische Vorsorge <span class="neu">neu</span></h2>
+        <p class="einleitung">
+          Die Personalanwendung der Familie. Ihr erstes Modul führt eine <strong>organisatorische
+          Vorsorgekartei</strong>: Sie berechnet Fristen, erinnert und dokumentiert Angebote, Veranlassungen
+          und Durchführungen. Diagnosen oder Befunde speichert sie nicht, und Entscheidungen trifft sie nicht.
+        </p>
+        <div class="hinweisbox" role="note">
+          <h3>Version 0.6.2, noch nicht produktionsbereit</h3>
+          <p>
+            VAMIREO.hr ist <strong>noch nicht für echte Beschäftigtendaten freigegeben</strong>. Offen ist die
+            Abnahme in der Umgebung der Einrichtung; erst danach darf es eingesetzt werden.
+          </p>
+        </div>
+        <div class="modul-raster">
+          <ul class="liste">
+            <li><strong>Maßnahmenkatalog</strong>, <strong>Tätigkeitsprofile</strong> und betriebsärztliche Dienste; Beschäftigte auch per CSV-Import</li>
+            <li><strong>Fristberechnung nach AMR 2.1</strong> mit angezeigter Quelle und Rechenweg; fehlt eine Angabe, entsteht ein Klärfall statt einer angenommenen Frist</li>
+            <li><strong>Übersicht</strong> mit Fälligkeiten in 30, 60 und 90 Tagen, <strong>Jahresvorschau</strong> und Erinnerungen; Bereichsleitungen sehen den Status ihres Bereichs</li>
+            <li><strong>Angebote und Veranlassungen</strong>, Quittierung durch Personalabteilung oder Betriebsarzt</li>
+            <li><strong>Termine</strong> mit Kapazität, <strong>Schreiben</strong> aus Textvorlagen auf eigenem PDF-Briefpapier, mit Freigabe, Versand und Rückläufern</li>
+            <li><strong>Mobile Quittierung</strong> für Betriebsärzte per QR-Code im Schreiben; Vorsorgebescheinigung als Datei</li>
+          </ul>
+          <ul class="liste">
+            <li><strong>Jahresplanung</strong> mit Abstimmung und Freigabe durch Betriebsarzt und Arbeitsschutz; Termine direkt aus dem Plan</li>
+            <li><strong>Auswertungen</strong> als PDF, Excel und CSV, Auszug der Vorsorgekartei und Export für Behörden</li>
+            <li><strong>Aufbewahrungsfristen</strong> mit Vier-Augen-Freigabe, Löschprüfung, Löschsperren und Löschprotokoll; Prüfeinsicht für den Datenschutz</li>
+            <li>Rollen Personalabteilung, Betriebsarzt, Bereichsleitung, Interner Arbeitsschutz und Datenschutz</li>
+            <li><strong>Hilfe</strong>: Das „?“ öffnet den passenden Abschnitt im Handbuch</li>
+            <li>Skripte für Installation, Update, verschlüsselte Sicherung, Wiederherstellung und Deinstallation mit automatisiertem Wiederherstellungstest</li>
+          </ul>
+        </div>
+
+        <h3>Geplant</h3>
+        <ul class="liste">
+          <li>Abnahme in der Umgebung der Einrichtung, danach Freigabe für den Einsatz</li>
+        </ul>
+        <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.hr">Quellcode von VAMIREO.hr auf GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- ========== Gemeinsamer Rahmen ========== -->
+    <section id="rahmen" class="modul modul-sys hell" aria-labelledby="rahmen-titel">
+      <div class="inhalt">
+        <div class="modul-kopf">
+          <img class="modul-logo" src="/img/logos/vamireo-sys.webp" width="720" height="155" alt="">
+        </div>
+        <h2 id="rahmen-titel">Gemeinsamer Rahmen: VAMIREO.sys</h2>
+        <p class="einleitung">
+          VAMIREO.sys ist keine eigene Anwendung, sondern die gemeinsame Grundlage der Familie: Es legt
+          fest, was jede VAMIREO-Anwendung mitbringt. Deshalb sehen alle Anwendungen gleich aus, und wer
+          eine kennt, findet sich in den anderen zurecht.
+        </p>
+        <div class="modul-raster">
+          <ul class="liste">
+            <li><strong>Gleiche Oberfläche</strong>: Kopfzeile, Navigation und Bedienung nach demselben Muster</li>
+            <li><strong>Eigener sys-Bereich</strong> in jeder Anwendung: Benutzer, Rollen und Rechte, Organisation mit Logo, Anbindungen, Einstellungen und Audit-Protokoll</li>
+            <li><strong>Anmeldung</strong> mit lokalem Konto, über das <strong>Active Directory</strong> oder per <strong>Windows-Anmeldung</strong> (Kerberos) ohne erneute Passworteingabe</li>
+            <li><strong>Zwei-Faktor-Anmeldung</strong> für die Administration; Administrationsrechte nur für lokale Konten</li>
+            <li><strong>E-Mail-Versand</strong> mit Testmail, Vorlagen und Versandprotokoll</li>
+            <li><strong>Software-Info</strong>, Changelog und <strong>Handbuch</strong> in der Anwendung, durchsuchbar und druckbar</li>
+            <li><strong>Links zu den anderen VAMIREO-Anwendungen</strong> in der Navigation</li>
+            <li><strong>Als App installierbar</strong> (PWA) auf PC, Tablet und Smartphone</li>
+          </ul>
+          <div class="stapel">
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/rahmen-anmeldung-windows.webp">
+                <img src="/img/screens/800/rahmen-anmeldung-windows.webp"
+                     srcset="/img/screens/800/rahmen-anmeldung-windows.webp 800w, /img/screens/1600/rahmen-anmeldung-windows.webp 1600w"
+                     sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
+                     alt="Anmeldeseite mit der Bedeutung von VAMIREO, Windows-Anmeldung und Anmeldeformular">
+              </a>
+              <figcaption>Anmeldung mit Windows-Anmeldung</figcaption>
+            </figure>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/rahmen-einstellungen.webp">
+                <img src="/img/screens/800/rahmen-einstellungen.webp"
+                     srcset="/img/screens/800/rahmen-einstellungen.webp 800w, /img/screens/1600/rahmen-einstellungen.webp 1600w"
+                     sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
+                     alt="sys-Bereich mit den Links zu anderen VAMIREO-Anwendungen">
+              </a>
+              <figcaption>Links zu anderen Anwendungen</figcaption>
+            </figure>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/rahmen-handbuch.webp">
+                <img src="/img/screens/800/rahmen-handbuch.webp"
+                     srcset="/img/screens/800/rahmen-handbuch.webp 800w, /img/screens/1600/rahmen-handbuch.webp 1600w"
+                     sizes="(min-width: 60rem) 34rem, 100vw" width="1600" height="1000" loading="lazy"
+                     alt="Benutzerhandbuch in der Anwendung mit Suche, Inhaltsverzeichnis und Druckansicht">
+              </a>
+              <figcaption>Handbuch in der Anwendung</figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.sys">Gemeinsame Systemanforderungen (VAMIREO.sys) auf GitHub</a></p>
       </div>
     </section>
 
@@ -556,8 +530,8 @@
       <div class="inhalt">
         <h2 id="technik-titel">Technik &amp; Datenschutz</h2>
         <p class="einleitung">
-          VAMIREO läuft auf dem eigenen Server der Einrichtung. Die Daten der begleiteten Menschen
-          verlassen das Haus nicht, es sei denn, Sie schalten einen externen Dienst ausdrücklich ein.
+          Jede VAMIREO-Anwendung läuft auf dem eigenen Server der Einrichtung. Die Daten verlassen das
+          Haus nicht, es sei denn, Sie schalten einen externen Dienst ausdrücklich ein.
         </p>
 
         <div class="saeulen">
@@ -568,36 +542,45 @@
           </div>
           <div class="karte">
             <h3>Rechte, die greifen</h3>
-            <p>Rechte werden serverseitig je Rolle und je Objekt geprüft. Ein Prüfprotokoll hält Änderungen
-              fest, und in technischen Logs landen keine Inhalte.</p>
+            <p>Rechte werden serverseitig je Rolle und je Objekt geprüft. Ein Audit-Protokoll hält
+              Änderungen fest, und in technischen Logs landen keine Inhalte.</p>
           </div>
           <div class="karte">
-            <h3>Lokale Spracherkennung</h3>
-            <p>Diktieren funktioniert ohne Cloud: Die Spracherkennung läuft auf dem eigenen Server.
-              Datei-Anhänge werden auf Viren geprüft.</p>
+            <h3>Getrennte Daten</h3>
+            <p>Jede Anwendung hat ihre eigene Datenbank und Anmeldung. Wer nur Bewerbungen bearbeitet,
+              hat keinen Zugang zur Betreuungsdokumentation.</p>
           </div>
           <div class="karte">
-            <h3>Open Source</h3>
-            <p>VAMIREO steht unter der GNU General Public License v3 oder später. Der Quellcode ist
-              derzeit noch nicht öffentlich zugänglich.</p>
+            <h3>Offener Quellcode</h3>
+            <p>Alle Anwendungen stehen unter der GNU General Public License v3 oder später. Der
+              Quellcode ist öffentlich auf GitHub.</p>
           </div>
         </div>
 
         <h3>Für IT-Verantwortliche</h3>
         <div class="tabelle-huelle">
           <table class="tabelle-stapel">
-            <caption class="visuell-versteckt">Technische Eckdaten von VAMIREO</caption>
+            <caption class="visuell-versteckt">Technische Eckdaten der VAMIREO-Anwendungen</caption>
             <tbody>
-              <tr><th scope="row">Betrieb</th><td>eigener Server bzw. eigene VM, Docker Compose, hinter eigenem Reverse Proxy</td></tr>
-              <tr><th scope="row">Bausteine</th><td>Python/FastAPI, PostgreSQL 16, React/TypeScript, ClamAV, Whisper (lokale Spracherkennung)</td></tr>
-              <tr><th scope="row">Daten</th><td>bleiben auf dem eigenen Server; keine Telemetrie; externe Dienste nur optional</td></tr>
+              <tr><th scope="row">Betrieb</th><td>je Anwendung eigene Installation mit Docker Compose auf eigenem Server bzw. eigener VM, hinter eigenem Reverse Proxy; mehrere Anwendungen auf demselben Host möglich</td></tr>
+              <tr><th scope="row">Bausteine</th><td>Python/FastAPI, PostgreSQL, React/TypeScript; je nach Anwendung ClamAV (Virenprüfung), Whisper (lokale Spracherkennung), Celery und Redis</td></tr>
+              <tr><th scope="row">Daten</th><td>je Anwendung eigene Datenbank auf dem eigenen Server; keine Telemetrie; externe Dienste nur optional</td></tr>
               <tr><th scope="row">Zugriff</th><td>Browser auf PC, Tablet und Smartphone; als App installierbar (PWA)</td></tr>
-              <tr><th scope="row">Anmeldung</th><td>lokale Konten oder Active Directory (LDAPS)</td></tr>
-              <tr><th scope="row">Sicherheit</th><td>Rechte serverseitig je Rolle und je Objekt geprüft, Prüfprotokoll, keine Inhalte in Logs</td></tr>
+              <tr><th scope="row">Anmeldung</th><td>lokale Konten, Active Directory (LDAPS) oder Windows-Anmeldung (Kerberos); Zwei-Faktor-Anmeldung für die Administration</td></tr>
+              <tr><th scope="row">Betriebsskripte</th><td>Installation, Update, verschlüsselte Sicherung, Wiederherstellung und Deinstallation</td></tr>
               <tr><th scope="row">Lizenz</th><td>GNU GPL v3 oder später</td></tr>
             </tbody>
           </table>
         </div>
+
+        <h3>Quellcode</h3>
+        <ul class="liste">
+          <li><strong>VAMIREO.doku</strong> 0.5.5: <a href="https://github.com/tomi-w80/vamireo.doku">github.com/tomi-w80/vamireo.doku</a></li>
+          <li><strong>VAMIREO.erp</strong> 0.2.0: <a href="https://github.com/tomi-w80/vamireo.erp">github.com/tomi-w80/vamireo.erp</a></li>
+          <li><strong>VAMIREO.recruiting</strong> 0.5.5: <a href="https://github.com/tomi-w80/vamireo.recruiting">github.com/tomi-w80/vamireo.recruiting</a></li>
+          <li><strong>VAMIREO.hr</strong> 0.6.2: <a href="https://github.com/tomi-w80/vamireo.hr">github.com/tomi-w80/vamireo.hr</a></li>
+          <li><strong>VAMIREO.sys</strong> (gemeinsame Anforderungen): <a href="https://github.com/tomi-w80/vamireo.sys">github.com/tomi-w80/vamireo.sys</a></li>
+        </ul>
       </div>
     </section>
 
@@ -606,42 +589,47 @@
       <div class="inhalt">
         <h2 id="stand-titel">Stand &amp; Fahrplan</h2>
         <p class="einleitung">
-          VAMIREO ist in aktiver Entwicklung. Die aktuelle Version ist <strong>0.37.5</strong>.
-          Versionen mit 0.x sind Entwicklungsversionen.
+          Alle Anwendungen sind in aktiver Entwicklung. Versionen mit 0.x sind Entwicklungsversionen,
+          jede Anwendung zählt ihre Versionen für sich.
         </p>
 
         <div class="hinweisbox" role="note">
-          <h3>Noch nicht für echte Klientendaten freigegeben</h3>
+          <h3>Noch keine Anwendung im Echtbetrieb</h3>
           <p>
-            Ein <strong>Pilotbetrieb auf eigenem Server ist möglich, aber nur mit synthetischen Testdaten.</strong>
-            Bevor VAMIREO mit echten Klientendaten eingesetzt werden kann (Version 1.0.0), fehlt noch:
+            Keine VAMIREO-Anwendung ist bisher für echte Klienten-, Bewerber- oder Beschäftigtendaten
+            freigegeben. Erprobt werden sie <strong>nur mit erfundenen Testdaten</strong>. Jede Anwendung
+            wird erst nach ihrer Abnahme freigegeben.
           </p>
-          <ul class="liste">
-            <li>getestetes Backup und Restore</li>
-            <li>Zwei-Faktor-Anmeldung für Administratoren</li>
-            <li>Datenschutz-Folgenabschätzung</li>
-            <li>technisch-organisatorische Maßnahmen</li>
-            <li>Sicherheitstest</li>
-            <li>Unterschrift durch Vertretung</li>
-          </ul>
-          <p class="klein">Die Anmeldung über das Active Directory ist gegen ein echtes Verzeichnis noch nicht erprobt.</p>
         </div>
 
-        <h3>Geplant</h3>
+        <h3>VAMIREO.doku</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.37.5</span> aktuell: Bestellung an Lieferanten als Geschäftsbrief; seit 0.37.2–0.37.4 Kunden, Artikel und Lager in Reitern, Biolager und Bio-Artikel; seit 0.37.1 E-Rechnung (ZUGFeRD, XRechnung) und eigene Formulare, seit 0.37.0 Rechnungen mit Lohnanteil</li>
-          <li><span class="version">0.38.0</span> Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD)</li>
-          <li><span class="version">0.39.0</span> Lohnfertigung mit Beistellteilen</li>
-          <li><span class="version">0.40.0</span> Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen</li>
-          <li><span class="version">1.0.0</span> Freigabe für echte Klientendaten</li>
+          <li class="aktuell"><span class="version">0.5.5</span> aktuell: aus dem früheren Gesamtsystem herausgelöst, mit eigener Datenbank, Zwei-Faktor- und Windows-Anmeldung, Handbüchern, App und Betriebsskripten</li>
+          <li><span class="version">1.0.0</span> Echtbetrieb nach Umstellung und Abnahme</li>
         </ol>
-        <p class="klein">Reihenfolge und Inhalte der geplanten Versionen können sich ändern.</p>
+
+        <h3>VAMIREO.erp</h3>
+        <ol class="zeitstrahl">
+          <li class="aktuell"><span class="version">0.2.0</span> aktuell: alle Funktionen der Warenwirtschaft als eigene Anwendung, mit Fachbereichen für Standorte und eigenen Rollen</li>
+          <li><span class="version">1.0.0</span> Echtbetrieb nach der Abnahme, geplant ab 01.01.2027</li>
+          <li><span class="version">danach</span> fachliche Erweiterungen wie Mischen und Abfüllen, Lohnfertigung und Inventur</li>
+        </ol>
 
         <h3>VAMIREO.recruiting</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.5.1</span> aktuell: Bewerberpool, Auswertungen, Beteiligung und Freigaben, Löschkonzept und Rechte der Betroffenen (0.5.0), anpassbares Karriereportal (0.5.1); davor Vorstellungsgespräche (0.4), Bewerbungsworkflow (0.3), Bewerbungseingang und Karriereportal (0.2), Anmeldung, Rollen und Rechte (0.1)</li>
+          <li class="aktuell"><span class="version">0.5.5</span> aktuell: Windows-Anmeldung, App, durchsuchbares Handbuch; seit 0.5.2 E-Mail-Eingang aus dem Bewerbungspostfach</li>
           <li><span class="version">Phase 6</span> Qualitätssicherung und Abnahme, danach Freigabe für echte Bewerberdaten</li>
         </ol>
+
+        <h3>VAMIREO.hr</h3>
+        <ol class="zeitstrahl">
+          <li class="aktuell"><span class="version">0.6.2</span> aktuell: Vorsorgekartei, Termine und Schreiben, mobile Quittierung, Jahresplanung, Auswertungen und Löschkonzept, Betriebsskripte</li>
+          <li><span class="version">Abnahme</span> in der Umgebung der Einrichtung, danach Freigabe für den Einsatz</li>
+        </ol>
+        <p class="klein">
+          Reihenfolge und Inhalte geplanter Versionen können sich ändern. Projekte und Aufgaben
+          (VAMIREO.project) gibt es bisher nur im früheren, nicht öffentlichen Gesamtsystem.
+        </p>
       </div>
     </section>
 
@@ -664,7 +652,7 @@
   <footer class="fuss">
     <div class="inhalt">
       <div>
-        <p><strong>VAMIREO</strong>, Software für die Eingliederungshilfe</p>
+        <p><strong>VAMIREO</strong>, Softwarefamilie für die Eingliederungshilfe</p>
         <p>Software: GNU GPL v3 oder später · © 2026 Thomas Warnecke</p>
         <p>Alle Bildschirmfotos zeigen ausschließlich erfundene Demodaten.</p>
       </div>

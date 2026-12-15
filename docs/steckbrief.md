@@ -1,26 +1,28 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 10.12.2026 · Grundlage: VAMIREO Version 0.37.5 (README, Handbuch und Versionshistorie
-des Produkt-Repositorys VAMIREO, das **privat** ist) sowie VAMIREO.recruiting Version 0.5.1
-(README, Changelog und Entwicklungsplan des Repositorys VAMIREO.recruiting)
+Stand: 15.12.2026 · Grundlage: die öffentlichen Repositorys der VAMIREO-Familie auf GitHub
+(README, Changelog, Handbücher): VAMIREO.doku 0.5.5, VAMIREO.erp 0.2.0, VAMIREO.recruiting 0.5.5,
+VAMIREO.hr 0.6.2 und VAMIREO.sys (gemeinsame Systemanforderungen)
 
-Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es in
-VAMIREO tatsächlich gibt. Was geplant ist, steht ausdrücklich unter „Geplant“. Offene
-Entscheidungen stehen am Ende; sie werden nicht erfunden, sondern mit dem Projektverantwortlichen
-geklärt.
+Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es
+tatsächlich gibt. Was geplant ist, steht ausdrücklich unter „Geplant“. Offene Entscheidungen stehen
+am Ende; sie werden nicht erfunden, sondern mit dem Projektverantwortlichen geklärt.
 
 ---
 
 ## 1. Worum geht es?
 
-**VAMIREO** ist eine ganzheitliche, **selbst gehostete** Software für die **Eingliederungshilfe**
-– für Einrichtungen, die Menschen mit Behinderung begleiten, und ihre Werkstätten. Sie verbindet
-Betreuungsdokumentation, Verwaltung und Warenwirtschaft in einer Anwendung im Browser.
+**VAMIREO** ist eine **Softwarefamilie** für die **Eingliederungshilfe** – für Einrichtungen, die
+Menschen mit Behinderung begleiten, und ihre Werkstätten. Das frühere Gesamtsystem
+ist nach Fachbereichen in **eigenständige Anwendungen** aufgeteilt. Jede hat ihre eigene
+Installation, Datenbank, Anmeldung, Rechteverwaltung und Versionsnummer; alle folgen denselben
+Systemanforderungen (VAMIREO.sys) und sehen deshalb gleich aus.
 
-- Eigenentwicklung, läuft auf dem eigenen Server der Einrichtung (Docker Compose)
+- Eigenentwicklung, jede Anwendung läuft auf dem eigenen Server der Einrichtung (Docker Compose)
 - keine Pflicht-Anbindung an Cloud-Dienste, keine Telemetrie
 - Oberfläche auf Deutsch, Ziel Barrierefreiheit nach **WCAG 2.2 AA**
 - Lizenz: **GNU GPL v3 oder später** · © 2026 Thomas Warnecke
+- Quellcode **öffentlich** auf GitHub (siehe §2)
 
 ### Was bedeutet VAMIREO?
 
@@ -38,198 +40,124 @@ Bild: `material/screenshots/vamireo-bedeutung.jpg` bzw. `material/logos/vamireo-
 
 ---
 
-## 2. Die Module
+## 2. Die Anwendungen
 
-Die Anwendung besteht aus Bereichen, zwischen denen man über Reiter wechselt. Jede Person sieht nur
-die Bereiche, für die sie Rechte hat (wer nur im Lager arbeitet, sieht doku nicht).
+| Anwendung | Inhalt | Version | Repository |
+| --- | --- | --- | --- |
+| VAMIREO.doku | Betreuung und Dokumentation (mit eigener Verwaltung) | 0.5.5 | github.com/tomi-w80/vamireo.doku |
+| VAMIREO.erp | Warenwirtschaft und Produktion | 0.2.0 | github.com/tomi-w80/vamireo.erp |
+| VAMIREO.recruiting | Bewerbermanagement | 0.5.5 | github.com/tomi-w80/vamireo.recruiting |
+| VAMIREO.hr | Personal: arbeitsmedizinische Vorsorge | 0.6.2 | github.com/tomi-w80/vamireo.hr |
+| VAMIREO.sys | gemeinsame Systemanforderungen (keine eigene Anwendung) | – | github.com/tomi-w80/vamireo.sys |
 
-### VAMIREO.doku – Betreuung und Dokumentation
+Das frühere Gesamtsystem (Repository VAMIREO, **privat**, zuletzt 0.37.5) enthält weiterhin
+**VAMIREO.project** (Projekte und Aufgaben); dafür gibt es noch keine eigene Anwendung.
 
-- **Übersicht** mit anstehenden Terminen, offenen Entwürfen, zugeordneten Klienten und Geburtstagen
-- **Meine Klienten**: Karten mit Fälligkeiten, offenen Entwürfen, Geburtstagen und Favoriten
-- **Klientenakte**: Stammdaten, wichtige Hinweise, Kontaktpersonen mit Zeitraum, Dokumente mit
-  Dokumentart, „gültig bis“ und Wiedervorlage, Einwilligungen (Profilfoto nur mit Einwilligung)
-- **Dokumentation**: Betreuungs-, Gruppen- und Schnelldokumentation, Maßnahmennachweise mit
-  Teilnehmerliste; Felder für Ziel, Maßnahme, Ergebnis und Handlungsbedarf; Entwürfe
-- **Unterschriften und Quittierungen** direkt im Browser
-- **Diktieren** in Dokumentationsfeldern – Spracherkennung (Whisper) **auf dem eigenen Server**
-- **Verlaufsbericht** je Klient und Berichte als **PDF** mit Logo der Einrichtung
-- **Datei-Anhänge** mit Virenprüfung (ClamAV)
-- **Mitteilungen**, optional auch per WhatsApp über die offizielle Business-Plattform
-  (standardmäßig ausgeschaltet)
-- **Als App installierbar** (PWA); **Schnelldokumentation ohne Verbindung**, verschlüsselt auf dem
-  Gerät, automatische Übertragung, sobald wieder Netz da ist
+### VAMIREO.doku 0.5.5 – lauffähig, noch nicht im Echtbetrieb
 
-### VAMIREO.erp – Warenwirtschaft und Produktion
+Aus dem Gesamtsystem 0.37.5 herausgelöst. Echtbetrieb mit 1.0.0 nach Umstellung und Abnahme; bis
+dahin läuft doku im Gesamtsystem (nur Testdaten).
 
-Entstanden für eine Werkstatt mit Kaffeerösterei – die Funktionen sind allgemein nutzbar.
+- Alle Funktionen der Betreuungsdokumentation wie in 0.37.5: Übersicht, Meine Klienten,
+  Klientenakte, Betreuungs-/Gruppen-/Schnelldokumentation, Maßnahmennachweise, Unterschriften,
+  Diktieren (Whisper lokal), Verlaufsbericht und PDF, Anhänge mit Virenprüfung, Mitteilungen
+  (WhatsApp optional, aus), App mit Schnelldokumentation ohne Verbindung
+- Verwaltung (sys): Klienten (CSV-Import), Fachbereiche, Gruppen, Kontaktpersonen, Kataloge,
+  Organisation mit Logo
+- Eigene PostgreSQL-17-Datenbank, E-Mail-Warteschlange, Zwei-Faktor-Anmeldung (Pflicht für die
+  Administration), Windows-Anmeldung (Kerberos, nur AES), Handbücher in der Anwendung (durchsuchbar,
+  Druckansicht), Betriebsskripte (Installation, Update, verschlüsselte Sicherung, Wiederherstellung)
 
-- **Artikel** mit Preistabelle, Kunden und Lieferanten, **Lager** mit Lagerplätzen; die Karten
-  sind in **Reiter** gegliedert (0.37.2–0.37.4): Kunden/Lieferanten (Warenwirtschaft,
-  Rechnungsanschrift, Lieferanschriften, Ansprechpartner), Artikel (Stammdaten, Einheit und
-  Verpackung, Einkauf, Preise, Bestand, Bewegungen), Lager (Lagerübersicht, Freilager, Standort,
-  Lager anlegen, Lagerplätze)
-- **Biolager** (0.37.3): Bio-Artikel nur ins Biolager, ins Biolager nur Bio-Artikel – geprüft
-  beim Einlagern, Wareneingang, Korrekturzugang und Umlagerung; Sperr-, Ausschuss- und
-  Produktionslager ausgenommen
-- **Buchen**: Ein-, Aus- und Umlagern mit unveränderlichem Bewegungsjournal und Storno;
-  **Bestände** je Lager, Mindestbestand, Bestandsliste als PDF
-- **Etiketten** mit QR-Code; **Kamera-Scan** von QR-Codes auf Smartphone und Tablet
-- **Stücklisten** mit Versionen, Freigabe und mehrstufiger Bedarfsrechnung
-- **Einkauf**: Lieferantenkonditionen mit Preisstaffeln, **automatische Bestellvorschläge**,
-  Bestellung als PDF und per E-Mail, **Wareneingang** mit Teillieferungen und Lieferscheinablage;
-  Bestellung als **Geschäftsbrief** mit Briefkopf aus den Firmendaten oder eigenem Formular,
-  neue Formular-Belegart „Bestellung“ (0.37.5)
-- **Auftragsbearbeitung**: **Angebote** (Preisfindung, Rabatte, Steuerausweis, Textbausteine,
-  Geschäftsbrief nach DIN 5008 als PDF) und **Kundenaufträge** mit nachvollziehbaren Fassungen der
-  Auftragsbestätigung, Versand per E-Mail
-- **Chargenverwaltung**: Chargen ab dem Wareneingang, Quarantäne und Freigabe, Sperren und Rückruf,
-  Herkunft und Verwendung jeder Charge
-- **Fertigungsaufträge**: Materialreservierung je Charge, Rückmeldung, neue Charge mit
-  Verknüpfung zu den verbrauchten Chargen, **Fertigungsvorschläge** aus Mindestbestand und
-  Kundenaufträgen, mehrstufig über die Stückliste, Fertigungsauftrag als PDF
-- **Lieferscheine und Warenausgang** (0.35.0): aus dem Kundenauftrag (Teillieferungen, Reste mit
-  Grund streichen) oder ohne Auftrag; keine Preise; Entnahme je Lagerplatz und Charge mit Vorschlag
-  nach FIFO/FEFO; Packzettel, PDF mit Chargennummern, E-Mail mit Versandprotokoll; nach dem Buchen
-  unveränderlich, Storno bucht zurück; Lieferstand je Auftragsposition
-- **Arbeitsgruppen** mit Kostenstelle (0.36.0): je Artikel, Vorschlag im Fertigungsauftrag
-- **Material- und Lohnanteil** an Verkaufspreisen in % und Euro (0.36.0); die Rechnung weist
-  daraus den Lohnanteil aus (§ 223 SGB IX)
-- **Retouren** (0.36.1): gegen einen gebuchten Lieferschein je Entnahme (Lagerplatz, Charge) mit
-  Grund, wahlweise mit Ersatzlieferung; Ware ins Sperrlager, Prüfung mit Freigabe auf einen
-  Lagerplatz oder Verschrottung, auch in Teilmengen; Spalte „Zurück“ im Lieferstand
-- **Rechnungen** (0.37.0): aus einem oder mehreren Lieferscheinen (Sammelrechnung) oder ohne
-  Lieferschein; lückenlose Nummern (RE-/GS-JJJJ-NNNNN), unveränderlich archiviertes PDF mit
-  Prüfsumme, Versand per E-Mail; Summe Lohnanteil netto mit Hinweistext (§ 223 SGB IX);
-  Gutschriften (auch teilweise und aus einer Retoure) und Stornorechnungen
-- **E-Rechnung** (0.37.1): ZUGFeRD (EN 16931) im PDF/A-3 und als XML, gegen das Schema geprüft;
-  XRechnung für Kunden mit Leitweg-ID; abweichende Rechnungsanschrift; Prüfung der Pflichtangaben;
-  Positionen mit 0 % Umsatzsteuer noch nicht als E-Rechnung möglich
-- **Eigene Formulare** (0.37.1): Briefpapier als PDF für alle Verkaufsbelege (Seite 1 und
-  Folgeseiten), Fassungen „gültig ab“, Ränder, Probedruck; Zuordnung zu Mitarbeitenden und Gruppen; löschbar, solange sie auf keinem
-  Beleg stehen (0.37.4)
-- **Rösten mit Einbrand** (0.33.0): Röstmeldung je Röstvorgang mit Röster, Röstzeit,
-  Rohkaffee-Einsatz und gewogenem Röstkaffee; Einbrand in kg und % mit Warnung gegen den Richtwert;
-  **Röstprotokoll** mit Summen als PDF und CSV
+### VAMIREO.erp 0.2.0 – lauffähig, noch nicht im Echtbetrieb
 
-### VAMIREO.project – Projekte und Aufgaben (neu in 0.34.0/0.34.1)
+ERP-Fachteil aus 0.37.5, fachlich unverändert; Grundausstattung aus doku 0.5.5. Startet mit leerer
+Datenbank. Echtbetrieb mit 1.0.0 nach der Abnahme, laut Entwicklungsplan **geplant ab 01.01.2027**.
 
-Interne Projekte und Aufgaben **ohne Klientenbezug** (z. B. Sommerfest, Tag der offenen Tür).
+- Artikel, Lager und Lagerplätze (Reiter, Biolager), Buchen, Bestände, Stücklisten, Kunden und
+  Lieferanten, Preise mit Material-/Lohnanteil, Bestellvorschläge, Bestellungen, Wareneingang,
+  Angebote, Aufträge, Lieferscheine, Retouren, Rechnungen mit E-Rechnung (ZUGFeRD, XRechnung),
+  Chargen, Fertigungsaufträge und -vorschläge, Röstprotokoll, Formulare, CSV-Import, Kamera-Scan
+- Neu: Fachbereiche für die Standorte (erp → Einstellungen); Rollen Lager, Lagerleitung,
+  ERP-Administration, ERP-Revision, Auftragsbearbeitung
+- Geplant nach 1.0.0: Mischen und Abfüllen, Lohnfertigung, Inventur (ohne Termine)
 
-- Eigener Reiter „project“, Rollen **Projektmitarbeit** und **Projektadministration** (Vergabe in sys)
-- **Projekte** anlegen, bearbeiten, archivieren, reaktivieren; Mitglieder mit den Projektrollen
-  Projektleitung, Mitglied, Leseberechtigt
-- **Aufgaben** mit Titel, Beschreibung, Status, Priorität, Verantwortlichen und Fälligkeit;
-  Schnellerfassung, Suche, Filter, Sortierung, **Historie** aller Änderungen
-- **Meine Aufgaben** projektübergreifend; Überfälliges und heute Fälliges hervorgehoben
-- Wer entfernt, auf Leserechte gesetzt oder gesperrt wird, gibt seine Aufgaben automatisch frei
-- **E-Mail bei Zuweisung** (nicht bei Selbstzuweisung) und **Erinnerung am Vortag** der
-  Fälligkeit; beide unter „Mein Profil“ abschaltbar; Versand über einen eigenen Dienst mit
-  Wiederholung, Übersicht „Mailversand (Projekte)“ in sys ohne Inhalte
+### VAMIREO.recruiting 0.5.5 – nicht produktionsbereit
 
-### VAMIREO.sys – zentrale Verwaltung
+Funktionen bis 0.5.1 wie bisher (Stellen, Karriereportal, Bewerberakte, Ablauf, Gespräche,
+Bewerberpool, Löschkonzept, Betroffenenrechte, Beteiligung, Auswertungen mit Kleingruppenschutz,
+Audit-Protokoll). Neu:
 
-- Klienten (auch **CSV-Import**), Fachbereiche, Gruppen, Kontaktpersonen und -rollen, Kataloge
-- Organisation mit Logo, Impressum und Datenschutzerklärung
-- **Rollen & Rechte** per Häkchen – serverseitig geprüft und protokolliert
-- **Benutzer**, optional **Anmeldung über das Active Directory** (nur verschlüsselt; Rollen werden
-  in VAMIREO vergeben)
-- **Software-Info** mit Versionshistorie; Hinweis auf neue Versionen per E-Mail (optional)
-- **Handbuch** für Anwender in der Anwendung, auch als PDF
+- 0.5.2: E-Mail-Eingang aus dem Bewerbungspostfach (IMAP), Übernahme nur auf Klick
+- 0.5.5: Windows-Anmeldung (Kerberos), als App installierbar (keine Bewerberdaten auf dem Gerät),
+  Handbuch durchsuchbar und druckbar, Zwei-Faktor für die Administration immer an
 
-### VAMIREO.recruiting – Bewerbermanagement (eigenständige Anwendung, Version 0.5.1)
+Geplant: Phase 6 Qualitätssicherung und Abnahme. Das Karriereportal ist der Website der ersten
+Einrichtung nachempfunden; die Website zeigt deshalb **kein Bild des Portals**.
 
-Eigene Anwendung im Stil von VAMIREO: eigene Installation (Docker Compose), Datenbank, Anmeldung
-und Rechteverwaltung; **technisch nicht mit doku, erp, project oder sys verbunden**. Version 0.5.1,
-**nicht produktionsbereit**, nicht für echte Bewerberdaten freigegeben (erst nach Abnahme und Freigabe).
+### VAMIREO.hr 0.6.2 – nicht produktionsbereit
 
-- Stellen anlegen (formatierter Text) und veröffentlichen
-- Karriereportal: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung,
-  Eingangsbestätigung per E-Mail, Impressum und Datenschutzhinweise
-- Manuelle Erfassung von Bewerbungen (Post, E-Mail, persönlich)
-- Bewerberakte mit Unterlagen, internen Notizen, freiwilligen Bewertungen (keine Gesamtpunktzahl,
-  keine automatische Auswertung), Statusverlauf
-- Ablauf: Prüfung, Weiterleitung an Fachbereiche, Einladungs-/Absagevorschlag, Freigabe; Status
-  wechselt erst nach Übergabe der E-Mail an den Mailserver
-- Vorstellungsgespräche mit Kalenderdatei (Einladung, Verschiebung, Absage), Gespräch dokumentieren,
-  Zusage, Einstellung (0.4.0)
-- Kommunikationsverlauf, E-Mail-Vorlagen mit Vorschau, Einzelnachrichten
-- Übersicht mit Kennzahlen, Liste, Tafel, Kalender, Fristen und Eskalation
-- Anmeldung lokal oder per Active Directory, Zwei-Faktor-Anmeldung, Rollen je Organisationseinheit,
-  Audit-Protokoll
-- Keine automatisierte Bewertung, Auswahl oder Ablehnung; keine externen KI-Dienste
+Personalanwendung; erstes Modul „Arbeitsmedizinische Vorsorge und Gesundheitsangebote“. Führt eine
+organisatorische Vorsorgekartei, speichert keine Diagnosen oder Befunde, trifft keine Entscheidungen.
 
-- Bewerberpool mit Einwilligung per Link, Schlagworten, Stellenzuordnung; Ende bei Widerruf/Ablauf (0.5.0)
-- Löschkonzept: Löschdatum je Abschlussart, tägliche Löschroutine, Löschsperren, Löschübersicht,
-  Löschnachweis ohne Personendaten (0.5.0)
-- Betroffenenrechte: Datenauskunft (ZIP), Einschränkung, vorzeitige Löschung (0.5.0)
-- Beteiligung und Freigaben je Rolle und Organisationseinheit (0.5.0)
-- Auswertungen mit Filtern, Tabellen, CSV/Excel-Export, Kleingruppenschutz (< 5) (0.5.0)
-- Audit-Protokoll mit Filter und CSV-Export (0.5.0)
-- Karriereportal anpassbar: Überschrift, Einleitung, Leistenfarbe, eigenes Portal-Logo (0.5.1)
+- 0.1: Maßnahmenkatalog, Tätigkeitsprofile, betriebsärztliche Dienste, Beschäftigte (CSV-Import),
+  Fristberechnung nach AMR 2.1 mit Quelle und Rechenweg (Klärfall statt angenommener Frist),
+  Angebote/Veranlassungen, Quittierung, Übersicht 30/60/90 Tage, Status je Bereich,
+  Jahresvorschau, Erinnerungen
+- 0.2: Termine mit Kapazität, Textvorlagen, PDF-Briefpapier, Schreiben mit Freigabe und Versand,
+  Rückläufer
+- 0.3: QR-Code im Schreiben, mobile Quittierung für Betriebsärzte, Vorsorgebescheinigung als Datei
+- 0.4: Jahresplanung mit Abstimmung und Freigabe
+- 0.5: Auswertungen (PDF/XLSX/CSV), Behördenexport, Aufbewahrungsfristen mit Vier-Augen-Freigabe,
+  Löschprüfung, Löschsperren, Löschprotokoll, Prüfeinsicht Datenschutz
+- 0.6: Betriebsskripte, automatisierter Wiederherstellungstest; 0.6.2: „?“-Hilfe öffnet den
+  passenden Handbuchabschnitt
 
-Geplant: Phase 6 Qualitätssicherung und Abnahme (Sicherheitsprüfung, Lasttest, Backup/Restore u. a.).
-Keine Termine.
+Offen: Abnahme in der Umgebung des Auftraggebers.
 
-Das Karriereportal ist seit 0.5.1 der Website der ersten Einrichtung nachempfunden. Deshalb zeigt
-die Website **kein Bild des Portals** (Einrichtung wird nicht genannt, kein fremdes Design).
+### VAMIREO.sys – gemeinsame Systemanforderungen
 
-Bilder: `material/screenshots/recruiting-*.jpg`, am 10.12.2026 (Version 0.5.1) aus einer lokalen Testinstallation
-mit erfundenen Demodaten erzeugt (Organisationsname „Musterwerkstatt gGmbH“), gesichtet.
-Logo: `material/logos/vamireo-recruiting.webp`, aus dem Originallogo nur zugeschnitten und verkleinert.
+Keine Anwendung, sondern die Anforderungen, die jede Anwendung erfüllt: Kopfzeile und Navigation,
+eigener sys-Bereich, Organisation und Logo, Active Directory, lokale Administration mit
+Zwei-Faktor, Windows-Anmeldung, E-Mail-Versand, Software-Info, Changelog, Handbuch, App (PWA),
+Links zwischen den Anwendungen.
 
 ---
 
 ## 3. Technik und Betrieb (für IT-Verantwortliche)
 
-| Thema | VAMIREO |
+| Thema | VAMIREO-Anwendungen |
 | --- | --- |
-| Betrieb | eigener Server bzw. eigene VM, Docker Compose, hinter eigenem Reverse Proxy |
-| Bausteine | Python/FastAPI, PostgreSQL 16, React/TypeScript, ClamAV, Whisper (Spracherkennung lokal) |
-| Daten | bleiben auf dem eigenen Server; keine Telemetrie; externe Dienste nur optional |
+| Betrieb | je Anwendung eigene Installation mit Docker Compose; eigener Server bzw. VM hinter eigenem Reverse Proxy; mehrere Anwendungen auf einem Host möglich |
+| Bausteine | Python/FastAPI, PostgreSQL, React/TypeScript; je nach Anwendung ClamAV, Whisper, Celery/Redis |
+| Daten | je Anwendung eigene Datenbank auf dem eigenen Server; keine Telemetrie |
 | Zugriff | Browser auf PC, Tablet und Smartphone; als App installierbar (PWA) |
-| Anmeldung | lokale Konten oder Active Directory (LDAPS) |
-| Sicherheit | Rechte serverseitig je Rolle und je Objekt geprüft, Prüfprotokoll, keine Inhalte in Logs |
+| Anmeldung | lokale Konten, Active Directory (LDAPS), Windows-Anmeldung (Kerberos); Zwei-Faktor für die Administration |
+| Betriebsskripte | Installation, Update, verschlüsselte Sicherung, Wiederherstellung, Deinstallation |
 | Lizenz | GNU GPL v3 oder später |
 
 ---
 
 ## 4. Stand und Reifegrad – bitte ehrlich darstellen
 
-- Aktuelle Version: **0.37.5** (Versionen 0.x = in Entwicklung)
-- **Pilotbetrieb** auf eigenem Server ist möglich – **mit synthetischen Testdaten**.
-- **Vor dem Einsatz mit echten Klientendaten (Version 1.0.0) noch offen:** getestetes
-  Backup/Restore, Zwei-Faktor-Anmeldung für Administratoren, Datenschutz-Folgenabschätzung,
-  technisch-organisatorische Maßnahmen, Sicherheitstest; Unterschrift durch Vertretung.
-- Die Anmeldung über das Active Directory ist gegen ein echtes Verzeichnis noch nicht erprobt.
-
-Die Website darf VAMIREO daher **nicht** als „fertig für den Produktivbetrieb mit Klientendaten“
-bewerben.
-
-### Geplant (ERP)
-
-| Version | Inhalt |
-| --- | --- |
-| 0.38.0 | Mischen und Abfüllen (Mischverhältnis, Abfüllung, Chargenetiketten, MHD) |
-| 0.39.0 | Lohnfertigung mit Beistellteilen |
-| 0.40.0 | Rückverfolgung über alle Stufen, Rückrufbericht, Auswertungen |
-| 1.0.0 | Freigabe für echte Klientendaten (siehe oben) |
-
-Lieferschein und Rechnung wurden vor Mischen und Abfüllen gezogen (03.12.2026).
-
-Reihenfolge und Inhalte können sich ändern; Termine nicht nennen.
+- **Keine Anwendung ist im Echtbetrieb** oder für echte Klienten-, Bewerber- oder
+  Beschäftigtendaten freigegeben; erprobt wird nur mit erfundenen Testdaten.
+- doku: 1.0.0 nach Umstellung und Abnahme · erp: 1.0.0 nach Abnahme, geplant ab 01.01.2027 ·
+  recruiting: Phase 6 (QS und Abnahme) · hr: Abnahme beim Auftraggeber
+- Die Website darf keine Anwendung als „fertig für den Produktivbetrieb“ bewerben.
 
 ---
 
 ## 5. Marke und Gestaltung
 
 - **Logos** (WebP) in `material/logos/`: `vamireo.webp` (Gesamtmarke), `vamireo-doku.webp`,
-  `vamireo-erp.webp`, `vamireo-sys.webp`, `vamireo-bedeutung.webp`
+  `vamireo-erp.webp`, `vamireo-recruiting.webp`, `vamireo-hr.webp`, `vamireo-sys.webp`,
+  `vamireo-bedeutung.webp` (`vamireo-project.webp` wird auf der Website nicht mehr verwendet)
 - **Farben der Anwendung**
   - Interaktion/Primär: `#0069B4`, kräftig: `#004F88` (Überschriften, Links)
   - Hintergrund: `#F3F6FA`, Flächen: `#FFFFFF`, Text: `#1A1F26`, gedämpft: `#4A5562`
   - Modulfarben der Seitenleiste: doku `#0D3D30` (Akzent `#3FD6A8`), erp `#0A4047`
-    (Akzent `#5EE6E0`), sys `#0C2C52` (Akzent `#66B2FF`)
+    (Akzent `#5EE6E0`), sys `#0C2C52` (Akzent `#66B2FF`); Website zusätzlich recruiting `#124249`
+    (Akzent `#5EE5DF`) und hr `#103A5C` (Akzent `#3FD0BF`)
 - **Schrift**: Systemschrift (`system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`) –
   keine Webfonts von fremden Servern
 - **Tonalität**: klar, freundlich, auf Augenhöhe; Fachbegriffe der Eingliederungshilfe ja,
@@ -239,47 +167,38 @@ Reihenfolge und Inhalte können sich ändern; Termine nicht nennen.
 
 ## 6. Bildmaterial
 
-Alle Bildschirmfotos zeigen **ausschließlich Demodaten** (erfundene Personen wie „Monika Meyer“,
-„Anna Beispiel“, Kundennummer 0815, Ort „Musterstadt“, Organisation „Lebenshilfe Musterkreis gGmbH“).
-Sie wurden vor der Übernahme gesichtet. Format 1600 × 1000 px (JPEG), außer
-`vamireo-bedeutung.jpg` (1400 × 933).
+Alle Bildschirmfotos zeigen **ausschließlich Demodaten** und wurden vor der Veröffentlichung
+gesichtet. Format 1600 × 1000 px, auf der Website als WebP (800 und 1600 px breit).
 
-| Datei | Zeigt | Vorschlag für Alternativtext |
-| --- | --- | --- |
-| `vamireo-bedeutung.jpg` | Logo und Bedeutung der Buchstaben | Die sieben Werte hinter dem Namen VAMIREO |
-| `anmeldung.jpg` | Anmeldeseite | Anmeldeseite von VAMIREO |
-| `doku-uebersicht.jpg` | Startseite doku | Übersicht mit Terminen, Entwürfen und Schnellzugriff |
-| `meine-klienten.jpg` | Meine Klienten | Kartenansicht der zugeordneten Klienten mit Fälligkeiten |
-| `klientenakte.jpg` | Klientenakte | Klientenakte mit wichtigem Hinweis und Stammdaten |
-| `dokumentation-neu.jpg` | neue Dokumentation mit Diktieren | Dokumentation mit Ziel, Maßnahme und Diktierfunktion |
-| `erp-uebersicht.jpg` | Startseite erp | Übersicht der Warenwirtschaft mit Schnellzugriff |
-| `bestaende.jpg` | Bestände | Bestandsliste mit Mindestbestand und Lagern |
-| `stueckliste-bedarf.jpg` | Stückliste | Stückliste mit Bedarfsberechnung über alle Stufen |
-| `einkauf-vorschlaege.jpg` | Bestellvorschläge | Automatische Bestellvorschläge mit Klärungshinweis |
-| `angebot-bearbeiten.jpg` | Angebot | Angebot mit Positionen, Rabatten und Steuersätzen |
-| `auftrag-bearbeiten.jpg` | Kundenauftrag | Kundenauftrag mit Bestandsanzeige und Lieferterminen |
-| `charge-herkunft.jpg` | Charge | Charge mit Herkunft aus der Rohkaffee-Charge |
-| `fertigungsauftrag.jpg` | Fertigungsauftrag | Fertigungsauftrag mit reserviertem Material |
-| `roestmeldung.jpg` | Röstmeldung | Röstmeldung mit Röster, Röstzeit und Gewichten |
-| `roestprotokoll.jpg` | Röstprotokoll | Röstprotokoll mit Einbrand und Abweichungen |
+- **doku** (`doku-*`) und **Rahmen** (`rahmen-*`): aus `docs/bilder` von VAMIREO.doku, unverändert
+  (Kopfzeile ohne Einrichtungsnamen)
+- **erp** (`erp-*`): aus `docs/bilder` von VAMIREO.erp; der Organisationsname „Lebenshilfe
+  Musterkreis gGmbH“ in der Kopfzeile ist auf der Website ausgeblendet (weiße Fläche),
+  `kunde-warenwirtschaft` auf die oberen 1000 px beschnitten
+- **recruiting** (`recruiting-*`): am 10.12.2026 (Version 0.5.1) aus einer lokalen
+  Testinstallation mit erfundenen Demodaten erzeugt (Organisation „Musterwerkstatt gGmbH“)
+- **hr** (`hr-*`): am 15.12.2026 (Version 0.6.2) aus einer lokalen Testinstallation mit
+  erfundenen Demodaten erzeugt (Organisation „Musterwerkstatt gGmbH“)
+- Logos recruiting und hr: Originallogo nur beschnitten (weißer Rand) und verkleinert
 
-Weitere Bilder (insgesamt 32) liegen im Produkt-Repository unter
-`apps/backend/app/handbook/bilder/`. Neue Bilder vor der Veröffentlichung ebenfalls sichten.
+Der Werbeclip (`tools/werbeclip`) zeigt noch das frühere Gesamtsystem 0.37.5 und ist von der
+Website genommen.
 
 ---
 
-## 7. Vorschlag für den Aufbau der Website
+## 7. Aufbau der Website
 
-1. **Start**: Claim, kurzer Nutzen, drei Modul-Kacheln, ein großes Bildschirmfoto
-2. **Module**: doku, erp, sys mit Funktionen und Bildern
-3. **Werte**: die Bedeutung von VAMIREO
-4. **Technik & Datenschutz**: selbst gehostet, keine Telemetrie, Rechtekonzept, Open Source
-5. **Stand & Fahrplan**: ehrlicher Reifegrad, geplante Versionen
-6. **Kontakt**
-7. **Impressum** und **Datenschutzerklärung** (Pflicht)
+1. **Start**: Softwarefamilie, Kernpunkte
+2. **Anwendungen**: Kacheln doku, erp, recruiting, hr mit Version; je Anwendung ein Abschnitt mit
+   Statusbox, Funktionen, Bildern, Geplantem und Link auf den Quellcode
+3. **Gemeinsamer Rahmen**: VAMIREO.sys
+4. **Werte**: die Bedeutung von VAMIREO
+5. **Technik & Datenschutz** mit Tabelle der Repositorys
+6. **Stand & Fahrplan** je Anwendung
+7. **Kontakt**, **Impressum**, **Datenschutzerklärung**
 
-Technisch reicht eine **statische Website** (HTML/CSS, ggf. ein Generator), ohne Cookies, ohne
-Tracking, ohne eingebundene Inhalte fremder Server (Schriften, Karten, Videos, CDNs).
+Statische Website ohne Cookies, Tracking und Inhalte fremder Server. Links auf GitHub sind normale
+Verweise; GitHub wird erst beim Anklicken aufgerufen.
 
 ---
 
@@ -331,3 +250,19 @@ Tracking, ohne eingebundene Inhalte fremder Server (Schriften, Karten, Videos, C
 | 14 | **Bildschirmfotos**: selbst erzeugt aus einer lokalen Testinstallation mit erfundenen Demodaten. |
 | 15 | **Logo**: Originallogo nur beschnitten (weißer Rand) und verkleinert, sonst unverändert. |
 | 16 | **Darstellung**: eigenständige Anwendung, technisch getrennt, optisch im gleichen Stil wie VAMIREO. |
+
+### Entscheidungen vom 15.12.2026 (Softwarefamilie)
+
+| Nr. | Entscheidung |
+| --- | --- |
+| 17 | **Aufteilung**: VAMIREO ist keine zusammenhängende Software mehr, sondern eine Familie eigenständiger Anwendungen (doku, erp, recruiting, hr); die Website wird entsprechend umgestaltet. |
+| 18 | **Quellcode**: Die Repositorys der Anwendungen und VAMIREO.sys sind öffentlich; die Website verlinkt sie. Damit sind Nr. 3 und Nr. 13 überholt. |
+| 19 | **Einrichtung**: wird weiterhin nicht genannt (gilt auch für hr). |
+
+### Noch offen (Stand 15.12.2026)
+
+- **VAMIREO.project**: Projekte und Aufgaben gibt es nur im privaten Gesamtsystem. Wird project eine
+  eigene Anwendung der Familie, und soll die Website es bis dahin erwähnen? Derzeit nur ein Satz im
+  Abschnitt „Stand“.
+- **Werbeclip**: neu für die Familie erstellen oder weglassen?
+- **erp-Bilder**: neue Bildschirmfotos mit neutralem Organisationsnamen statt Ausblendung?

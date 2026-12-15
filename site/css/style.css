@@ -14,12 +14,12 @@
   --doku-akzent: #3fd6a8;
   --erp: #0a4047;
   --erp-akzent: #5ee6e0;
-  --project: #0b3550;
-  --project-akzent: #3ee0c8;
   --sys: #0c2c52;
   --sys-akzent: #66b2ff;
   --recruiting: #124249;
   --recruiting-akzent: #5ee5df;
+  --hr: #103a5c;
+  --hr-akzent: #3fd0bf;
 
   --hinweis-hg: #fff6e0;
   --hinweis-rand: #b26a00;
@@ -347,42 +347,7 @@ section.hell {
   font-size: 1.05rem;
 }
 
-/* ---------- Clip ---------- */
-
-.clip-raster {
-  display: grid;
-  gap: 1.5rem 3rem;
-  align-items: center;
-}
-
-@media (min-width: 60rem) {
-  .clip-raster {
-    grid-template-columns: 1fr 30rem;
-  }
-}
-
-.clip {
-  margin: 0;
-  width: 100%;
-  max-width: 30rem;
-}
-
-.clip video {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: var(--radius);
-  box-shadow: var(--schatten);
-  background: #0f2640;
-}
-
-.clip figcaption {
-  margin-top: 0.75rem;
-  font-size: 0.92rem;
-  color: var(--gedaempft);
-}
-
-/* ---------- Modul-Kacheln ---------- */
+/* ---------- Anwendungs-Kacheln ---------- */
 
 .kacheln {
   list-style: none;
@@ -439,9 +404,15 @@ section.hell {
 
 .kachel-doku { background: var(--doku); --akzent: var(--doku-akzent); }
 .kachel-erp { background: var(--erp); --akzent: var(--erp-akzent); }
-.kachel-project { background: var(--project); --akzent: var(--project-akzent); }
 .kachel-sys { background: var(--sys); --akzent: var(--sys-akzent); }
 .kachel-recruiting { background: var(--recruiting); --akzent: var(--recruiting-akzent); }
+.kachel-hr { background: var(--hr); --akzent: var(--hr-akzent); }
+
+.kachel .version {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--akzent);
+}
 
 .familie-titel {
   margin: 2.5rem 0 0;
@@ -455,9 +426,13 @@ section.hell {
 
 .modul-doku { --modulfarbe: var(--doku); }
 .modul-erp { --modulfarbe: var(--erp); }
-.modul-project { --modulfarbe: var(--project); }
 .modul-sys { --modulfarbe: var(--sys); }
 .modul-recruiting { --modulfarbe: var(--recruiting); }
+.modul-hr { --modulfarbe: var(--hr); }
+
+.quelle {
+  margin: 1.5rem 0 0;
+}
 
 .modul-kopf {
   display: flex;
@@ -810,4 +785,12 @@ thead th {
   padding: 1rem 1.25rem;
   border-radius: 0 var(--radius) var(--radius) 0;
   margin-bottom: 2rem;
+}
+
+.kacheln + .klein {
+  margin-top: 1.5rem;
+}
+
+.liste a {
+  overflow-wrap: anywhere;
 }

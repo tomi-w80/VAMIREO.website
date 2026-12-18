@@ -347,6 +347,41 @@ section.hell {
   font-size: 1.05rem;
 }
 
+/* ---------- Clip ---------- */
+
+.clip-raster {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: center;
+}
+
+@media (min-width: 60rem) {
+  .clip-raster {
+    grid-template-columns: 1fr 30rem;
+  }
+}
+
+.clip {
+  margin: 0;
+  width: 100%;
+  max-width: 30rem;
+}
+
+.clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--schatten);
+  background: #0f2640;
+}
+
+.clip figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--gedaempft);
+}
+
 /* ---------- Anwendungs-Kacheln ---------- */
 
 .kacheln {

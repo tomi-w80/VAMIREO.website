@@ -11,7 +11,7 @@ ZIEL = '../../site/video/vamireo-werbeclip.mp4'
 import subprocess, glob
 fps=30; T=0.6
 # Dauer je Folie in Sekunden (Reihenfolge wie in folien.js)
-dauer=[4.5,5,5.5,5,5,5.5,5,5,5.5,4.5,5,5,5,6]
+dauer=[4.5,6,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5.5,5,5,6,6]
 fs=sorted(glob.glob('frames/s*.png')); assert len(fs)==len(dauer)
 cmd=['ffmpeg','-y','-loglevel','error']
 for f in fs: cmd+=['-i',f]

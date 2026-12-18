@@ -193,8 +193,9 @@ gesichtet. Format 1600 × 1000 px, auf der Website als WebP (800 und 1600 px bre
   erfundenen Demodaten erzeugt (Organisation „Musterwerkstatt gGmbH“)
 - Logos recruiting und hr: Originallogo nur beschnitten (weißer Rand) und verkleinert
 
-Der Werbeclip (`tools/werbeclip`) zeigt noch das frühere Gesamtsystem 0.37.5 und ist von der
-Website genommen.
+Werbeclip (`tools/werbeclip`, 78 s, ohne Ton): am 18.12.2026 für die Softwarefamilie neu erstellt
+(doku 1.0.0, erp 0.5.1, recruiting 0.5.6, hr 0.6.4), nur aus den Website-Bildern (Demodaten) und
+Texten dieses Steckbriefs; auf der Startseite im Abschnitt „VAMIREO in 80 Sekunden“.
 
 ---
 
@@ -276,5 +277,4 @@ Verweise; GitHub wird erst beim Anklicken aufgerufen.
 - **VAMIREO.project**: Projekte und Aufgaben gibt es nur im privaten Gesamtsystem. Wird project eine
   eigene Anwendung der Familie, und soll die Website es bis dahin erwähnen? Derzeit nur ein Satz im
   Abschnitt „Stand“.
-- **Werbeclip**: neu für die Familie erstellen oder weglassen?
 - **erp-Bilder**: neue Bildschirmfotos mit neutralem Organisationsnamen statt Ausblendung?

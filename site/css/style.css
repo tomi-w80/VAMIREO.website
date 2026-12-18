@@ -641,6 +641,15 @@ thead th {
   color: #5c3a00;
 }
 
+.hinweisbox.freigegeben {
+  border-left-color: #1d7a4a;
+  background: #e8f6ee;
+}
+
+.hinweisbox.freigegeben h3 {
+  color: #135634;
+}
+
 .hinweisbox .liste li::marker {
   color: var(--hinweis-rand);
 }

@@ -4,8 +4,8 @@ Inhaltliche Grundlage: `docs/steckbrief.md`. Bildmaterial: `material/`.
 
 ## Harte Regeln
 - **Nur beschreiben, was VAMIREO tatsächlich kann.** Geplantes ausdrücklich als geplant kennzeichnen,
-  keine Termine erfinden. VAMIREO ist in Version 0.x und **nicht** für echte Klientendaten
-  freigegeben (Steckbrief §4).
+  keine Termine erfinden. Den Freigabestand je Anwendung genau wiedergeben (Steckbrief §4):
+  Nur Anwendungen ab Version 1.0.0 sind für echte Daten freigegeben, Versionen 0.x **nicht**.
 - **Keine echten Personen- oder Klientendaten** – nur die gesichteten Demodaten aus `material/`.
   Neue Bildschirmfotos vor der Veröffentlichung sichten.
 - **Kein Tracking, keine Cookies, keine Inhalte fremder Server** (keine Google Fonts, CDNs,

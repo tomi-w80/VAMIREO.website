@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://www.vamireo.de/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/style.css?v=4">
+  <link rel="stylesheet" href="/css/style.css?v=5">
   <meta property="og:title" content="VAMIREO – Softwarefamilie für die Eingliederungshilfe">
   <meta property="og:description" content="Eigenständige, selbst gehostete Anwendungen im gleichen Stil: doku, erp, recruiting und hr. Quellcode öffentlich unter GPL v3.">
   <meta property="og:type" content="website">
@@ -44,7 +44,7 @@
       <div class="inhalt">
         <div class="start-raster">
           <div>
-            <p class="reifegrad">In Entwicklung · noch keine Anwendung im Echtbetrieb</p>
+            <p class="reifegrad">VAMIREO.doku 1.0.0 im Echtbetrieb · weitere Anwendungen in Entwicklung</p>
             <h1 id="titel">Eine Softwarefamilie für die Eingliederungshilfe</h1>
             <p class="claim-text">
               VAMIREO ist eine Familie <strong>eigenständiger Anwendungen</strong> für Einrichtungen, die
@@ -91,25 +91,25 @@
         <ul class="kacheln">
           <li class="kachel kachel-doku">
             <h3>VAMIREO<wbr><span>.doku</span></h3>
-            <p class="version">Version 0.5.5</p>
+            <p class="version">Version 1.0.0</p>
             <p>Betreuung und Dokumentation: Klientenakte, Dokumentation, Unterschriften und Diktieren.</p>
             <a href="#doku">Mehr zu doku</a>
           </li>
           <li class="kachel kachel-erp">
             <h3>VAMIREO<wbr><span>.erp</span></h3>
-            <p class="version">Version 0.2.0</p>
+            <p class="version">Version 0.5.1</p>
             <p>Warenwirtschaft und Produktion: Lager, Einkauf, Aufträge, Lieferscheine, Rechnungen, Chargen und Fertigung.</p>
             <a href="#erp">Mehr zu erp</a>
           </li>
           <li class="kachel kachel-recruiting">
             <h3>VAMIREO<wbr><span>.recruiting</span></h3>
-            <p class="version">Version 0.5.5</p>
+            <p class="version">Version 0.5.6</p>
             <p>Bewerbermanagement: Stellen, Karriereportal, Bewerberakte, Vorstellungsgespräche und Löschkonzept.</p>
             <a href="#recruiting">Mehr zu recruiting</a>
           </li>
           <li class="kachel kachel-hr">
             <h3>VAMIREO<wbr><span>.hr</span></h3>
-            <p class="version">Version 0.6.2</p>
+            <p class="version">Version 0.6.4</p>
             <p>Personal: arbeitsmedizinische Vorsorge und Gesundheitsangebote mit Fristen, Schreiben und Jahresplanung.</p>
             <a href="#hr">Mehr zu hr</a>
           </li>
@@ -132,11 +132,12 @@
           Für Fachkräfte im Alltag: alles Wichtige zu den begleiteten Menschen an einem Ort, schnell
           dokumentiert, auch unterwegs.
         </p>
-        <div class="hinweisbox" role="note">
-          <h3>Version 0.5.5, lauffähig, noch nicht im Echtbetrieb</h3>
+        <div class="hinweisbox freigegeben" role="note">
+          <h3>Version 1.0.0, für den Echtbetrieb freigegeben</h3>
           <p>
-            VAMIREO.doku ist <strong>noch nicht für echte Klientendaten freigegeben</strong>. Der Echtbetrieb
-            beginnt mit Version 1.0.0 nach der Umstellung und der Abnahme auf dem Server der Einrichtung.
+            VAMIREO.doku ist seit dem 15.12.2026 nach erfolgreicher Abnahme <strong>für den Echtbetrieb
+            freigegeben</strong>. Im Lasttest mit 50 Nutzern und 10.000 erfundenen Klienten
+            luden die zentralen Ansichten in 95&nbsp;% der Fälle in höchstens 0,4 Sekunden.
           </p>
         </div>
         <div class="modul-raster">
@@ -199,10 +200,11 @@
           Lager und Fertigung bis zu Lieferschein und E-Rechnung, mit lückenlos nachvollziehbaren Chargen.
         </p>
         <div class="hinweisbox" role="note">
-          <h3>Version 0.2.0, lauffähig, noch nicht im Echtbetrieb</h3>
+          <h3>Version 0.5.1, lauffähig, noch nicht im Echtbetrieb</h3>
           <p>
             Der Echtbetrieb beginnt mit Version 1.0.0 nach der Abnahme; laut Entwicklungsplan ist er ab
-            dem 01.01.2027 geplant. VAMIREO.erp startet mit einer leeren Datenbank.
+            dem 01.01.2027 geplant. Die Probeinstallation lässt sich dafür weiterverwenden: Ein Skript
+            entfernt die Probedaten, Einstellungen und Konten bleiben.
           </p>
         </div>
         <div class="modul-raster">
@@ -215,12 +217,16 @@
             <li><strong>Einkauf</strong>: Lieferantenkonditionen mit Preisstaffeln, automatische Bestellvorschläge, Bestellung als Geschäftsbrief (PDF und E-Mail), Wareneingang mit Teillieferungen</li>
             <li><strong>Material- und Lohnanteil</strong> an Verkaufspreisen in % und Euro; die Rechnung weist daraus den Lohnanteil aus (§&nbsp;223&nbsp;SGB&nbsp;IX)</li>
             <li><strong>Fachbereiche</strong> für die Standorte und <strong>Arbeitsgruppen</strong> mit Kostenstelle</li>
+            <li><strong>Inventur</strong> <span class="neu">neu in 0.4</span> als Voll-, Teil- oder Erstinventur: Inventurliste je Lager als PDF, blinde Zählung auch auf Tablet und Telefon, gesperrte Lager während der Zählung, Prüfung mit Pflichtkommentar und Nachzählung, Freigabe nach dem Vier-Augen-Prinzip, Inventurbericht als PDF und CSV</li>
           </ul>
           <ul class="liste">
             <li><strong>Auftragsbearbeitung</strong>: Angebote und Kundenaufträge als Geschäftsbrief nach DIN 5008, nachvollziehbare Fassungen der Auftragsbestätigung, Lieferstand je Position</li>
             <li><strong>Lieferscheine und Warenausgang</strong>: Entnahme je Lagerplatz und Charge mit Vorschlag nach FIFO oder FEFO, Packzettel, Lieferschein mit Chargennummern</li>
             <li><strong>Retouren</strong> gegen einen gebuchten Lieferschein, Prüfung im Sperrlager mit Freigabe oder Verschrottung</li>
-            <li><strong>Rechnungen</strong> aus einem oder mehreren Lieferscheinen, lückenlose Nummern, unveränderlich archiviertes PDF; Gutschriften und Stornorechnungen</li>
+            <li><strong>Rechnungen</strong> aus einem oder mehreren Lieferscheinen, lückenlose Nummern, unveränderlich archiviertes PDF; Gutschriften und Stornorechnungen; Preis, Steuer und Lohnanteil rechnen schon während der Eingabe</li>
+            <li><strong>Begleitpapiere</strong> <span class="neu">neu in 0.3</span> zur Rechnung, zum Beispiel unterschriebene Lieferscheine: beim Versand als eigene Dateien, in der E-Rechnung als zusätzliche Belege</li>
+            <li><strong>Fibu-Export</strong> <span class="neu">neu in 0.5</span> der Ausgangsrechnungen als DATEV-Buchungsstapel mit Vorschau der Probleme und ohne doppelten Export; Gegenkonto und Kostenstelle am Verkaufspreis, Standard-Preisgruppe</li>
+            <li><strong>E-Mail-Texte</strong> <span class="neu">neu in 0.5</span> als Vorlage je Belegart, beim Senden vorbelegt und für den einzelnen Versand änderbar</li>
             <li><strong>E-Rechnung</strong>: ZUGFeRD (EN&nbsp;16931) im PDF/A-3 und als XML, XRechnung für Kunden mit Leitweg-ID; Positionen mit 0&nbsp;% Umsatzsteuer gehen noch nicht als E-Rechnung</li>
             <li><strong>Eigene Formulare</strong>: Briefpapier als PDF für Verkaufsbelege und Bestellungen</li>
             <li><strong>Chargenverwaltung</strong>: Quarantäne und Freigabe, Sperren und Rückruf, Herkunft und Verwendung jeder Charge; <strong>Fertigungsaufträge</strong> und -vorschläge</li>
@@ -320,11 +326,35 @@
               <figcaption>Fachbereiche</figcaption>
             </figure>
           </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/erp-inventur-zaehlung.webp"><img src="/img/screens/800/erp-inventur-zaehlung.webp" width="1600" height="1000" loading="lazy" alt="Laufende Inventur mit gesperrtem Lager und blinder Mengenerfassung"></a>
+              <figcaption>Inventur: Zählung</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/erp-inventur-ergebnis.webp"><img src="/img/screens/800/erp-inventur-ergebnis.webp" width="1600" height="1000" loading="lazy" alt="Gebuchte Inventur mit Differenzen, Kommentaren und Inventurbericht als PDF und CSV"></a>
+              <figcaption>Inventur: Ergebnis</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/erp-rechnung-begleitpapiere.webp"><img src="/img/screens/800/erp-rechnung-begleitpapiere.webp" width="1600" height="1000" loading="lazy" alt="Rechnungsentwurf mit hochgeladenen Begleitpapieren"></a>
+              <figcaption>Begleitpapiere zur Rechnung</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/erp-fibu-export.webp"><img src="/img/screens/800/erp-fibu-export.webp" width="1600" height="1000" loading="lazy" alt="Fibu-Export als DATEV-Buchungsstapel mit Prüfung und genannten Problemen"></a>
+              <figcaption>Fibu-Export (DATEV)</figcaption>
+            </figure>
+          </li>
         </ul>
 
         <h3>Geplant nach Version 1.0.0</h3>
         <ul class="liste">
-          <li>Fachliche Erweiterungen, zum Beispiel Mischen und Abfüllen, Lohnfertigung und Inventur</li>
+          <li>Fachliche Erweiterungen, zum Beispiel Mischen und Abfüllen und Lohnfertigung</li>
         </ul>
         <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.erp">Quellcode von VAMIREO.erp auf GitHub</a></p>
       </div>
@@ -342,7 +372,7 @@
           bearbeiten Bewerbungen gemeinsam, mit klaren Zuständigkeiten und Fristen.
         </p>
         <div class="hinweisbox" role="note">
-          <h3>Version 0.5.5, noch nicht produktionsbereit</h3>
+          <h3>Version 0.5.6, noch nicht produktionsbereit</h3>
           <p>
             VAMIREO.recruiting ist in Entwicklung und <strong>noch nicht für echte Bewerberdaten freigegeben</strong>.
             Eingesetzt werden darf es erst nach erfolgreicher Abnahme und Freigabe.
@@ -353,6 +383,7 @@
           <li><strong>Karriereportal</strong> für Bewerbende: Stellenangebote mit Suche, Online-Bewerbung mit Unterlagen, Virenprüfung, Eingangsbestätigung per E-Mail; anpassbar an die eigene Website</li>
           <li><strong>E-Mail-Eingang</strong> <span class="neu">neu in 0.5.2</span>: Bewerbungen aus dem Bewerbungspostfach werden auf Klick übernommen, nie automatisch angelegt; Bewerbungen per Post oder persönlich lassen sich von Hand erfassen</li>
           <li><strong>Bewerberakte</strong> mit Unterlagen, internen Notizen, freiwilligen Bewertungen (ohne Gesamtpunktzahl und ohne automatische Auswertung) und Statusverlauf</li>
+          <li><strong>Rubrik „Bundesfreiwilligendienst“</strong> <span class="neu">neu in 0.5.6</span>: Bewerbungen zuordnen, danach filtern und mit einer eigenen Vorlage auf die externe Stelle hinweisen; <strong>Signaturen der Ansprechpartner</strong> für den öffentlich angezeigten Kontakt einer Stelle</li>
           <li><strong>Ablauf</strong>: Prüfung, Weiterleitung an Fachbereiche, Einladungs- oder Absagevorschlag, Freigabe durch die Personalabteilung</li>
           <li><strong>Vorstellungsgespräche</strong> mit Einladung, Verschiebung und Absage samt Kalenderdatei; Gespräch dokumentieren, Zusage versenden, Einstellung erfassen</li>
           <li><strong>Übersicht</strong> mit Kennzahlen, <strong>Liste</strong> und <strong>Tafel</strong> nach Status, <strong>Kalender</strong>; Fristen mit Eskalation</li>
@@ -418,7 +449,7 @@
           und Durchführungen. Diagnosen oder Befunde speichert sie nicht, und Entscheidungen trifft sie nicht.
         </p>
         <div class="hinweisbox" role="note">
-          <h3>Version 0.6.2, noch nicht produktionsbereit</h3>
+          <h3>Version 0.6.4, noch nicht produktionsbereit</h3>
           <p>
             VAMIREO.hr ist <strong>noch nicht für echte Beschäftigtendaten freigegeben</strong>. Offen ist die
             Abnahme in der Umgebung der Einrichtung; erst danach darf es eingesetzt werden.
@@ -439,6 +470,7 @@
             <li><strong>Aufbewahrungsfristen</strong> mit Vier-Augen-Freigabe, Löschprüfung, Löschsperren und Löschprotokoll; Prüfeinsicht für den Datenschutz</li>
             <li>Rollen Personalabteilung, Betriebsarzt, Bereichsleitung, Interner Arbeitsschutz und Datenschutz</li>
             <li><strong>Hilfe</strong>: Das „?“ öffnet den passenden Abschnitt im Handbuch</li>
+            <li><strong>Virenprüfung aller Uploads</strong>, auch von Logo und Profilbildern; ohne erreichbaren Virenscanner wird nichts angenommen</li>
             <li>Skripte für Installation, Update, verschlüsselte Sicherung, Wiederherstellung und Deinstallation mit automatisiertem Wiederherstellungstest</li>
           </ul>
         </div>
@@ -607,10 +639,10 @@
 
         <h3>Quellcode</h3>
         <ul class="liste">
-          <li><strong>VAMIREO.doku</strong> 0.5.5: <a href="https://github.com/tomi-w80/vamireo.doku">github.com/tomi-w80/vamireo.doku</a></li>
-          <li><strong>VAMIREO.erp</strong> 0.2.0: <a href="https://github.com/tomi-w80/vamireo.erp">github.com/tomi-w80/vamireo.erp</a></li>
-          <li><strong>VAMIREO.recruiting</strong> 0.5.5: <a href="https://github.com/tomi-w80/vamireo.recruiting">github.com/tomi-w80/vamireo.recruiting</a></li>
-          <li><strong>VAMIREO.hr</strong> 0.6.2: <a href="https://github.com/tomi-w80/vamireo.hr">github.com/tomi-w80/vamireo.hr</a></li>
+          <li><strong>VAMIREO.doku</strong> 1.0.0: <a href="https://github.com/tomi-w80/vamireo.doku">github.com/tomi-w80/vamireo.doku</a></li>
+          <li><strong>VAMIREO.erp</strong> 0.5.1: <a href="https://github.com/tomi-w80/vamireo.erp">github.com/tomi-w80/vamireo.erp</a></li>
+          <li><strong>VAMIREO.recruiting</strong> 0.5.6: <a href="https://github.com/tomi-w80/vamireo.recruiting">github.com/tomi-w80/vamireo.recruiting</a></li>
+          <li><strong>VAMIREO.hr</strong> 0.6.4: <a href="https://github.com/tomi-w80/vamireo.hr">github.com/tomi-w80/vamireo.hr</a></li>
           <li><strong>VAMIREO.sys</strong> (gemeinsame Anforderungen): <a href="https://github.com/tomi-w80/vamireo.sys">github.com/tomi-w80/vamireo.sys</a></li>
         </ul>
       </div>
@@ -621,41 +653,42 @@
       <div class="inhalt">
         <h2 id="stand-titel">Stand &amp; Fahrplan</h2>
         <p class="einleitung">
-          Alle Anwendungen sind in aktiver Entwicklung. Versionen mit 0.x sind Entwicklungsversionen,
-          jede Anwendung zählt ihre Versionen für sich.
+          Jede Anwendung zählt ihre Versionen für sich. Versionen mit 0.x sind Entwicklungsversionen;
+          ab 1.0.0 ist eine Anwendung abgenommen und für den Echtbetrieb freigegeben.
         </p>
 
         <div class="hinweisbox" role="note">
-          <h3>Noch keine Anwendung im Echtbetrieb</h3>
+          <h3>Nur VAMIREO.doku ist für echte Daten freigegeben</h3>
           <p>
-            Keine VAMIREO-Anwendung ist bisher für echte Klienten-, Bewerber- oder Beschäftigtendaten
-            freigegeben. Erprobt werden sie <strong>nur mit erfundenen Testdaten</strong>. Jede Anwendung
-            wird erst nach ihrer Abnahme freigegeben.
+            VAMIREO.doku 1.0.0 ist seit dem 15.12.2026 für den Echtbetrieb freigegeben. erp, recruiting und
+            hr sind <strong>noch nicht für echte Daten freigegeben</strong> und werden nur mit erfundenen
+            Testdaten erprobt. Jede Anwendung wird erst nach ihrer eigenen Abnahme freigegeben.
           </p>
         </div>
 
         <h3>VAMIREO.doku</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.5.5</span> aktuell: aus dem früheren Gesamtsystem herausgelöst, mit eigener Datenbank, Zwei-Faktor- und Windows-Anmeldung, Handbüchern, App und Betriebsskripten</li>
-          <li><span class="version">1.0.0</span> Echtbetrieb nach Umstellung und Abnahme</li>
+          <li><span class="version">0.5</span> aus dem früheren Gesamtsystem herausgelöst, mit eigener Datenbank, Zwei-Faktor- und Windows-Anmeldung, Handbüchern, App und Betriebsskripten</li>
+          <li class="aktuell"><span class="version">1.0.0</span> aktuell: abgenommen und seit 15.12.2026 für den Echtbetrieb freigegeben, mit Lasttest</li>
+          <li><span class="version">danach</span> Angleichung an die gemeinsamen technischen Anforderungen, E-Mail-Benachrichtigungen, erprobte WhatsApp-Anbindung</li>
         </ol>
 
         <h3>VAMIREO.erp</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.2.0</span> aktuell: alle Funktionen der Warenwirtschaft als eigene Anwendung, mit Fachbereichen für Standorte und eigenen Rollen</li>
+          <li class="aktuell"><span class="version">0.5.1</span> aktuell: Inventur (0.4), Begleitpapiere zur Rechnung (0.3), DATEV-Export und E-Mail-Texte (0.5), Einheiten und Gruppen in Reitern (0.5.1)</li>
           <li><span class="version">1.0.0</span> Echtbetrieb nach der Abnahme, geplant ab 01.01.2027</li>
-          <li><span class="version">danach</span> fachliche Erweiterungen wie Mischen und Abfüllen, Lohnfertigung und Inventur</li>
+          <li><span class="version">danach</span> fachliche Erweiterungen wie Mischen und Abfüllen und Lohnfertigung</li>
         </ol>
 
         <h3>VAMIREO.recruiting</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.5.5</span> aktuell: Windows-Anmeldung, App, durchsuchbares Handbuch; seit 0.5.2 E-Mail-Eingang aus dem Bewerbungspostfach</li>
+          <li class="aktuell"><span class="version">0.5.6</span> aktuell: Rubrik Bundesfreiwilligendienst und Signaturen der Ansprechpartner; seit 0.5.5 Windows-Anmeldung, App und durchsuchbares Handbuch, seit 0.5.2 E-Mail-Eingang</li>
           <li><span class="version">Phase 6</span> Qualitätssicherung und Abnahme, danach Freigabe für echte Bewerberdaten</li>
         </ol>
 
         <h3>VAMIREO.hr</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.6.2</span> aktuell: Vorsorgekartei, Termine und Schreiben, mobile Quittierung, Jahresplanung, Auswertungen und Löschkonzept, Betriebsskripte</li>
+          <li class="aktuell"><span class="version">0.6.4</span> aktuell: Virenprüfung aller Uploads, Windows-Anmeldung auch bei vielen AD-Gruppen; dazu Vorsorgekartei, Termine und Schreiben, mobile Quittierung, Jahresplanung, Auswertungen und Löschkonzept</li>
           <li><span class="version">Abnahme</span> in der Umgebung der Einrichtung, danach Freigabe für den Einsatz</li>
         </ol>
         <p class="klein">

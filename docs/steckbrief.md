@@ -1,8 +1,8 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 15.12.2026 · Grundlage: die öffentlichen Repositorys der VAMIREO-Familie auf GitHub
-(README, Changelog, Handbücher): VAMIREO.doku 0.5.5, VAMIREO.erp 0.2.0, VAMIREO.recruiting 0.5.5,
-VAMIREO.hr 0.6.2 und VAMIREO.sys (gemeinsame Systemanforderungen)
+Stand: 18.12.2026 · Grundlage: die öffentlichen Repositorys der VAMIREO-Familie auf GitHub
+(README, Changelog, Handbücher): VAMIREO.doku 1.0.0, VAMIREO.erp 0.5.1, VAMIREO.recruiting 0.5.6,
+VAMIREO.hr 0.6.4 und VAMIREO.sys (gemeinsame Systemanforderungen)
 
 Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es
 tatsächlich gibt. Was geplant ist, steht ausdrücklich unter „Geplant“. Offene Entscheidungen stehen
@@ -44,19 +44,22 @@ Bild: `material/screenshots/vamireo-bedeutung.jpg` bzw. `material/logos/vamireo-
 
 | Anwendung | Inhalt | Version | Repository |
 | --- | --- | --- | --- |
-| VAMIREO.doku | Betreuung und Dokumentation (mit eigener Verwaltung) | 0.5.5 | github.com/tomi-w80/vamireo.doku |
-| VAMIREO.erp | Warenwirtschaft und Produktion | 0.2.0 | github.com/tomi-w80/vamireo.erp |
-| VAMIREO.recruiting | Bewerbermanagement | 0.5.5 | github.com/tomi-w80/vamireo.recruiting |
-| VAMIREO.hr | Personal: arbeitsmedizinische Vorsorge | 0.6.2 | github.com/tomi-w80/vamireo.hr |
+| VAMIREO.doku | Betreuung und Dokumentation (mit eigener Verwaltung) | 1.0.0 | github.com/tomi-w80/vamireo.doku |
+| VAMIREO.erp | Warenwirtschaft und Produktion | 0.5.1 | github.com/tomi-w80/vamireo.erp |
+| VAMIREO.recruiting | Bewerbermanagement | 0.5.6 | github.com/tomi-w80/vamireo.recruiting |
+| VAMIREO.hr | Personal: arbeitsmedizinische Vorsorge | 0.6.4 | github.com/tomi-w80/vamireo.hr |
 | VAMIREO.sys | gemeinsame Systemanforderungen (keine eigene Anwendung) | – | github.com/tomi-w80/vamireo.sys |
 
 Das frühere Gesamtsystem (Repository VAMIREO, **privat**, zuletzt 0.37.5) enthält weiterhin
 **VAMIREO.project** (Projekte und Aufgaben); dafür gibt es noch keine eigene Anwendung.
 
-### VAMIREO.doku 0.5.5 – lauffähig, noch nicht im Echtbetrieb
+### VAMIREO.doku 1.0.0 – für den Echtbetrieb freigegeben (15.12.2026)
 
-Aus dem Gesamtsystem 0.37.5 herausgelöst. Echtbetrieb mit 1.0.0 nach Umstellung und Abnahme; bis
-dahin läuft doku im Gesamtsystem (nur Testdaten).
+Aus dem Gesamtsystem 0.37.5 herausgelöst. Abnahme abgeschlossen, Freigabe durch die Projektleitung
+am 15.12.2026; im Gesamtsystem ist der Bereich doku gesperrt. Neu in 1.0.0: Lasttest (50 Nutzer,
+10.000 synthetische Klienten, p95 der zentralen Ansichten höchstens 0,4 s) und Begrenzung
+gleichzeitiger Anfragen gegen Überlast. Nach 1.0.0 geplant: Angleichung an die technischen
+Anforderungen, E-Mail-Benachrichtigungen, erprobte WhatsApp-Anbindung.
 
 - Alle Funktionen der Betreuungsdokumentation wie in 0.37.5: Übersicht, Meine Klienten,
   Klientenakte, Betreuungs-/Gruppen-/Schnelldokumentation, Maßnahmennachweise, Unterschriften,
@@ -68,7 +71,7 @@ dahin läuft doku im Gesamtsystem (nur Testdaten).
   Administration), Windows-Anmeldung (Kerberos, nur AES), Handbücher in der Anwendung (durchsuchbar,
   Druckansicht), Betriebsskripte (Installation, Update, verschlüsselte Sicherung, Wiederherstellung)
 
-### VAMIREO.erp 0.2.0 – lauffähig, noch nicht im Echtbetrieb
+### VAMIREO.erp 0.5.1 – lauffähig, noch nicht im Echtbetrieb
 
 ERP-Fachteil aus 0.37.5, fachlich unverändert; Grundausstattung aus doku 0.5.5. Startet mit leerer
 Datenbank. Echtbetrieb mit 1.0.0 nach der Abnahme, laut Entwicklungsplan **geplant ab 01.01.2027**.
@@ -79,9 +82,14 @@ Datenbank. Echtbetrieb mit 1.0.0 nach der Abnahme, laut Entwicklungsplan **gepla
   Chargen, Fertigungsaufträge und -vorschläge, Röstprotokoll, Formulare, CSV-Import, Kamera-Scan
 - Neu: Fachbereiche für die Standorte (erp → Einstellungen); Rollen Lager, Lagerleitung,
   ERP-Administration, ERP-Revision, Auftragsbearbeitung
-- Geplant nach 1.0.0: Mischen und Abfüllen, Lohnfertigung, Inventur (ohne Termine)
+- 0.3: Begleitpapiere zur Rechnung (auch in der E-Rechnung); 0.3.1: Skript „Fachdaten entfernen“
+  für den Übergang in den Echtbetrieb; 0.3.2: Standard-Preisgruppe, Gegenkonto und Kostenstelle
+- 0.4: Inventur (Voll-, Teil-, Erstinventur, blinde Zählung, Vier-Augen-Freigabe, Bericht)
+- 0.5: E-Mail-Texte je Belegart, Fibu-Export als DATEV-Buchungsstapel; 0.5.1: Einheiten &
+  Gruppen in Reitern, Rechnungsentwurf rechnet während der Eingabe
+- Geplant nach 1.0.0: Mischen und Abfüllen, Lohnfertigung (ohne Termine)
 
-### VAMIREO.recruiting 0.5.5 – nicht produktionsbereit
+### VAMIREO.recruiting 0.5.6 – nicht produktionsbereit
 
 Funktionen bis 0.5.1 wie bisher (Stellen, Karriereportal, Bewerberakte, Ablauf, Gespräche,
 Bewerberpool, Löschkonzept, Betroffenenrechte, Beteiligung, Auswertungen mit Kleingruppenschutz,
@@ -90,11 +98,13 @@ Audit-Protokoll). Neu:
 - 0.5.2: E-Mail-Eingang aus dem Bewerbungspostfach (IMAP), Übernahme nur auf Klick
 - 0.5.5: Windows-Anmeldung (Kerberos), als App installierbar (keine Bewerberdaten auf dem Gerät),
   Handbuch durchsuchbar und druckbar, Zwei-Faktor für die Administration immer an
+- 0.5.6: Rubrik „Bundesfreiwilligendienst“ mit Filter und Hinweisvorlage auf die externe Stelle,
+  Signaturen der Ansprechpartner für den öffentlich angezeigten Kontakt
 
 Geplant: Phase 6 Qualitätssicherung und Abnahme. Das Karriereportal ist der Website der ersten
 Einrichtung nachempfunden; die Website zeigt deshalb **kein Bild des Portals**.
 
-### VAMIREO.hr 0.6.2 – nicht produktionsbereit
+### VAMIREO.hr 0.6.4 – nicht produktionsbereit
 
 Personalanwendung; erstes Modul „Arbeitsmedizinische Vorsorge und Gesundheitsangebote“. Führt eine
 organisatorische Vorsorgekartei, speichert keine Diagnosen oder Befunde, trifft keine Entscheidungen.
@@ -110,7 +120,8 @@ organisatorische Vorsorgekartei, speichert keine Diagnosen oder Befunde, trifft 
 - 0.5: Auswertungen (PDF/XLSX/CSV), Behördenexport, Aufbewahrungsfristen mit Vier-Augen-Freigabe,
   Löschprüfung, Löschsperren, Löschprotokoll, Prüfeinsicht Datenschutz
 - 0.6: Betriebsskripte, automatisierter Wiederherstellungstest; 0.6.2: „?“-Hilfe öffnet den
-  passenden Handbuchabschnitt
+  passenden Handbuchabschnitt; 0.6.3: Virenprüfung aller Uploads (auch Logo und Profilbilder);
+  0.6.4: Windows-Anmeldung bei vielen AD-Gruppen (große Kerberos-Tickets)
 
 Offen: Abnahme in der Umgebung des Auftraggebers.
 
@@ -139,11 +150,11 @@ Links zwischen den Anwendungen.
 
 ## 4. Stand und Reifegrad – bitte ehrlich darstellen
 
-- **Keine Anwendung ist im Echtbetrieb** oder für echte Klienten-, Bewerber- oder
-  Beschäftigtendaten freigegeben; erprobt wird nur mit erfundenen Testdaten.
-- doku: 1.0.0 nach Umstellung und Abnahme · erp: 1.0.0 nach Abnahme, geplant ab 01.01.2027 ·
-  recruiting: Phase 6 (QS und Abnahme) · hr: Abnahme beim Auftraggeber
-- Die Website darf keine Anwendung als „fertig für den Produktivbetrieb“ bewerben.
+- **VAMIREO.doku 1.0.0 ist für den Echtbetrieb freigegeben** (15.12.2026).
+- **erp, recruiting und hr sind nicht für echte Daten freigegeben**; erprobt wird nur mit
+  erfundenen Testdaten. erp: 1.0.0 nach Abnahme, geplant ab 01.01.2027 · recruiting: Phase 6
+  (QS und Abnahme) · hr: Abnahme beim Auftraggeber
+- Die Website darf erp, recruiting und hr nicht als „fertig für den Produktivbetrieb“ bewerben.
 
 ---
 
@@ -174,7 +185,8 @@ gesichtet. Format 1600 × 1000 px, auf der Website als WebP (800 und 1600 px bre
   (Kopfzeile ohne Einrichtungsnamen)
 - **erp** (`erp-*`): aus `docs/bilder` von VAMIREO.erp; der Organisationsname „Lebenshilfe
   Musterkreis gGmbH“ in der Kopfzeile ist auf der Website ausgeblendet (weiße Fläche),
-  `kunde-warenwirtschaft` auf die oberen 1000 px beschnitten
+  `kunde-warenwirtschaft` auf die oberen 1000 px beschnitten; am 18.12.2026 ergänzt um
+  Inventur, Begleitpapiere und Fibu-Export (Version 0.5.1), ebenso behandelt
 - **recruiting** (`recruiting-*`): am 10.12.2026 (Version 0.5.1) aus einer lokalen
   Testinstallation mit erfundenen Demodaten erzeugt (Organisation „Musterwerkstatt gGmbH“)
 - **hr** (`hr-*`): am 15.12.2026 (Version 0.6.2) aus einer lokalen Testinstallation mit

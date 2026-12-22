@@ -1,8 +1,8 @@
 # Steckbrief für die Projekthomepage www.vamireo.de
 
-Stand: 18.12.2026 · Grundlage: die öffentlichen Repositorys der VAMIREO-Familie auf GitHub
-(README, Changelog, Handbücher): VAMIREO.doku 1.0.0, VAMIREO.erp 0.5.1, VAMIREO.recruiting 0.5.6,
-VAMIREO.hr 0.6.4 und VAMIREO.sys (gemeinsame Systemanforderungen)
+Stand: 22.12.2026 · Grundlage: die öffentlichen Repositorys der VAMIREO-Familie auf GitHub
+(README, Changelog, Handbücher): VAMIREO.doku 1.0.0, VAMIREO.erp 0.8.0, VAMIREO.recruiting 0.5.7,
+VAMIREO.hr 0.6.4, VAMIREO.verein 0.3.6 und VAMIREO.sys (gemeinsame Systemanforderungen)
 
 Dieser Steckbrief ist der Ausgangspunkt für die Website. Er beschreibt nur Funktionen, die es
 tatsächlich gibt. Was geplant ist, steht ausdrücklich unter „Geplant“. Offene Entscheidungen stehen
@@ -45,9 +45,10 @@ Bild: `material/screenshots/vamireo-bedeutung.jpg` bzw. `material/logos/vamireo-
 | Anwendung | Inhalt | Version | Repository |
 | --- | --- | --- | --- |
 | VAMIREO.doku | Betreuung und Dokumentation (mit eigener Verwaltung) | 1.0.0 | github.com/tomi-w80/vamireo.doku |
-| VAMIREO.erp | Warenwirtschaft und Produktion | 0.5.1 | github.com/tomi-w80/vamireo.erp |
-| VAMIREO.recruiting | Bewerbermanagement | 0.5.6 | github.com/tomi-w80/vamireo.recruiting |
+| VAMIREO.erp | Warenwirtschaft und Produktion | 0.8.0 | github.com/tomi-w80/vamireo.erp |
+| VAMIREO.recruiting | Bewerbermanagement | 0.5.7 | github.com/tomi-w80/vamireo.recruiting |
 | VAMIREO.hr | Personal: arbeitsmedizinische Vorsorge | 0.6.4 | github.com/tomi-w80/vamireo.hr |
+| VAMIREO.verein | Vereinsverwaltung | 0.3.6 | github.com/tomi-w80/vamireo.verein |
 | VAMIREO.sys | gemeinsame Systemanforderungen (keine eigene Anwendung) | – | github.com/tomi-w80/vamireo.sys |
 
 Das frühere Gesamtsystem (Repository VAMIREO, **privat**, zuletzt 0.37.5) enthält weiterhin
@@ -71,7 +72,7 @@ Anforderungen, E-Mail-Benachrichtigungen, erprobte WhatsApp-Anbindung.
   Administration), Windows-Anmeldung (Kerberos, nur AES), Handbücher in der Anwendung (durchsuchbar,
   Druckansicht), Betriebsskripte (Installation, Update, verschlüsselte Sicherung, Wiederherstellung)
 
-### VAMIREO.erp 0.5.1 – lauffähig, noch nicht im Echtbetrieb
+### VAMIREO.erp 0.8.0 – lauffähig, noch nicht im Echtbetrieb
 
 ERP-Fachteil aus 0.37.5, fachlich unverändert; Grundausstattung aus doku 0.5.5. Startet mit leerer
 Datenbank. Echtbetrieb mit 1.0.0 nach der Abnahme, laut Entwicklungsplan **geplant ab 01.01.2027**.
@@ -87,9 +88,14 @@ Datenbank. Echtbetrieb mit 1.0.0 nach der Abnahme, laut Entwicklungsplan **gepla
 - 0.4: Inventur (Voll-, Teil-, Erstinventur, blinde Zählung, Vier-Augen-Freigabe, Bericht)
 - 0.5: E-Mail-Texte je Belegart, Fibu-Export als DATEV-Buchungsstapel; 0.5.1: Einheiten &
   Gruppen in Reitern, Rechnungsentwurf rechnet während der Eingabe
-- Geplant nach 1.0.0: Mischen und Abfüllen, Lohnfertigung (ohne Termine)
+- 0.6: Lohnfertigung mit Beistellung (Artikelart „Beistellung“, Kunde als Eigentümer, Zugang
+  Beistellung); 0.7: Fertigungsauftrag ohne Stückliste, Kundenartikelnummern (auf Belegen und in
+  der E-Rechnung), Sammellieferschein; 0.7.1: unbenutzte Artikel löschen; 0.8: Sachkonten,
+  Gegenkonto und Kostenstelle nur als Auswahl, Arbeitsgruppe je Rückmeldung
+- Geplant nach 1.0.0: Mischen und Abfüllen, Rücklieferung und Schwund bei der Lohnfertigung
+  (ohne Termine)
 
-### VAMIREO.recruiting 0.5.6 – nicht produktionsbereit
+### VAMIREO.recruiting 0.5.7 – nicht produktionsbereit
 
 Funktionen bis 0.5.1 wie bisher (Stellen, Karriereportal, Bewerberakte, Ablauf, Gespräche,
 Bewerberpool, Löschkonzept, Betroffenenrechte, Beteiligung, Auswertungen mit Kleingruppenschutz,
@@ -100,6 +106,8 @@ Audit-Protokoll). Neu:
   Handbuch durchsuchbar und druckbar, Zwei-Faktor für die Administration immer an
 - 0.5.6: Rubrik „Bundesfreiwilligendienst“ mit Filter und Hinweisvorlage auf die externe Stelle,
   Signaturen der Ansprechpartner für den öffentlich angezeigten Kontakt
+- 0.5.7: Rahmen des Karriereportals frei pflegbar (Navigation, Fußzeile, Suche im Band), damit es
+  die Stellenseite der eigenen Website ersetzen kann
 
 Geplant: Phase 6 Qualitätssicherung und Abnahme. Das Karriereportal ist der Website der ersten
 Einrichtung nachempfunden; die Website zeigt deshalb **kein Bild des Portals**.
@@ -124,6 +132,30 @@ organisatorische Vorsorgekartei, speichert keine Diagnosen oder Befunde, trifft 
   0.6.4: Windows-Anmeldung bei vielen AD-Gruppen (große Kerberos-Tickets)
 
 Offen: Abnahme in der Umgebung des Auftraggebers.
+
+### VAMIREO.verein 0.3.6 – nicht produktionsbereit
+
+Eigenständige Vereinsverwaltung (seit 21.12.2026), Grundausstattung aus recruiting 0.5.6.
+Navigationsfarbe dunkles Violett. Das README nennt die bisherige Vereinssoftware beim Namen; die
+Website spricht nur von der „bisherigen Vereinssoftware“ (keine Fremdprodukte).
+
+- 0.1: Grundausstattung, Vereinsstammdaten (Register, Vertretung, Steuer, Gläubiger-ID, Geschäftsjahr)
+- 0.2: Mitglieder und Kontakte (Liste, Maske mit Reitern, Archivieren, Nummernkreis, Zusatzfelder,
+  Export), Import aus der bisherigen Vereinssoftware mit Probelauf und verlustfreiem Rückexport,
+  Betriebsskripte
+- 0.3.0–0.3.2: Pool der Beiträge und Spenden, Zahlungsarten, Textbausteine, Zuordnung je Mitglied;
+  fällige Rechnung täglich automatisch als Entwurf, Abrechnung nach Geschäftsjahr mit anteiligem
+  Beitrag, Vier-Augen-Prinzip, Abrechnungsbeginn
+- 0.3.3: Festschreibung mit lückenloser Nummer, Storno, Briefpapier, Rechnungs-PDF mit GiroCode
+- 0.3.4: Versand per E-Mail mit PDF, Druckliste mit Sammel-PDF; getrennte Rechte zum Ansehen in sys;
+  Originaldateien des Imports nach 90 Tagen gelöscht
+- 0.3.5: Erlöse und Rechnungen über Erlöse mit Steuerausweis; 0.3.6: Rückexport mit Zeilen- und
+  Dateiende der Quelldatei, Versionen über Tags
+
+Geplant (ohne Termine): 0.3.7 E-Rechnung; 0.4 Vereinskonten, Kasse, Kontoauszugsimport, Bankabruf,
+SEPA-Lastschrift, offene Posten; 0.5 Belege, Förderprojekte mit Nachweis der Mittelverwendung;
+0.6 Mitgliederportal; 0.7 Mahnwesen, Serienbriefe u. a.; 0.9 Testmigration, Parallelbetrieb;
+1.0.0 nach Abnahme. Der Import ist nur mit künstlichen Dateien geprüft.
 
 ### VAMIREO.sys – gemeinsame Systemanforderungen
 
@@ -151,24 +183,26 @@ Links zwischen den Anwendungen.
 ## 4. Stand und Reifegrad – bitte ehrlich darstellen
 
 - **VAMIREO.doku 1.0.0 ist für den Echtbetrieb freigegeben** (15.12.2026).
-- **erp, recruiting und hr sind nicht für echte Daten freigegeben**; erprobt wird nur mit
+- **erp, recruiting, hr und verein sind nicht für echte Daten freigegeben**; erprobt wird nur mit
   erfundenen Testdaten. erp: 1.0.0 nach Abnahme, geplant ab 01.01.2027 · recruiting: Phase 6
-  (QS und Abnahme) · hr: Abnahme beim Auftraggeber
-- Die Website darf erp, recruiting und hr nicht als „fertig für den Produktivbetrieb“ bewerben.
+  (QS und Abnahme) · hr: Abnahme beim Auftraggeber · verein: 1.0.0 nach Probeübernahme,
+  Parallelbetrieb und Abnahme
+- Die Website darf erp, recruiting, hr und verein nicht als „fertig für den Produktivbetrieb“ bewerben.
 
 ---
 
 ## 5. Marke und Gestaltung
 
 - **Logos** (WebP) in `material/logos/`: `vamireo.webp` (Gesamtmarke), `vamireo-doku.webp`,
-  `vamireo-erp.webp`, `vamireo-recruiting.webp`, `vamireo-hr.webp`, `vamireo-sys.webp`,
+  `vamireo-erp.webp`, `vamireo-recruiting.webp`, `vamireo-hr.webp`, `vamireo-verein.webp`, `vamireo-sys.webp`,
   `vamireo-bedeutung.webp` (`vamireo-project.webp` wird auf der Website nicht mehr verwendet)
 - **Farben der Anwendung**
   - Interaktion/Primär: `#0069B4`, kräftig: `#004F88` (Überschriften, Links)
   - Hintergrund: `#F3F6FA`, Flächen: `#FFFFFF`, Text: `#1A1F26`, gedämpft: `#4A5562`
   - Modulfarben der Seitenleiste: doku `#0D3D30` (Akzent `#3FD6A8`), erp `#0A4047`
     (Akzent `#5EE6E0`), sys `#0C2C52` (Akzent `#66B2FF`); Website zusätzlich recruiting `#124249`
-    (Akzent `#5EE5DF`) und hr `#3B2455` (Akzent `#F0C2FF`)
+    (Akzent `#5EE5DF`), hr `#3B2455` (Akzent `#F0C2FF`) und verein `#3A1D5C` (Akzent `#6FE0DC`,
+    nach der Schriftfarbe im Logo)
 - **Schrift**: Systemschrift (`system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`) –
   keine Webfonts von fremden Servern
 - **Tonalität**: klar, freundlich, auf Augenhöhe; Fachbegriffe der Eingliederungshilfe ja,
@@ -186,23 +220,28 @@ gesichtet. Format 1600 × 1000 px, auf der Website als WebP (800 und 1600 px bre
 - **erp** (`erp-*`): aus `docs/bilder` von VAMIREO.erp; der Organisationsname „Lebenshilfe
   Musterkreis gGmbH“ in der Kopfzeile ist auf der Website ausgeblendet (weiße Fläche),
   `kunde-warenwirtschaft` auf die oberen 1000 px beschnitten; am 18.12.2026 ergänzt um
-  Inventur, Begleitpapiere und Fibu-Export (Version 0.5.1), ebenso behandelt
+  Inventur, Begleitpapiere und Fibu-Export (Version 0.5.1), am 22.12.2026 um Beistellung,
+  Kundenartikelnummern, Sammellieferschein und Sachkonten (Version 0.8.0), ebenso behandelt
+  (`beistellung` auf die oberen 1000 px beschnitten)
 - **recruiting** (`recruiting-*`): am 10.12.2026 (Version 0.5.1) aus einer lokalen
   Testinstallation mit erfundenen Demodaten erzeugt (Organisation „Musterwerkstatt gGmbH“)
 - **hr** (`hr-*`): am 15.12.2026 (Version 0.6.2) aus einer lokalen Testinstallation mit
   erfundenen Demodaten erzeugt (Organisation „Musterwerkstatt gGmbH“)
-- Logos recruiting und hr: Originallogo nur beschnitten (weißer Rand) und verkleinert
+- **verein** (`verein-*`): am 22.12.2026 (Version 0.3.6) aus einer lokalen Testinstallation mit
+  erfundenen Demodaten erzeugt (Verein „Musterverein e. V.“, Adressen in „Musterstadt“,
+  Beispiel-IBAN); keine Ansicht, die die bisherige Vereinssoftware beim Namen nennt
+- Logos recruiting, hr und verein: Originallogo nur beschnitten (weißer Rand) und verkleinert
 
-Werbeclip (`tools/werbeclip`, 78 s, ohne Ton): am 18.12.2026 für die Softwarefamilie neu erstellt
-(doku 1.0.0, erp 0.5.1, recruiting 0.5.6, hr 0.6.4), nur aus den Website-Bildern (Demodaten) und
-Texten dieses Steckbriefs; auf der Startseite im Abschnitt „VAMIREO in 80 Sekunden“.
+Werbeclip (`tools/werbeclip`, 88 s, ohne Ton): am 22.12.2026 aktualisiert (doku 1.0.0, erp 0.8.0,
+recruiting 0.5.7, hr 0.6.4, verein 0.3.6), nur aus den Website-Bildern (Demodaten) und Texten
+dieses Steckbriefs; auf der Startseite im Abschnitt „VAMIREO in 90 Sekunden“.
 
 ---
 
 ## 7. Aufbau der Website
 
 1. **Start**: Softwarefamilie, Kernpunkte
-2. **Anwendungen**: Kacheln doku, erp, recruiting, hr mit Version; je Anwendung ein Abschnitt mit
+2. **Anwendungen**: Kacheln doku, erp, recruiting, hr, verein mit Version; je Anwendung ein Abschnitt mit
    Statusbox, Funktionen, Bildern, Geplantem und Link auf den Quellcode
 3. **Gemeinsamer Rahmen**: VAMIREO.sys
 4. **Werte**: die Bedeutung von VAMIREO
@@ -272,7 +311,13 @@ Verweise; GitHub wird erst beim Anklicken aufgerufen.
 | 18 | **Quellcode**: Die Repositorys der Anwendungen und VAMIREO.sys sind öffentlich; die Website verlinkt sie. Damit sind Nr. 3 und Nr. 13 überholt. |
 | 19 | **Einrichtung**: wird weiterhin nicht genannt (gilt auch für hr). |
 
-### Noch offen (Stand 15.12.2026)
+### Entscheidungen vom 22.12.2026 (VAMIREO.verein)
+
+| Nr. | Entscheidung |
+| --- | --- |
+| 20 | **Neue Anwendung**: VAMIREO.verein kommt als fünfte Anwendung der Familie auf die Website (Auftrag vom 22.12.2026). |
+
+### Noch offen (Stand 22.12.2026)
 
 - **VAMIREO.project**: Projekte und Aufgaben gibt es nur im privaten Gesamtsystem. Wird project eine
   eigene Anwendung der Familie, und soll die Website es bis dahin erwähnen? Derzeit nur ein Satz im

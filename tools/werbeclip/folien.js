@@ -30,10 +30,10 @@ p.sub{font-size:44px;color:#4a5562;margin-top:36px;line-height:1.35}
 .kopfz .modul{margin:0}
 .stand{display:inline-block;font-size:26px;font-weight:700;padding:8px 20px;border-radius:999px;background:#fff6e0;color:#5c3a00;border:2px solid #f0d28c}
 .stand.ok{background:#e8f6ee;color:#135634;border-color:#9fd5b5}
-.familie{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:70px;width:100%}
-.fk{border-radius:24px;padding:40px 30px;color:#fff;text-align:left;background:var(--m)}
-.fk h3{font-size:46px}.fk h3 span{color:var(--k)}
-.fk p{font-size:28px;margin-top:16px;line-height:1.35;color:rgba(255,255,255,.9)}
+.familie{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:70px;width:100%}
+.fk{border-radius:24px;padding:36px 24px;color:#fff;text-align:left;background:var(--m)}
+.fk h3{font-size:36px}.fk h3 span{display:block}.fk h3 span{color:var(--k)}
+.fk p{font-size:26px;margin-top:16px;line-height:1.35;color:rgba(255,255,255,.9)}
 .fk .v{font-size:26px;color:var(--k);margin-top:12px}
 .demo{position:absolute;right:40px;bottom:28px;font-size:22px;color:#4a5562}
 .werte{display:grid;grid-template-columns:repeat(7,1fr);gap:22px;margin-top:60px;width:100%}
@@ -48,36 +48,38 @@ p.sub{font-size:44px;color:#4a5562;margin-top:36px;line-height:1.35}
 .mail{display:inline-block;margin-top:50px;font-size:52px;font-weight:700;background:#fff;color:#004f88;padding:22px 50px;border-radius:18px}
 `;
 const doku = '--m:#0d3d30;--a:#0b8a66;--k:#3fd6a8', erp = '--m:#0a4047;--a:#0a8a85;--k:#5ee6e0',
-  rec = '--m:#124249;--a:#0f7f7a;--k:#5ee5df', hr = '--m:#3b2455;--a:#6b3a96;--k:#f0c2ff', sys = '--m:#0c2c52;--a:#0069b4';
+  rec = '--m:#124249;--a:#0f7f7a;--k:#5ee5df', hr = '--m:#3b2455;--a:#6b3a96;--k:#f0c2ff', ver = '--m:#3a1d5c;--a:#0f7f7a;--k:#6fe0dc', sys = '--m:#0c2c52;--a:#0069b4';
 const OK = '<span class="stand ok">1.0.0 · für den Echtbetrieb freigegeben</span>';
 const ENTW = v => `<span class="stand">${v} · in Entwicklung</span>`;
 const bild = (st, modul, titel, text, img, stand = '') => `<div class="bild" style="${st}">
  <div><div class="kopfz">${modul ? `<span class="modul">${modul}</span>` : ''}${stand}</div><h2>${titel}</h2><p>${text}</p></div>
  <div class="screen"><img src="img/screens/1600/${img}.webp"></div></div><div class="demo">Demodaten</div>`;
 const fk = (st, n, t, v) => `<div class="fk" style="${st}"><h3>VAMIREO<span>.${n}</span></h3><div class="v">Version ${v}</div><p>${t}</p></div>`;
-// Texte nur aus docs/steckbrief.md (Stand 18.12.2026)
+// Texte nur aus docs/steckbrief.md (Stand 22.12.2026)
 const szenen = [
  ['', `<div class="mitte"><img class="logo" src="img/logos/vamireo.webp"><p class="sub">Softwarefamilie für die Eingliederungshilfe</p></div>`],
- ['', `<div class="mitte"><h1 style="font-size:80px">Vier Anwendungen, eine Familie</h1><div class="familie">
-   ${fk(doku,'doku','Betreuung und Dokumentation','1.0.0')}${fk(erp,'erp','Warenwirtschaft und Produktion','0.5.1')}
-   ${fk(rec,'recruiting','Bewerber&shy;management','0.5.6')}${fk(hr,'hr','Arbeitsmedizinische Vorsorge','0.6.4')}</div>
+ ['', `<div class="mitte"><h1 style="font-size:80px">Fünf Anwendungen, eine Familie</h1><div class="familie">
+   ${fk(doku,'doku','Betreuung und Dokumentation','1.0.0')}${fk(erp,'erp','Warenwirtschaft und Produktion','0.8.0')}
+   ${fk(rec,'recruiting','Bewerber&shy;management','0.5.7')}${fk(hr,'hr','Arbeitsmedizinische Vorsorge','0.6.4')}${fk(ver,'verein','Vereins&shy;verwaltung','0.3.6')}</div>
    <p class="sub" style="font-size:36px;margin-top:56px">Jede für sich installierbar – gleich in Aussehen und Bedienung.</p></div>`],
  ['', bild(doku,'VAMIREO.doku','Betreuung und <span>Dokumentation</span>','Termine, offene Entwürfe und Geburtstage auf einen Blick.','doku-uebersicht',OK)],
  ['', bild(doku,'VAMIREO.doku','Klientenakte und <span>Dokumentation</span>','Diktieren mit Spracherkennung auf dem eigenen Server, Schnelldokumentation auch ohne Verbindung.','doku-dokumentation-neu',OK)],
- ['', bild(erp,'VAMIREO.erp','Warenwirtschaft und <span>Produktion</span>','Lager, Einkauf, Aufträge, Lieferscheine und E-Rechnung – mit lückenlosen Chargen.','erp-uebersicht',ENTW('0.5.1'))],
- ['', bild(erp,'VAMIREO.erp','<span>Inventur</span> im Lager','Blind zählen auch auf Tablet und Telefon, prüfen und nach dem Vier-Augen-Prinzip buchen.','erp-inventur-zaehlung',ENTW('0.5.1'))],
- ['', bild(erp,'VAMIREO.erp','Rechnung bis zur <span>Fibu</span>','E-Rechnung mit Lohnanteil, Begleitpapiere und Export als DATEV-Buchungsstapel.','erp-fibu-export',ENTW('0.5.1'))],
- ['', bild(rec,'VAMIREO.recruiting','Bewerbungen <span>gemeinsam</span> bearbeiten','Von der Stelle über Gespräche bis zur Zusage – mit klaren Zuständigkeiten und Fristen.','recruiting-tafel',ENTW('0.5.6'))],
- ['', bild(rec,'VAMIREO.recruiting','Datenschutz <span>eingebaut</span>','Löschkonzept, Rechte der Betroffenen. Entscheidungen treffen Menschen, keine KI.','recruiting-datenschutz',ENTW('0.5.6'))],
+ ['', bild(erp,'VAMIREO.erp','Warenwirtschaft und <span>Produktion</span>','Lager, Einkauf, Aufträge, Lieferscheine und E-Rechnung – mit lückenlosen Chargen.','erp-uebersicht',ENTW('0.8.0'))],
+ ['', bild(erp,'VAMIREO.erp','<span>Lohnfertigung</span> für Kunden','Beigestellte Teile, Kundenartikelnummern und Sammellieferschein über alle offenen Aufträge.','erp-sammellieferschein',ENTW('0.8.0'))],
+ ['', bild(erp,'VAMIREO.erp','Rechnung bis zur <span>Fibu</span>','E-Rechnung mit Lohnanteil, Begleitpapiere und Export als DATEV-Buchungsstapel.','erp-fibu-export',ENTW('0.8.0'))],
+ ['', bild(rec,'VAMIREO.recruiting','Bewerbungen <span>gemeinsam</span> bearbeiten','Von der Stelle über Gespräche bis zur Zusage – mit klaren Zuständigkeiten und Fristen.','recruiting-tafel',ENTW('0.5.7'))],
+ ['', bild(rec,'VAMIREO.recruiting','Datenschutz <span>eingebaut</span>','Löschkonzept, Rechte der Betroffenen. Entscheidungen treffen Menschen, keine KI.','recruiting-datenschutz',ENTW('0.5.7'))],
  ['', bild(hr,'VAMIREO.hr','Arbeitsmedizinische <span>Vorsorge</span>','Fristen, Erinnerungen, Termine und Schreiben – ohne Diagnosen oder Befunde.','hr-uebersicht',ENTW('0.6.4'))],
  ['', bild(hr,'VAMIREO.hr','Fristen mit <span>Rechenweg</span>','Berechnung nach AMR 2.1 mit Quelle; fehlt eine Angabe, entsteht ein Klärfall.','hr-fristberechnung',ENTW('0.6.4'))],
+ ['', bild(ver,'VAMIREO.verein','Mitglieder und <span>Beiträge</span>','Beiträge und Spenden je Mitglied; die fällige Rechnung entsteht als Entwurf zur Freigabe.','verein-mitglied-beitraege',ENTW('0.3.6'))],
+ ['', bild(ver,'VAMIREO.verein','Rechnung mit <span>GiroCode</span>','Lückenlose Nummern, PDF auf dem Briefpapier des Vereins, Versand per E-Mail oder Post.','verein-rechnung-pdf',ENTW('0.3.6'))],
  ['', bild(sys,'VAMIREO.sys','Ein gemeinsamer <span>Rahmen</span>','Gleiche Oberfläche, Windows-Anmeldung, Zwei-Faktor für die Administration, Handbuch in jeder Anwendung.','rahmen-anmeldung-windows')],
  ['', `<div class="mitte"><h1 style="font-size:76px">Was bedeutet VAMIREO?</h1><div class="werte">${[['V','Verantwortung'],['A','Assistenz'],['M','Miteinander'],['I','Inklusion'],['R','Ressourcen'],['E','Entwicklung'],['O','Orientierung']].map(([b,w])=>`<div class="w"><b>${b}</b><span>${w}</span></div>`).join('')}</div></div>`],
  ['', `<div class="mitte"><h1 style="font-size:76px">Ihre Daten bleiben im Haus</h1><div class="punkte">
    <div class="pk"><h3>Selbst gehostet</h3><p>Jede Anwendung auf dem eigenen Server der Einrichtung.</p></div>
    <div class="pk"><h3>Keine Telemetrie</h3><p>Externe Dienste nur, wenn Sie sie einschalten.</p></div>
    <div class="pk"><h3>Offener Quellcode</h3><p>Auf GitHub, GNU GPL v3 oder später.</p></div></div></div>`],
- ['', `<div class="mitte"><span class="badge" style="background:#e8f6ee;color:#135634;border-color:#9fd5b5">VAMIREO.doku 1.0.0 · seit 15.12.2026 im Echtbetrieb</span><h1 style="font-size:66px">erp, recruiting und hr folgen nach ihrer Abnahme</h1><p class="sub">Bis dahin sind sie nicht für echte Daten freigegeben<br>und werden nur mit Testdaten erprobt.</p></div>`],
+ ['', `<div class="mitte"><span class="badge" style="background:#e8f6ee;color:#135634;border-color:#9fd5b5">VAMIREO.doku 1.0.0 · seit 15.12.2026 im Echtbetrieb</span><h1 style="font-size:66px">erp, recruiting, hr und verein folgen nach ihrer Abnahme</h1><p class="sub">Bis dahin sind sie nicht für echte Daten freigegeben<br>und werden nur mit Testdaten erprobt.</p></div>`],
  ['dunkel', `<div class="mitte"><img class="logo" style="width:700px" src="img/logos/vamireo.webp"><h1 style="font-size:80px;margin-top:60px">www.vamireo.de</h1><span class="mail">kontakt@vamireo.de</span></div>`],
 ];
 (async () => {

@@ -20,6 +20,8 @@
   --recruiting-akzent: #5ee5df;
   --hr: #3b2455;
   --hr-akzent: #f0c2ff;
+  --verein: #3a1d5c;
+  --verein-akzent: #6fe0dc;
 
   --hinweis-hg: #fff6e0;
   --hinweis-rand: #b26a00;
@@ -442,6 +444,7 @@ section.hell {
 .kachel-sys { background: var(--sys); --akzent: var(--sys-akzent); }
 .kachel-recruiting { background: var(--recruiting); --akzent: var(--recruiting-akzent); }
 .kachel-hr { background: var(--hr); --akzent: var(--hr-akzent); }
+.kachel-verein { background: var(--verein); --akzent: var(--verein-akzent); }
 
 .kachel .version {
   margin: 0;
@@ -464,6 +467,7 @@ section.hell {
 .modul-sys { --modulfarbe: var(--sys); }
 .modul-recruiting { --modulfarbe: var(--recruiting); }
 .modul-hr { --modulfarbe: var(--hr); }
+.modul-verein { --modulfarbe: var(--verein); }
 
 .quelle {
   margin: 1.5rem 0 0;
@@ -837,4 +841,11 @@ thead th {
 
 .liste a {
   overflow-wrap: anywhere;
+}
+
+/* Fünf Anwendungen: drei oben, zwei mittig darunter */
+@media (min-width: 60rem) {
+  .kacheln { grid-template-columns: repeat(6, 1fr); }
+  .kacheln .kachel { grid-column: span 2; }
+  .kacheln .kachel:nth-child(4) { grid-column: 2 / span 2; }
 }

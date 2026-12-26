@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VAMIREO – Softwarefamilie für die Eingliederungshilfe</title>
-  <meta name="description" content="VAMIREO ist eine Familie eigenständiger, selbst gehosteter Anwendungen für die Eingliederungshilfe: Betreuungsdokumentation, Warenwirtschaft, Bewerbermanagement, arbeitsmedizinische Vorsorge und Vereinsverwaltung. Open Source unter GPL v3.">
+  <title>VAMIREO – selbst gehostete Softwarefamilie</title>
+  <meta name="description" content="VAMIREO ist eine Familie eigenständiger, selbst gehosteter Anwendungen: Betreuungsdokumentation, Warenwirtschaft, Bewerbermanagement, arbeitsmedizinische Vorsorge, Vereinsverwaltung und Finanzverwaltung für den Haushalt. Quellcode öffentlich unter GPL v3.">
   <meta name="theme-color" content="#0069b4">
   <link rel="canonical" href="https://www.vamireo.de/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/style.css?v=6">
-  <meta property="og:title" content="VAMIREO – Softwarefamilie für die Eingliederungshilfe">
-  <meta property="og:description" content="Eigenständige, selbst gehostete Anwendungen im gleichen Stil: doku, erp, recruiting, hr und verein. Quellcode öffentlich unter GPL v3.">
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <meta property="og:title" content="VAMIREO – selbst gehostete Softwarefamilie">
+  <meta property="og:description" content="Eigenständige, selbst gehostete Anwendungen im gleichen Stil: doku, erp, recruiting, hr, verein und banking. Quellcode öffentlich unter GPL v3.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.vamireo.de/">
   <meta property="og:image" content="https://www.vamireo.de/img/screens/1600/doku-uebersicht.webp?v=2">
@@ -44,14 +44,15 @@
       <div class="inhalt">
         <div class="start-raster">
           <div>
-            <p class="reifegrad">VAMIREO.doku 1.0.0 im Echtbetrieb · weitere Anwendungen in Entwicklung</p>
-            <h1 id="titel">Eine Softwarefamilie für die Eingliederungshilfe</h1>
+            <p class="reifegrad">VAMIREO.doku und VAMIREO.erp freigegeben · weitere Anwendungen in Entwicklung</p>
+            <h1 id="titel">Eine selbst gehostete Softwarefamilie</h1>
             <p class="claim-text">
-              VAMIREO ist eine Familie <strong>eigenständiger Anwendungen</strong> für Einrichtungen, die
-              Menschen mit Behinderung begleiten, und für ihre Werkstätten: Betreuungsdokumentation,
-              Warenwirtschaft, Bewerbermanagement, arbeitsmedizinische Vorsorge und Vereinsverwaltung. Jede Anwendung läuft
-              für sich im Browser, auf dem <strong>eigenen Server</strong> der Einrichtung, und alle sehen
-              gleich aus und werden gleich bedient.
+              VAMIREO ist eine Familie <strong>eigenständiger Anwendungen</strong>, entstanden für Einrichtungen,
+              die Menschen mit Behinderung begleiten, und für ihre Werkstätten: Betreuungsdokumentation,
+              Warenwirtschaft, Bewerbermanagement und arbeitsmedizinische Vorsorge. Dazu kommen eine
+              Vereinsverwaltung und eine Finanzverwaltung für Haushalt und Familie. Jede Anwendung läuft
+              für sich im Browser, auf dem <strong>eigenen Server</strong>, und alle sehen gleich aus und
+              werden gleich bedient.
             </p>
             <div class="knoepfe">
               <a class="knopf knopf-primaer" href="#anwendungen">Anwendungen ansehen</a>
@@ -71,7 +72,7 @@
         </div>
 
         <ul class="kernpunkte">
-          <li><strong>Selbst gehostet</strong> Die Daten bleiben auf dem Server der Einrichtung.</li>
+          <li><strong>Selbst gehostet</strong> Die Daten bleiben auf dem eigenen Server.</li>
           <li><strong>Keine Telemetrie</strong> Externe Dienste nur, wenn Sie sie ausdrücklich einschalten.</li>
           <li><strong>Barrierefrei als Ziel</strong> Oberfläche auf Deutsch, ausgerichtet an WCAG 2.2 AA.</li>
           <li><strong>Offener Quellcode</strong> Öffentlich auf GitHub, lizenziert unter der GNU GPL v3 oder später.</li>
@@ -82,10 +83,10 @@
     <!-- ========== Anwendungen (Überblick) ========== -->
     <section id="anwendungen" aria-labelledby="anwendungen-titel">
       <div class="inhalt">
-        <h2 id="anwendungen-titel">Fünf Anwendungen, eine Familie</h2>
+        <h2 id="anwendungen-titel">Sechs Anwendungen, eine Familie</h2>
         <p class="einleitung">
           Jede Anwendung hat ihre eigene Installation, Datenbank, Anmeldung, Rechteverwaltung und
-          Versionsnummer. Eine Einrichtung setzt nur ein, was sie braucht. Mehrere Anwendungen können
+          Versionsnummer. Eingesetzt wird nur, was gebraucht wird. Mehrere Anwendungen können
           nebeneinander auf demselben Server laufen und lassen sich in der Navigation gegenseitig verlinken.
         </p>
         <ul class="kacheln">
@@ -97,7 +98,7 @@
           </li>
           <li class="kachel kachel-erp">
             <h3>VAMIREO<wbr><span>.erp</span></h3>
-            <p class="version">Version 0.8.0</p>
+            <p class="version">Version 1.0.0</p>
             <p>Warenwirtschaft und Produktion: Lager, Einkauf, Aufträge, Lieferscheine, Rechnungen, Chargen und Fertigung.</p>
             <a href="#erp">Mehr zu erp</a>
           </li>
@@ -115,9 +116,15 @@
           </li>
           <li class="kachel kachel-verein">
             <h3>VAMIREO<wbr><span>.verein</span></h3>
-            <p class="version">Version 0.3.6</p>
-            <p>Vereinsverwaltung: Mitglieder und Kontakte, Beiträge und Spenden, Rechnungen mit Versand.</p>
+            <p class="version">Version 0.5.4</p>
+            <p>Vereinsverwaltung: Mitglieder, Beiträge und Rechnungen, Vereinskonten, Buchhaltung und Förderprojekte.</p>
             <a href="#verein">Mehr zu verein</a>
+          </li>
+          <li class="kachel kachel-banking">
+            <h3>VAMIREO<wbr><span>.banking</span></h3>
+            <p class="version">Version 0.1.0</p>
+            <p>Finanzverwaltung für Haushalt und Familie: alle Konten an einer Stelle, Freigaben je Person.</p>
+            <a href="#banking">Mehr zu banking</a>
           </li>
         </ul>
         <p class="klein">
@@ -132,23 +139,23 @@
       <div class="inhalt">
         <div class="clip-raster">
         <div>
-          <h2 id="clip-titel">VAMIREO in 90 Sekunden</h2>
+          <h2 id="clip-titel">VAMIREO in 100 Sekunden</h2>
           <p class="einleitung">
-            Ein kurzer Rundgang durch die fünf Anwendungen, ohne Ton. Alle Inhalte des Clips finden Sie
+            Ein kurzer Rundgang durch die sechs Anwendungen, ohne Ton. Alle Inhalte des Clips finden Sie
             auch als Text auf dieser Seite.
           </p>
         </div>
         <figure class="clip">
           <video controls preload="none" playsinline width="1920" height="1080"
-                 poster="/video/vamireo-werbeclip.webp?v=3"
+                 poster="/video/vamireo-werbeclip.webp?v=4"
                  aria-describedby="clip-beschreibung">
-            <source src="/video/vamireo-werbeclip.mp4?v=3" type="video/mp4">
-            <a href="/video/vamireo-werbeclip.mp4?v=3">Clip herunterladen (MP4)</a>
+            <source src="/video/vamireo-werbeclip.mp4?v=4" type="video/mp4">
+            <a href="/video/vamireo-werbeclip.mp4?v=4">Clip herunterladen (MP4)</a>
           </video>
           <figcaption id="clip-beschreibung">
-            Inhalt: die Anwendungen doku, erp, recruiting, hr und verein mit Bildschirmfotos (Demodaten), der
+            Inhalt: die Anwendungen doku, erp, recruiting, hr, verein und banking mit Bildschirmfotos (Demodaten), der
             gemeinsame Rahmen VAMIREO.sys, die Werte hinter dem Namen, Betrieb auf dem eigenen Server und
-            der Stand: VAMIREO.doku 1.0.0 ist für den Echtbetrieb freigegeben, die übrigen folgen nach ihrer Abnahme.
+            der Stand: VAMIREO.doku und VAMIREO.erp 1.0.0 sind für den Echtbetrieb freigegeben, die übrigen folgen nach ihrer Abnahme.
           </figcaption>
         </figure>
         </div>
@@ -233,12 +240,12 @@
           Entstanden für eine Werkstatt mit Kaffeerösterei, aber allgemein nutzbar: vom Einkauf über
           Lager und Fertigung bis zu Lieferschein und E-Rechnung, mit lückenlos nachvollziehbaren Chargen.
         </p>
-        <div class="hinweisbox" role="note">
-          <h3>Version 0.8.0, lauffähig, noch nicht im Echtbetrieb</h3>
+        <div class="hinweisbox freigegeben" role="note">
+          <h3>Version 1.0.0, für den Echtbetrieb ab 01.01.2027 freigegeben</h3>
           <p>
-            Der Echtbetrieb beginnt mit Version 1.0.0 nach der Abnahme; laut Entwicklungsplan ist er ab
-            dem 01.01.2027 geplant. Die Probeinstallation lässt sich dafür weiterverwenden: Ein Skript
-            entfernt die Probedaten, Einstellungen und Konten bleiben.
+            VAMIREO.erp hat die Abnahme bestanden und ist seit dem 26.12.2026 <strong>für den Echtbetrieb
+            ab dem 01.01.2027 freigegeben</strong>. Offen ist nur der Probeimport der DATEV-Datei in die
+            Finanzbuchhaltung im Januar 2027; bis dahin wird der Fibu-Export nicht produktiv genutzt.
           </p>
         </div>
         <div class="modul-raster">
@@ -253,7 +260,7 @@
             <li><strong>Fachbereiche</strong> für die Standorte und <strong>Arbeitsgruppen</strong> mit Kostenstelle</li>
             <li><strong>Lohnfertigung</strong> <span class="neu">neu in 0.6–0.7</span>: Teile, die ein Kunde beistellt, als eigene Artikelart mit dem Kunden als Eigentümer; Fertigungsauftrag auch ohne Stückliste; Sammellieferschein über alle offenen Aufträge eines Kunden; berechnet wird der gefertigte Artikel</li>
             <li><strong>Kundenartikelnummern</strong> <span class="neu">neu in 0.7</span> je Kunde, auf Angebot, Auftragsbestätigung, Lieferschein, Rechnung und in der E-Rechnung</li>
-            <li><strong>Inventur</strong> <span class="neu">neu in 0.4</span> als Voll-, Teil- oder Erstinventur: Inventurliste je Lager als PDF, blinde Zählung auch auf Tablet und Telefon, gesperrte Lager während der Zählung, Prüfung mit Pflichtkommentar und Nachzählung, Freigabe nach dem Vier-Augen-Prinzip, Inventurbericht als PDF und CSV</li>
+            <li><strong>Inventur</strong> <span class="neu">neu in 0.4</span> als Voll-, Teil- oder Erstinventur: Inventurliste je Lager als PDF, blinde Zählung auch auf Tablet und Telefon, gesperrte Lager während der Zählung, Prüfung mit Kommentar (Pflicht wählbar) und Nachzählung, Freigabe nach dem Vier-Augen-Prinzip, Inventurbericht als PDF und CSV</li>
           </ul>
           <ul class="liste">
             <li><strong>Auftragsbearbeitung</strong>: Angebote und Kundenaufträge als Geschäftsbrief nach DIN 5008, nachvollziehbare Fassungen der Auftragsbestätigung, Lieferstand je Position</li>
@@ -582,34 +589,37 @@
         <div class="modul-kopf">
           <img class="modul-logo" src="/img/logos/vamireo-verein.webp" width="720" height="153" alt="">
         </div>
-        <h2 id="verein-titel">VAMIREO.verein – Vereinsverwaltung <span class="neu">neu</span></h2>
+        <h2 id="verein-titel">VAMIREO.verein – Vereinsverwaltung</h2>
         <p class="einleitung">
-          Die jüngste Anwendung der Familie verwaltet einen Verein: Mitglieder und Kontakte, Beiträge und
-          Spenden und die Rechnungen dazu, vom automatisch erzeugten Entwurf bis zum Versand. Später sollen
-          Vereinsfinanzen mit Bankabruf und der Nachweis der Mittelverwendung bei Förderprojekten dazukommen.
+          Verwaltet einen Verein von den Mitgliedern bis zur Kasse: Mitglieder und Kontakte, Beiträge und
+          Spenden mit Rechnungen, Vereinskonten mit Kontoauszügen und SEPA-Lastschrift, eine Buchhaltung mit
+          Belegen und der Nachweis der Mittelverwendung bei Förderprojekten.
         </p>
         <div class="hinweisbox" role="note">
-          <h3>Version 0.3.6, noch nicht produktionsbereit</h3>
+          <h3>Version 0.5.4, noch nicht produktionsbereit</h3>
           <p>
             VAMIREO.verein ist in Entwicklung und <strong>noch nicht für echte Mitgliederdaten freigegeben</strong>.
-            Die Übernahme aus der bisherigen Vereinssoftware ist bisher nur mit erfundenen Dateien geprüft.
+            Es besteht <strong>keine Verbindung zu einer Bank</strong>: Kontoumsätze kommen aus Dateien des
+            Onlinebankings, der Bankabruf ist bisher nur als gekennzeichnete Simulation enthalten.
           </p>
         </div>
         <div class="modul-raster">
           <ul class="liste">
-            <li><strong>Mitglieder und Kontakte</strong>, auch Firmen ohne Mitgliedschaft wie Spender oder Lieferanten: Liste mit Suche und Filtern, Maske mit Reitern für Stammdaten, Mitgliedschaft, Ansprechpartner, Zusatzfelder und Historie</li>
-            <li><strong>Mitgliedsnummern</strong> aus einem Nummernkreis, <strong>Archivieren</strong> statt Löschen, Export als CSV</li>
-            <li><strong>Übernahme</strong> der Mitgliederdaten aus der bisherigen Vereinssoftware mit Probelauf, Bericht und verlustfreiem Rückexport; die hochgeladenen Originaldateien werden nach 90 Tagen automatisch gelöscht</li>
-            <li><strong>Beiträge und Spenden</strong> als Pool mit Betrag ab Datum, Zahlungsarten und Textbausteinen mit Platzhaltern; Zuordnung je Mitglied mit zusätzlichem Betrag, Intervall, nächster Rechnung und Zahler</li>
-            <li><strong>Abrechnung</strong>: Die fällige Rechnung entsteht täglich automatisch als <strong>Entwurf</strong> zur Prüfung und Freigabe, geschützt gegen doppelte Abrechnung; wahlweise nach Geschäftsjahr mit anteiligem Beitrag bei Eintritt im laufenden Jahr; Vier-Augen-Prinzip einschaltbar</li>
+            <li><strong>Mitglieder und Kontakte</strong>, auch Firmen ohne Mitgliedschaft wie Spender oder Lieferanten: Liste mit Suche und Filtern, Maske mit Reitern, Mitgliedsnummern aus einem Nummernkreis, Archivieren statt Löschen, Export als CSV</li>
+            <li><strong>Übernahme</strong> der Mitgliederdaten aus der bisherigen Vereinssoftware oder aus einer Mitgliederliste (CSV), mit Probelauf und Bericht</li>
+            <li><strong>Beiträge und Spenden</strong> mit Zuordnung je Mitglied; die fällige Rechnung entsteht automatisch als <strong>Entwurf</strong> zur Prüfung, auf Wunsch nach Geschäftsjahr und anteilig</li>
+            <li><strong>Rechnungen</strong> mit lückenloser Nummer, Storno, PDF mit <strong>GiroCode</strong>, Versand per E-Mail oder über die Druckliste; Rechnungen über Erlöse mit Umsatzsteuer, als <strong>E-Rechnung</strong> (ZUGFeRD) <span class="neu">neu in 0.3.8</span></li>
+            <li><strong>Vereinskonten und Kassenbuch</strong> mit offenen Posten <span class="neu">neu in 0.4</span>; <strong>Kontoauszug-Import</strong> aus Dateien des Onlinebankings</li>
+            <li><strong>SEPA-Mandate und Lastschrift</strong> <span class="neu">neu in 0.4</span>: Die Anwendung erzeugt die Lastschriftdatei, der Verein lädt sie selbst im Onlinebanking hoch</li>
+            <li><strong>Zuordnungsvorschläge</strong> <span class="neu">neu in 0.4</span>: welche offene Rechnung zu einem Zahlungseingang gehört; übernommen wird nur, was bestätigt wird</li>
           </ul>
           <ul class="liste">
-            <li><strong>Festschreiben</strong> mit lückenloser Rechnungsnummer; Korrektur nur per <strong>Storno</strong> mit eigener Nummer</li>
-            <li><strong>Rechnungs-PDF</strong> auf dem Briefpapier des Vereins, mit <strong>GiroCode</strong> zum Scannen mit der Banking-App</li>
-            <li><strong>Versand</strong> per E-Mail mit PDF; ohne gültige E-Mail-Adresse auf die <strong>Druckliste</strong> mit Sammel-PDF für den Postversand; kein doppelter Versand</li>
-            <li><strong>Erlöse</strong> wie Vermietung, Kurse oder Sponsoring und <strong>Rechnungen über Erlöse</strong> mit Ausweis der Umsatzsteuer je Satz; steuerfrei mit Pflichthinweis</li>
-            <li>Rollen Mitgliederverwaltung, Beitragsverwaltung und Abrechnung; die Systemadministration hat keine fachlichen Rechte</li>
-            <li>Skripte für Installation, Update über Versionsnummern, verschlüsselte Sicherung, Wiederherstellung und Deinstallation</li>
+            <li><strong>Buchhaltung</strong> <span class="neu">neu in 0.5</span>: Umsätze und Kassenbuchungen in Teilpositionen nach Kategorie, Kosten- bzw. Erlösart und Verwendung; Vorbelegung aus Rechnungen; Festschreiben mit Belegnummer, Korrektur mit Verlauf, Periodenabschluss</li>
+            <li><strong>Belege</strong> <span class="neu">neu in 0.5</span> mit Virenprüfung und verschlüsselter Ablage, verknüpft mit den Umsätzen; der Belegstatus zeigt, wo ein Beleg fehlt</li>
+            <li><strong>Auswertungen</strong> <span class="neu">neu in 0.5</span> bis zur einzelnen Teilposition, Jahresübersicht, Kassenbericht und Export für die Kassenprüfung als PDF und CSV</li>
+            <li><strong>Förderprojekte</strong> <span class="neu">neu in 0.5.4</span> mit Förderangaben, Restmitteln und fehlenden Nachweisen; <strong>Nachweispaket</strong> als ZIP mit den Originalen und Prüfsummen</li>
+            <li>Rollen unter anderem Mitgliederverwaltung, Beitragsverwaltung, Finanzen, Buchhaltung und Kassenprüfung; die Systemadministration hat keine fachlichen Rechte</li>
+            <li>Skripte für Installation, Update, verschlüsselte Sicherung, Wiederherstellung und Deinstallation</li>
           </ul>
         </div>
         <ul class="galerie" aria-label="Bildschirmfotos aus VAMIREO.verein">
@@ -647,12 +657,83 @@
 
         <h3>Geplant</h3>
         <ul class="liste">
-          <li>E-Rechnung für die Rechnungen des Vereins</li>
-          <li>Vereinsfinanzen: Vereinskonten und Kasse, Import von Kontoauszügen, Abruf der Kontoumsätze bei der Bank, SEPA-Lastschrift und offene Posten</li>
-          <li>Belege und Förderprojekte mit Nachweis der Mittelverwendung</li>
-          <li>Später unter anderem Mitgliederportal, Mahnwesen und Serienbriefe; danach Probeübernahme zum Stichtag, Parallelbetrieb und Abnahme</li>
+          <li>Echter Bankabruf über FinTS, erst nach Freigabe durch den Verein</li>
+          <li>Mitgliederportal, Mahnwesen, allgemeine Rechnungen und Serienbriefe</li>
+          <li>Danach Probeübernahme zum Stichtag, Parallelbetrieb und Abnahme</li>
         </ul>
         <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.verein">Quellcode von VAMIREO.verein auf GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- ========== banking ========== -->
+    <section id="banking" class="modul modul-banking" aria-labelledby="banking-titel">
+      <div class="inhalt">
+        <div class="modul-kopf">
+          <img class="modul-logo" src="/img/logos/vamireo-banking.webp" width="720" height="153" alt="">
+        </div>
+        <h2 id="banking-titel">VAMIREO.banking – Finanzen für Haushalt und Familie <span class="neu">neu</span></h2>
+        <p class="einleitung">
+          Die jüngste Anwendung der Familie führt alle Konten eines Haushalts an einer Stelle zusammen,
+          auf dem eigenen Server. Wer welches Konto sieht, legen die Eltern je Person fest.
+        </p>
+        <div class="hinweisbox" role="note">
+          <h3>Version 0.1.0, noch nicht produktionsbereit</h3>
+          <p>
+            VAMIREO.banking steht am Anfang und ist <strong>nicht für echte Bankdaten freigegeben</strong>.
+            Umgesetzt sind Personen, Kontenfreigaben und Konten. Buchungen, Dateiimport und Bankabruf folgen.
+          </p>
+        </div>
+        <div class="modul-raster">
+          <ul class="liste">
+            <li><strong>Konten</strong> anlegen, ändern, archivieren, wiederherstellen und löschen: acht Kontoarten vom Girokonto über Kreditkarte und Bausparen bis zur Bargeldkasse</li>
+            <li><strong>Anfangssaldo</strong> mit Datum, <strong>Gruppen</strong> und Farben; der <strong>Gesamtsaldo</strong> zählt nur aktive Konten, die dazu zählen sollen</li>
+            <li>Bei Kreditkarten nur die letzten vier Ziffern, nie die ganze Nummer</li>
+            <li><strong>Kontenfreigaben je Person</strong>: Eltern sehen alle Konten, auch künftige; Kinder und Mitlesende nur freigegebene, mit den Stufen Sehen, Bearbeiten und Verwalten</li>
+            <li>Nicht freigegebene Konten sind für die Person <strong>nirgends erkennbar</strong></li>
+            <li><strong>„Was sieht …?“</strong> zeigt den Eltern genau die Kontenliste, die eine andere Person sieht</li>
+          </ul>
+          <ul class="liste">
+            <li><strong>Zwei-Faktor-Anmeldung</strong> für alle Personen bei jeder Anmeldung, nicht abschaltbar</li>
+            <li>Die <strong>Systemadministration sieht keine Konten</strong>; erhält eine weitere Person Zugriff auf alle Konten, werden die bisherigen Eltern benachrichtigt</li>
+            <li>Im Audit-Protokoll stehen keine Kontonamen, IBANs oder Beträge</li>
+            <li>Grundausstattung der Familie: Benutzer und Rollen, Active Directory, E-Mail, Vorlagen, Datensicherung, Systemstatus und Handbuch</li>
+          </ul>
+        </div>
+        <ul class="galerie" aria-label="Bildschirmfotos aus VAMIREO.banking">
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/banking-uebersicht.webp"><img src="/img/screens/800/banking-uebersicht.webp" width="1600" height="1000" loading="lazy" alt="Übersicht der Demoperson Erika Meier mit Gesamtsaldo und den Konten in den Gruppen Alltag, Kinder und Sparen"></a>
+              <figcaption>Übersicht mit Gesamtsaldo</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/banking-freigaben.webp"><img src="/img/screens/800/banking-freigaben.webp" width="1600" height="1000" loading="lazy" alt="Personen und Kontenfreigaben mit der Stufe je Konto für die Demoperson Lena Meier"></a>
+              <figcaption>Personen und Kontenfreigaben</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/banking-wassieht.webp"><img src="/img/screens/800/banking-wassieht.webp" width="1600" height="1000" loading="lazy" alt="Fenster „Was sieht Lena Meier?“ mit den beiden für sie freigegebenen Konten"></a>
+              <figcaption>„Was sieht …?“</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="bildschirm">
+              <a href="/img/screens/1600/banking-kind.webp"><img src="/img/screens/800/banking-kind.webp" width="1600" height="1000" loading="lazy" alt="Übersicht aus Sicht des Kindes mit nur zwei freigegebenen Konten"></a>
+              <figcaption>Ansicht eines Kindes</figcaption>
+            </figure>
+          </li>
+        </ul>
+
+        <h3>Geplant</h3>
+        <ul class="liste">
+          <li>Buchungen von Hand und Import aus CSV-, Excel- und PDF-Dateien, zum Beispiel für Kreditkarten (0.2)</li>
+          <li>Kategorien, Aufteilung von Buchungen, Regeln und Umbuchungen zwischen eigenen Konten (0.3)</li>
+          <li>Abruf der Kontoumsätze bei der Bank über FinTS, gegenüber der Bank nur lesend (0.4)</li>
+          <li>Auswertungen, Export, Budgets und Benachrichtigungen (0.5)</li>
+        </ul>
+        <p class="quelle"><a href="https://github.com/tomi-w80/vamireo.banking">Quellcode von VAMIREO.banking auf GitHub</a></p>
       </div>
     </section>
 
@@ -735,7 +816,7 @@
       <div class="inhalt">
         <h2 id="technik-titel">Technik &amp; Datenschutz</h2>
         <p class="einleitung">
-          Jede VAMIREO-Anwendung läuft auf dem eigenen Server der Einrichtung. Die Daten verlassen das
+          Jede VAMIREO-Anwendung läuft auf dem eigenen Server. Die Daten verlassen das
           Haus nicht, es sei denn, Sie schalten einen externen Dienst ausdrücklich ein.
         </p>
 
@@ -781,10 +862,11 @@
         <h3>Quellcode</h3>
         <ul class="liste">
           <li><strong>VAMIREO.doku</strong> 1.0.0: <a href="https://github.com/tomi-w80/vamireo.doku">github.com/tomi-w80/vamireo.doku</a></li>
-          <li><strong>VAMIREO.erp</strong> 0.8.0: <a href="https://github.com/tomi-w80/vamireo.erp">github.com/tomi-w80/vamireo.erp</a></li>
+          <li><strong>VAMIREO.erp</strong> 1.0.0: <a href="https://github.com/tomi-w80/vamireo.erp">github.com/tomi-w80/vamireo.erp</a></li>
           <li><strong>VAMIREO.recruiting</strong> 0.5.7: <a href="https://github.com/tomi-w80/vamireo.recruiting">github.com/tomi-w80/vamireo.recruiting</a></li>
           <li><strong>VAMIREO.hr</strong> 0.6.4: <a href="https://github.com/tomi-w80/vamireo.hr">github.com/tomi-w80/vamireo.hr</a></li>
-          <li><strong>VAMIREO.verein</strong> 0.3.6: <a href="https://github.com/tomi-w80/vamireo.verein">github.com/tomi-w80/vamireo.verein</a></li>
+          <li><strong>VAMIREO.verein</strong> 0.5.4: <a href="https://github.com/tomi-w80/vamireo.verein">github.com/tomi-w80/vamireo.verein</a></li>
+          <li><strong>VAMIREO.banking</strong> 0.1.0: <a href="https://github.com/tomi-w80/vamireo.banking">github.com/tomi-w80/vamireo.banking</a></li>
           <li><strong>VAMIREO.sys</strong> (gemeinsame Anforderungen): <a href="https://github.com/tomi-w80/vamireo.sys">github.com/tomi-w80/vamireo.sys</a></li>
         </ul>
       </div>
@@ -800,11 +882,11 @@
         </p>
 
         <div class="hinweisbox" role="note">
-          <h3>Nur VAMIREO.doku ist für echte Daten freigegeben</h3>
+          <h3>Freigegeben sind VAMIREO.doku und VAMIREO.erp</h3>
           <p>
-            VAMIREO.doku 1.0.0 ist seit dem 15.12.2026 für den Echtbetrieb freigegeben. erp, recruiting,
-            hr und verein sind <strong>noch nicht für echte Daten freigegeben</strong> und werden nur mit erfundenen
-            Testdaten erprobt. Jede Anwendung wird erst nach ihrer eigenen Abnahme freigegeben.
+            VAMIREO.doku 1.0.0 ist seit dem 15.12.2026 für den Echtbetrieb freigegeben, VAMIREO.erp 1.0.0
+            für den Echtbetrieb ab dem 01.01.2027. recruiting, hr, verein und banking sind <strong>noch nicht
+            für echte Daten freigegeben</strong> und werden nur mit erfundenen Testdaten erprobt. Jede Anwendung wird erst nach ihrer eigenen Abnahme freigegeben.
           </p>
         </div>
 
@@ -817,8 +899,8 @@
 
         <h3>VAMIREO.erp</h3>
         <ol class="zeitstrahl">
-          <li class="aktuell"><span class="version">0.8.0</span> aktuell: Sachkonten und Arbeitsgruppe je Rückmeldung (0.8); davor Lohnfertigung mit Beistellung, Kundenartikelnummern und Sammellieferschein (0.6–0.7), DATEV-Export und E-Mail-Texte (0.5), Inventur (0.4)</li>
-          <li><span class="version">1.0.0</span> Echtbetrieb nach der Abnahme, geplant ab 01.01.2027</li>
+          <li><span class="version">0.4–0.8</span> Inventur, DATEV-Export und E-Mail-Texte, Lohnfertigung mit Beistellung, Kundenartikelnummern und Sammellieferschein, Sachkonten</li>
+          <li class="aktuell"><span class="version">1.0.0</span> aktuell: abgenommen und seit 26.12.2026 für den Echtbetrieb ab 01.01.2027 freigegeben; Probeimport in die Finanzbuchhaltung im Januar 2027</li>
           <li><span class="version">danach</span> fachliche Erweiterungen wie Mischen und Abfüllen sowie Rücklieferung und Schwund bei der Lohnfertigung</li>
         </ol>
 
@@ -837,10 +919,21 @@
         <h3>VAMIREO.verein</h3>
         <ol class="zeitstrahl">
           <li><span class="version">0.1–0.2</span> gemeinsamer Rahmen, Vereinsstammdaten, Mitglieder und Kontakte, Übernahme aus der bisherigen Vereinssoftware</li>
-          <li class="aktuell"><span class="version">0.3.6</span> aktuell: Beiträge und Spenden, Rechnungsentwürfe, Festschreiben, PDF mit GiroCode, Versand und Druckliste, Erlöse</li>
-          <li><span class="version">0.3.7</span> E-Rechnung</li>
-          <li><span class="version">0.4–0.7</span> Vereinsfinanzen mit Bankabruf und SEPA-Lastschrift, Belege und Förderprojekte, Mitgliederportal, Mahnwesen</li>
+          <li><span class="version">0.3</span> Beiträge und Spenden, Rechnungen mit PDF, GiroCode und Versand, E-Rechnung</li>
+          <li><span class="version">0.4</span> Vereinskonten und Kasse, Kontoauszug-Import, SEPA-Lastschrift, Zuordnung von Zahlungen, Bankabruf als Simulation</li>
+          <li class="aktuell"><span class="version">0.5.4</span> aktuell: Buchhaltung mit Teilpositionen, Festschreiben und Periodenabschluss, Belege, Auswertungen und Kassenbericht, Förderprojekte mit Nachweispaket</li>
+          <li><span class="version">danach</span> echter Bankabruf nach Freigabe, Mitgliederportal, Mahnwesen und Serienbriefe</li>
           <li><span class="version">1.0.0</span> Freigabe nach Probeübernahme, Parallelbetrieb und Abnahme</li>
+        </ol>
+
+        <h3>VAMIREO.banking</h3>
+        <ol class="zeitstrahl">
+          <li class="aktuell"><span class="version">0.1.0</span> aktuell: Grundausstattung, Personen und Kontenfreigaben, Konten</li>
+          <li><span class="version">0.2</span> Buchungen und Import aus Dateien</li>
+          <li><span class="version">0.3</span> Kategorien, Aufteilung, Regeln und Umbuchungen</li>
+          <li><span class="version">0.4</span> Bankabruf über FinTS</li>
+          <li><span class="version">0.5</span> Auswertungen, Export, Budgets und Benachrichtigungen</li>
+          <li><span class="version">1.0.0</span> Freigabe nach der Abnahme</li>
         </ol>
         <p class="klein">
           Reihenfolge und Inhalte geplanter Versionen können sich ändern. Projekte und Aufgaben
@@ -868,7 +961,7 @@
   <footer class="fuss">
     <div class="inhalt">
       <div>
-        <p><strong>VAMIREO</strong>, Softwarefamilie für die Eingliederungshilfe</p>
+        <p><strong>VAMIREO</strong>, selbst gehostete Softwarefamilie</p>
         <p>Software: GNU GPL v3 oder später · © 2026 Thomas Warnecke</p>
         <p>Alle Bildschirmfotos zeigen ausschließlich erfundene Demodaten.</p>
       </div>
